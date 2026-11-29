@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![React](https://img.shields.io/badge/React-39%20vacantes-indigo) ![Security](https://img.shields.io/badge/Security-24%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-21%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-20%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-19%20vacantes-indigo) ![Angular](https://img.shields.io/badge/Angular-15%20vacantes-indigo) ![.NET](https://img.shields.io/badge/.NET-14%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-14%20vacantes-indigo)
+![React](https://img.shields.io/badge/React-39%20vacantes-indigo) ![Security](https://img.shields.io/badge/Security-23%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-22%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-19%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-18%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-16%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-14%20vacantes-indigo) ![Angular](https://img.shields.io/badge/Angular-14%20vacantes-indigo)
 
-<sub>413 ofertas activas · 7 fuentes · 28% con salario publicado · actualizado cada 6 h</sub>
+<sub>404 ofertas activas · 7 fuentes · 27% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-11-28 19:50 UTC** · Ofertas activas: **413***
+*Última actualización automática: **2026-11-29 06:55 UTC** · Ofertas activas: **404***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[iOS Developer](https://himalayas.app/companies/bright-vision-technologies/jobs/ios-developer?utm_source=api)** | Bright Vision Technologies | `Mobile` | `iOS` | United States | 28/11/2026 |
-| **[Staff React Front End Software Engineer](https://himalayas.app/companies/wearegap/jobs/staff-react-front-end-software-engineer?utm_source=api)** | Growth Acceleration Partners | `Frontend` | `React` | Colombia | 28/11/2026 |
+| **[UX Mobile Designer](https://himalayas.app/companies/zavu/jobs/ux-mobile-designer?utm_source=api)** | Zavu | `Mobile` | - | Taiwan | 29/11/2026 |
+| **[Software Engineer - Golang Junior / Junior+](https://himalayas.app/companies/banco-plata-s-a-institucion-de-banca-multiple/jobs/software-engineer-golang-junior-junior?utm_source=api)** | Banco Plata, S.A., Institución de Banca Múltiple | `Backend` | `Go` | Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria… | 29/11/2026 |
+| **[Site Reliability Engineer (SRE)](https://himalayas.app/companies/aethercore/jobs/site-reliability-engineer-sre?utm_source=api)** | AetherCore | `DevOps / Cloud` | `SRE` | Malaysia | 29/11/2026 |
+| **[Senior French Prompt Engineer – Clinical AI / LLM - Remote in Europe](https://himalayas.app/companies/aethercore/jobs/senior-french-prompt-engineer-clinical-ai-llm-remote-in-europe?utm_source=api)** | AetherCore | `AI / Data` | `AI` `LLM` | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 29/11/2026 |
+| **[Senior Data Scientist, Product](https://jobicy.com/jobs/157724-senior-data-scientist-product-2)** | RevenueCat | `AI / Data` | - | EMEA, LATAM, Canada, USA | 29/11/2026 |
+| **[Remote Progress Software Developer (Perris, CA, US, 92570)](https://himalayas.app/companies/syncreon/jobs/remote-progress-software-developer-perris-ca-us-92570?utm_source=api)** | syncreon | `General` | - | United States | 29/11/2026 |
+| **[OT Compliance Engineer (GxP), Croatia](https://himalayas.app/companies/yadimen-consulting-limited/jobs/ot-compliance-engineer-gxp-croatia?utm_source=api)** | Yadimen Consulting Limited | `General` | - | Croatia | 29/11/2026 |
+| **[Implementation Engineer](https://weworkremotely.com/remote-jobs/keeper-security-implementation-engineer)** | Keeper Security | `General` | - | Worldwide / Remote | 29/11/2026 |
+| **[IBM i Architect / Engineer Sr.](https://himalayas.app/companies/acciona-it/jobs/ibm-i-architect-engineer-sr?utm_source=api)** | Acciona IT | `Backend` | - | Argentina | 29/11/2026 |
+| **[Full Stack Software Engineer - AI Finance Agent](https://himalayas.app/companies/bjak/jobs/full-stack-software-engineer-ai-finance-agent-7500205945?utm_source=api)** | Bjak | `Fullstack` | `AI` | United States | 29/11/2026 |
+| **[Founding Forward Deployed Engineer](https://himalayas.app/companies/clera/jobs/founding-forward-deployed-engineer-4699993748?utm_source=api)** | Clera | `General` | - | United States | 29/11/2026 |
+| **[Engineering Manager - Feegow (100% Remote within Brazil)](https://jobicy.com/jobs/154108-engineering-manager-feegow-100-remote-within-brazil)** | Docplanner | `General` | - | Brazil | 29/11/2026 |
+| **[Dutch Prompt Engineer – Clinical AI / LLM - Remote (Europe)](https://himalayas.app/companies/aethercore/jobs/dutch-prompt-engineer-clinical-ai-llm-remote-europe?utm_source=api)** | AetherCore | `AI / Data` | `AI` `LLM` | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 29/11/2026 |
+| **[Customer Success Engineer](https://himalayas.app/companies/insycle/jobs/customer-success-engineer-2895585523?utm_source=api)** | Insycle | `General` | - | United States | 29/11/2026 |
+| **[Cloud Support Engineer](https://jobicy.com/jobs/151889-cloud-support-engineer-2)** | Canonical | `DevOps / Cloud` | - | Anywhere | 29/11/2026 |
+| **[Back-end Developer (Python/Django)](https://www.getonbrd.com/jobs/backend-developer-python-django-hedgeapple-remote)** | HedgeApple | `Backend` | `Python` `Django` | Remote · Fully remote | 29/11/2026 |
 | **[Staff Platform Engineer - Observability](https://jobicy.com/jobs/164619-staff-platform-engineer-observability)** | Wellhub | `DevOps / Cloud` | - | Brazil | 28/11/2026 |
 | **[Staff Platform Engineer](https://jobicy.com/jobs/164617-staff-platform-engineer-5)** | Wellhub | `DevOps / Cloud` | - | Brazil | 28/11/2026 |
 | **[Staff Corporate Network Engineer - CorpIT](https://jobicy.com/jobs/164615-staff-corporate-network-engineer-corpit)** | Wellhub | `DevOps / Cloud` | - | Brazil | 28/11/2026 |
 | **[Sr. Mobile Engineer (iOS and Android) - Travel Industry](https://jobicy.com/jobs/164689-sr-mobile-engineer-ios-and-android-travel-industry)** | Truelogic | `Mobile` | `Android` `iOS` | Mexico | 28/11/2026 |
-| **[Sr. Engineering Director, Supply Chain and Order Management Systems](https://himalayas.app/companies/foot-locker-inc/jobs/sr-engineering-director-supply-chain-and-order-management-systems?utm_source=api)** | Foot Locker, Inc. | `General` | - | United States | 28/11/2026 |
-| **[Sr Software Engineer - Applied AI](https://himalayas.app/companies/mcgraw-hill/jobs/sr-software-engineer-applied-ai?utm_source=api)** | McGraw Hill | `AI / Data` | `AI` | United States | 28/11/2026 |
-| **[Sr Software Engineer](https://himalayas.app/companies/mcgraw-hill/jobs/sr-software-engineer?utm_source=api)** | McGraw Hill | `General` | - | United States | 28/11/2026 |
-| **[Snowflake Data Engineer with fluent German](https://himalayas.app/companies/jimmy-technologies/jobs/snowflake-data-engineer-with-fluent-german?utm_source=api)** | Jimmy Technologies | `AI / Data` | - | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 28/11/2026 |
+| **[Senior Solution Engineer](https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-snowflake-1138244)** | Snowflake | `General` | - | UK Only | 28/11/2026 |
 | **[Senior Software Engineer, Growth](https://jobicy.com/jobs/151707-senior-software-engineer-growth)** | Mural | `General` | - | Argentina | 28/11/2026 |
+| **[Senior Software Engineer, Cloud Networking](https://remoteOK.com/remote-jobs/remote-senior-software-engineer-cloud-networking-vultr-1138239)** | Vultr | `DevOps / Cloud` | `DevOps` | US Only | 28/11/2026 |
 | **[Senior Software Engineer](https://weworkremotely.com/remote-jobs/talkspace-senior-software-engineer)** | Talkspace | `General` | - | Worldwide / Remote | 28/11/2026 |
-| **[Senior Front-End Engineer (Next.js/React) - Real Estate](https://jobicy.com/jobs/164671-senior-front-end-engineer-next-js-react-real-estate-2)** | Truelogic | `Frontend` | `React` `Next.js` | Mexico | 28/11/2026 |
-| **[Senior Edge Software Engineer](https://himalayas.app/companies/accurant-international/jobs/senior-edge-software-engineer?utm_source=api)** | Accurant International | `General` | - | United States | 28/11/2026 |
-| **[Senior DevOps/SRE Engineer with Kubernetes, Terraform, AWS and python](https://himalayas.app/companies/codilime/jobs/senior-devops-sre-engineer-with-kubernetes-terraform-aws-and-python-6273108183?utm_source=api)** | CodiLime | `DevOps / Cloud` | `Python` `AWS` `Kubernetes` | Poland | 28/11/2026 |
-| **[Senior Data Engineer - Real Estate - Brazil](https://jobicy.com/jobs/164686-senior-data-engineer-real-estate-brazil)** | Truelogic | `AI / Data` | - | Brazil | 28/11/2026 |
-| **[Senior Data Analyst](https://himalayas.app/companies/ab-inbev/jobs/senior-data-analyst-65173249?utm_source=api)** | AB InBev | `AI / Data` | - | Brazil | 28/11/2026 |
-| **[Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Mexico)](https://jobicy.com/jobs/164691-senior-back-end-engineer-net-azure-creative-media-social-mexico)** | Truelogic | `DevOps / Cloud` | `.NET` `Azure` | Mexico | 28/11/2026 |
-| **[Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (Brazil)](https://jobicy.com/jobs/164681-senior-back-end-engineer-net-azure-creative-media-social-brazil)** | Truelogic | `DevOps / Cloud` | `.NET` `Azure` | Brazil | 28/11/2026 |
-| **[Senior Application Security Engineer](https://jobicy.com/jobs/164672-senior-application-security-engineer-5)** | RevenueCat | `DevOps / Cloud` | `Security` | EMEA, LATAM, Canada, USA | 28/11/2026 |
-| **[Senior .NET Developer](https://himalayas.app/companies/somnio-software/jobs/senior-net-developer?utm_source=api)** | Somnio Software | `General` | `.NET` | Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize… | 28/11/2026 |
-| **[Security Engineer](https://himalayas.app/companies/check-point-software/jobs/security-engineer-3635997107?utm_source=api)** | Check Point Software | `DevOps / Cloud` | `Security` | United States | 28/11/2026 |
-| **[SAP HR Architect (SuccessFactors)](https://himalayas.app/companies/look4it/jobs/sap-hr-architect-successfactors?utm_source=api)** | Look4IT | `Backend` | - | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 28/11/2026 |
-| **[Professional Services Engineer](https://himalayas.app/companies/fortinet/jobs/professional-services-engineer?utm_source=api)** | Fortinet | `General` | - | United States | 28/11/2026 |
-| **[Principal Engineer: Electrical Power Pods](https://himalayas.app/companies/daikin-applied/jobs/principal-engineer-electrical-power-pods?utm_source=api)** | Daikin Applied | `General` | - | United States | 28/11/2026 |
+| **[Senior Full-stack Engineer (React/Node) (Backend-Focused) - Real Estate - Brazil/Remote](https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-node-backend-focused-real-estate-brazil-remote-truelogic-software-1138238)** | Truelogic Software | `Fullstack` | `React` `Node` | Latin America | 28/11/2026 |
 
 <!-- JOBS_END -->
 
