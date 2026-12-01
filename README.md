@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![React](https://img.shields.io/badge/React-42%20vacantes-indigo) ![Security](https://img.shields.io/badge/Security-26%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-22%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-19%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-18%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-17%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-15%20vacantes-indigo) ![Angular](https://img.shields.io/badge/Angular-14%20vacantes-indigo)
+![React](https://img.shields.io/badge/React-40%20vacantes-indigo) ![Security](https://img.shields.io/badge/Security-30%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-23%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-19%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-18%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-16%20vacantes-indigo) ![Angular](https://img.shields.io/badge/Angular-15%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-14%20vacantes-indigo)
 
-<sub>433 ofertas activas · 7 fuentes · 28% con salario publicado · actualizado cada 6 h</sub>
+<sub>431 ofertas activas · 7 fuentes · 27% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-11-30 07:41 UTC** · Ofertas activas: **433***
+*Última actualización automática: **2026-12-01 01:40 UTC** · Ofertas activas: **431***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[Technical Application Engineer (m/w/d) Grid Automation](https://himalayas.app/companies/ge-vernova/jobs/technical-application-engineer-m-w-d-grid-automation?utm_source=api)** | GE Vernova | `General` | - | Germany | 30/11/2026 |
-| **[Sr. ServiceNow Developer](https://himalayas.app/companies/skyepoint-decisions/jobs/sr-servicenow-developer?utm_source=api)** | SkyePoint Decisions | `General` | - | United States | 30/11/2026 |
-| **[Sr Oracle Developer](https://himalayas.app/companies/ge-aerospace/jobs/sr-oracle-developer?utm_source=api)** | GE Aerospace | `General` | - | United States | 30/11/2026 |
+| **[Senior Software Data Engineer](https://himalayas.app/companies/complexcare-solutions/jobs/senior-software-data-engineer?utm_source=api)** | ComplexCare Solutions | `AI / Data` | - | United States | 01/12/2026 |
+| **[Member of Technical Staff, Machine Learning Evaluation Platform](https://himalayas.app/companies/abridge/jobs/member-of-technical-staff-machine-learning-evaluation-platform?utm_source=api)** | abridge | `AI / Data` | `Machine Learning` | United States | 01/12/2026 |
+| **[Full Stack Engineer](https://himalayas.app/companies/bjak/jobs/full-stack-engineer-1655125018?utm_source=api)** | Bjak | `Fullstack` | - | Hong Kong | 01/12/2026 |
+| **[DevOps Engineer](https://weworkremotely.com/remote-jobs/mantech-devops-engineer)** | MANTECH | `DevOps / Cloud` | `DevOps` | Worldwide / Remote | 01/12/2026 |
+| **[Automation Engineer](https://himalayas.app/companies/unisys/jobs/automation-engineer-8078432739?utm_source=api)** | Unisys | `General` | - | United States | 01/12/2026 |
+| **[Applied AI Engineer](https://himalayas.app/companies/bjak/jobs/applied-ai-engineer-5797838260?utm_source=api)** | Bjak | `AI / Data` | `AI` | Hong Kong | 01/12/2026 |
+| **[Webflow Developer](https://himalayas.app/companies/berry-virtual-medvirtual-ai-virtual/jobs/webflow-developer-1378872554?utm_source=api)** | Berry Virtual - MedVirtual - AI Virtual | `General` | - | Colombia, Honduras, India, Mexico, Philippines | 30/11/2026 |
+| **[VP, Software Engineering, Quality and Developer Experience - 11981](https://weworkremotely.com/remote-jobs/coupa-vp-software-engineering-quality-and-developer-experience-11981)** | Coupa | `General` | - | Worldwide / Remote | 30/11/2026 |
+| **[Staff Security Engineer, Detection & Response](https://weworkremotely.com/remote-jobs/maven-clinic-staff-security-engineer-detection-response)** | Maven Clinic | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
+| **[Software Engineer](https://www.getonbrd.com/jobs/software-engineer-geovictoria-santiago-4bc9)** | GeoVictoria | `General` | - | Chile · Hybrid | 30/11/2026 |
+| **[Shopify Developer](https://himalayas.app/companies/fuelerate/jobs/shopify-developer?utm_source=api)** | Fuelerate | `General` | `Shopify` | Worldwide | 30/11/2026 |
+| **[Senior Software Data Architect](https://himalayas.app/companies/complexcare-solutions/jobs/senior-software-data-architect?utm_source=api)** | ComplexCare Solutions | `Backend` | - | United States | 30/11/2026 |
 | **[Senior Security Engineer, Detection & Response](https://weworkremotely.com/remote-jobs/maven-clinic-senior-security-engineer-detection-response)** | Maven Clinic | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
+| **[Senior Security Engineer](https://jobicy.com/jobs/164988-senior-security-engineer-6)** | Airtm | `DevOps / Cloud` | `Security` | LATAM | 30/11/2026 |
+| **[Senior Security Consultant (Kubernetes Penetration Tester)](https://himalayas.app/companies/netspi/jobs/senior-security-consultant-kubernetes-penetration-tester?utm_source=api)** | NetSPI | `DevOps / Cloud` | `Kubernetes` `Security` | United States | 30/11/2026 |
 | **[Senior React Native Engineer (Expo & TypeScript)](https://jobicy.com/jobs/158070-senior-react-native-engineer-expo-typescript)** | Oowlish Technology | `Mobile` | `TypeScript` `React` `React Native` | Argentina, Brazil, Mexico | 30/11/2026 |
-| **[Senior Machine Learning Engineer, ML Infrastructure](https://himalayas.app/companies/unity/jobs/senior-machine-learning-engineer-ml-infrastructure?utm_source=api)** | Unity | `AI / Data` | `ML` `Machine Learning` | China | 30/11/2026 |
+| **[Senior Mechanical Design Engineer](https://himalayas.app/companies/dataannotation/jobs/senior-mechanical-design-engineer?utm_source=api)** | DataAnnotation | `General` | - | Australia, Canada, Ireland, New Zealand, United Kingdom, United States | 30/11/2026 |
 | **[Senior Kafka/AWS Integration Engineer](https://jobicy.com/jobs/158065-senior-kafka-aws-integration-engineer)** | Oowlish Technology | `DevOps / Cloud` | `Kafka` `AWS` | Argentina, Brazil, Mexico | 30/11/2026 |
-| **[Senior IAM Engineer- IdentityIQ](https://himalayas.app/companies/athenahealth/jobs/senior-iam-engineer-identityiq?utm_source=api)** | athenahealth | `General` | - | United States | 30/11/2026 |
+| **[Senior Engineering Manager - Developer Platform (DevEx)](https://weworkremotely.com/remote-jobs/ping-identity-senior-engineering-manager-developer-platform-devex)** | Ping Identity | `General` | - | Worldwide / Remote | 30/11/2026 |
 | **[Security Software Engineer, Detection & Response](https://weworkremotely.com/remote-jobs/vercel-security-software-engineer-detection-response)** | Vercel | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
+| **[Security Engineer-UK](https://himalayas.app/companies/certinia/jobs/security-engineer-uk?utm_source=api)** | Certinia | `DevOps / Cloud` | `Security` | United Kingdom | 30/11/2026 |
+| **[Security Engineer, Offensive Security](https://weworkremotely.com/remote-jobs/dropbox-security-engineer-offensive-security-1)** | Dropbox | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
 | **[Security Engineer, IAM](https://weworkremotely.com/remote-jobs/dropbox-security-engineer-iam)** | Dropbox | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
-| **[QA Engineer (Manual Testing)](https://himalayas.app/companies/velixo/jobs/qa-engineer-manual-testing?utm_source=api)** | Velixo | `General` | - | Poland | 30/11/2026 |
-| **[Principal System Architect – Digital Banking / Digital Payments / FinTech](https://himalayas.app/companies/xad-technologies/jobs/principal-system-architect-digital-banking-digital-payments-fintech?utm_source=api)** | XAD Technologies | `Backend` | - | United Arab Emirates | 30/11/2026 |
-| **[Principal Cloud Software Architect](https://jobicy.com/jobs/158072-principal-cloud-software-architect)** | Caylent | `DevOps / Cloud` | - | Argentina | 30/11/2026 |
-| **[Mechanical Engineering Specialist - AI Trainer](https://himalayas.app/companies/inv/jobs/mechanical-engineering-specialist-ai-trainer?utm_source=api)** | Invisible Technologies | `AI / Data` | `AI` | Philippines | 30/11/2026 |
-| **[Marine Systems Support Engineer](https://himalayas.app/companies/ge-vernova/jobs/marine-systems-support-engineer?utm_source=api)** | GE Vernova | `General` | - | Canada | 30/11/2026 |
-| **[Marathi Audio Transcription QA](https://himalayas.app/companies/welocalize/jobs/marathi-audio-transcription-qa-6637427526?utm_source=api)** | Welocalize | `General` | - | India | 30/11/2026 |
-| **[Manager, Talent Acquisition - Central Europe- Engineering, Software & Tech m/f/d](https://himalayas.app/companies/ge-vernova/jobs/manager-talent-acquisition-central-europe-engineering-software-tech-m-f-d?utm_source=api)** | GE Vernova | `General` | - | Germany | 30/11/2026 |
-| **[Lead QA Engineer, Enterprise Platform](https://weworkremotely.com/remote-jobs/keeper-security-lead-qa-engineer-enterprise-platform)** | Keeper Security | `General` | - | Worldwide / Remote | 30/11/2026 |
-| **[Lead Protection and Control Engineer](https://himalayas.app/companies/ge-vernova/jobs/lead-protection-and-control-engineer?utm_source=api)** | GE Vernova | `General` | - | United States | 30/11/2026 |
-| **[Lead Platform Engineer](https://himalayas.app/companies/rtx/jobs/lead-platform-engineer?utm_source=api)** | RTX | `DevOps / Cloud` | - | United States | 30/11/2026 |
-| **[Insider Risk Security Engineer](https://weworkremotely.com/remote-jobs/zscaler-insider-risk-security-engineer)** | Zscaler | `DevOps / Cloud` | `Security` | Worldwide / Remote | 30/11/2026 |
-| **[Full-Stack Developer - AI Trainer (Netherlands)](https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-netherlands?utm_source=api)** | Anyone AI | `Fullstack` | `AI` | Netherlands | 30/11/2026 |
-| **[Full-Stack Developer - AI Trainer (India)](https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-india?utm_source=api)** | Anyone AI | `Fullstack` | `AI` | India | 30/11/2026 |
-| **[Full-Stack Developer - AI Trainer (Czechia)](https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-ai-trainer-czechia?utm_source=api)** | Anyone AI | `Fullstack` | `AI` | Czechia | 30/11/2026 |
-| **[Full-Stack Developer (Germany)](https://himalayas.app/companies/anyone-ai/jobs/full-stack-developer-germany?utm_source=api)** | Anyone AI | `Fullstack` | - | Germany | 30/11/2026 |
+| **[SAP Solution Architect (Director) (Plano, TX, US)](https://himalayas.app/companies/nttdata/jobs/sap-solution-architect-director-plano-tx-us?utm_source=api)** | NTT DATA | `Backend` | - | United States | 30/11/2026 |
+| **[Product Lifecycle Developer](https://himalayas.app/companies/bright-vision-technologies/jobs/product-lifecycle-developer-4521765211?utm_source=api)** | Bright Vision Technologies | `General` | - | United States | 30/11/2026 |
 
 <!-- JOBS_END -->
 
