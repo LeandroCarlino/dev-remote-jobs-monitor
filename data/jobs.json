@@ -1,5 +1,825 @@
 [
   {
+    "id": "78a53d7a7992",
+    "title": "Teacher (m/w/d) Data Engineer",
+    "company": "Digital Career Institute",
+    "url": "https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer?utm_source=api",
+    "location": "Germany",
+    "region": "europe",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "899140c7deb7",
+    "title": "Staff Software Engineer (Monitor Team)",
+    "company": "Sysdig",
+    "url": "https://himalayas.app/companies/sysdig/jobs/staff-software-engineer-monitor-team?utm_source=api",
+    "location": "Serbia, Spain",
+    "region": "spain",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "3689188b04e9",
+    "title": "Sr. iOS Engineer",
+    "company": "QAD, Inc.",
+    "url": "https://himalayas.app/companies/qad-inc/jobs/sr-ios-engineer?utm_source=api",
+    "location": "Mexico",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Mobile",
+    "tags": [
+      "iOS"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "39b9aec0dc9d",
+    "title": "Sr. Modern Workplace Engineer",
+    "company": "Public Partnerships LLC",
+    "url": "https://himalayas.app/companies/public-partnerships-llc/jobs/sr-modern-workplace-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": "$106,500 - $145,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "87a491dcc931",
+    "title": "Software Engineer – Model Development and Management, AI Platform",
+    "company": "Netflix",
+    "url": "https://himalayas.app/companies/netflix/jobs/software-engineer-model-development-and-management-ai-platform?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "AI"
+    ],
+    "salary": "$500,000 - $860,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "9a24b6a646e1",
+    "title": "Software Analyst, Madagascar",
+    "company": "Indero",
+    "url": "https://himalayas.app/companies/indero/jobs/software-analyst-madagascar?utm_source=api",
+    "location": "Madagascar",
+    "region": "other",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "bce6316b21ee",
+    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
+    "company": "GitLab",
+    "url": "https://himalayas.app/companies/gitlab-com/jobs/site-reliability-engineer-infrastructure-platforms-intermediate-to-staff?utm_source=api",
+    "location": "Canada",
+    "region": "canada",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "e137e9a1e276",
+    "title": "Site Reliability Engineer (SRE)",
+    "company": "group.one",
+    "url": "https://himalayas.app/companies/group-one/jobs/site-reliability-engineer-sre?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "SRE"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "21f77aa038d1",
+    "title": "Senior Technical Support Engineer - Czechia (Midnight to 9 AM working hours)",
+    "company": "Outreach.io",
+    "url": "https://himalayas.app/companies/outreach-io/jobs/senior-technical-support-engineer-czechia-midnight-to-9-am-working-hours?utm_source=api",
+    "location": "Czechia",
+    "region": "other",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "97a3d56ec57b",
+    "title": "Senior Spark QA Engineer",
+    "company": "InfraCloud",
+    "url": "https://himalayas.app/companies/infracloud/jobs/senior-spark-qa-engineer-5176627493?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "502ba6a0de10",
+    "title": "Senior Solutions Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/senior-solutions-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "3447cf48367e",
+    "title": "Senior Software Engineer, Business Map",
+    "company": "Toast",
+    "url": "https://himalayas.app/companies/toasttab/jobs/senior-software-engineer-business-map?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": "$125,000 - $254,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "b56223868bee",
+    "title": "Senior Software Engineer (Backend) - Remote Europe/International",
+    "company": "Modena Allergy & Asthma",
+    "url": "https://himalayas.app/companies/modena-allergy-asthma/jobs/senior-software-engineer-backend-remote-europe-international?utm_source=api",
+    "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria…",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Backend",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "7a0c1bfc599e",
+    "title": "Senior Software Engineer",
+    "company": "Mirantis",
+    "url": "https://himalayas.app/companies/mirantis/jobs/senior-software-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "7e84c1943596",
+    "title": "Senior Software Engineer",
+    "company": "Honeytech",
+    "url": "https://himalayas.app/companies/honeytech/jobs/senior-software-engineer?utm_source=api",
+    "location": "Poland, Ukraine",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "d5235396d78a",
+    "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+    "company": "Affirm",
+    "url": "https://himalayas.app/companies/affirm/jobs/senior-site-reliability-engineer-sre-platform-reliability-4158772942?utm_source=api",
+    "location": "Poland",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "SRE"
+    ],
+    "salary": "$308,000 - $428,000 PLN",
+    "source": "Himalayas"
+  },
+  {
+    "id": "49931dd4b44a",
+    "title": "Senior Security Engineer, Detection & Response",
+    "company": "Sezzle",
+    "url": "https://weworkremotely.com/remote-jobs/sezzle-senior-security-engineer-detection-response-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Security"
+    ],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "2d613251b862",
+    "title": "Senior Security Engineer",
+    "company": "SkySlope",
+    "url": "https://himalayas.app/companies/skyslope/jobs/senior-security-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Security"
+    ],
+    "salary": "$160,000 - $180,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "763bba3c0be7",
+    "title": "Senior Mobile Software Engineer (iOS / Android), Identity & Security - India",
+    "company": "JumpCloud",
+    "url": "https://himalayas.app/companies/jumpcloud/jobs/senior-mobile-software-engineer-ios-android-identity-security-india?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Android",
+      "iOS",
+      "Security"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "6f2726eb5349",
+    "title": "Senior Mobile Engineer",
+    "company": "Jitsu",
+    "url": "https://himalayas.app/companies/jitsu/jobs/senior-mobile-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Mobile",
+    "tags": [],
+    "salary": "$125,000 - $150,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "3b88de6cf8f0",
+    "title": "Senior IT Enterprise Architect",
+    "company": "Dexcom",
+    "url": "https://himalayas.app/companies/dexcom/jobs/senior-it-enterprise-architect?utm_source=api",
+    "location": "Spain",
+    "region": "spain",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Backend",
+    "tags": [],
+    "salary": "$77,265 - $99,990 EUR",
+    "source": "Himalayas"
+  },
+  {
+    "id": "8cb78a76fd98",
+    "title": "Senior GenAI & High Performance Computing (HPC) Delivery Engineer",
+    "company": "dell",
+    "url": "https://himalayas.app/companies/dell/jobs/senior-genai-high-performance-computing-hpc-delivery-engineer-7046999902?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "68163f14ad2d",
+    "title": "Senior Full Stack Software Engineer (Atlas)",
+    "company": "Supplier.io",
+    "url": "https://himalayas.app/companies/supplier-io/jobs/senior-full-stack-software-engineer-atlas?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Fullstack",
+    "tags": [],
+    "salary": "$150,000+ USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "abd9bfad8f57",
+    "title": "Senior DevOps Engineer, EMEA",
+    "company": "Keeper Security",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-emea?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "8c61180c2894",
+    "title": "Senior DevOps Engineer (IL5 / FedRAMP High)",
+    "company": "Keeper Security",
+    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-devops-engineer-il5-fedramp-high?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "781e2a539377",
+    "title": "Senior DevOps Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/senior-devops-engineer-1583859977?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "0261a8e954d1",
+    "title": "Senior Data Engineer, Embedded",
+    "company": "Shopify",
+    "url": "https://himalayas.app/companies/shopify/jobs/senior-data-engineer-embedded-8703439660?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "9326dd8efbdd",
+    "title": "Senior Cloud & AI First Engineer",
+    "company": "Init Norway",
+    "url": "https://himalayas.app/companies/init-norway/jobs/senior-cloud-ai-first-engineer-8033260920?utm_source=api",
+    "location": "North Macedonia",
+    "region": "other",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "AI"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "494bfd08f03e",
+    "title": "Senior Android Software Engineer - Brazil",
+    "company": "Housecall Pro",
+    "url": "https://jobicy.com/jobs/159204-senior-android-software-engineer-brazil",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Mobile",
+    "tags": [
+      "Android"
+    ],
+    "salary": null,
+    "source": "Jobicy"
+  },
+  {
+    "id": "cdf220c62279",
+    "title": "Security Engineer - AI (US - Remote)",
+    "company": "BEARCloud, Inc.",
+    "url": "https://himalayas.app/companies/bearcloud-inc/jobs/security-engineer-ai-us-remote?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "AI",
+      "Security"
+    ],
+    "salary": "$185,000 - $225,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "115642cb7a5b",
+    "title": "Research Engineer / Scientist, Pre-training",
+    "company": "Anthropic",
+    "url": "https://weworkremotely.com/remote-jobs/anthropic-research-engineer-scientist-pre-training?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": null,
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "dd67380e36a2",
+    "title": "R&D Mechanical/Aerospace Engineer (Advanced Development)",
+    "company": "X-Bow Systems",
+    "url": "https://himalayas.app/companies/x-bow-systems/jobs/r-d-mechanical-aerospace-engineer-advanced-development?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "65c4d37c9360",
+    "title": "QA Tester (Future Roles)",
+    "company": "Testlio",
+    "url": "https://jobicy.com/jobs/152401-qa-tester-future-roles",
+    "location": "Anywhere",
+    "region": "worldwide",
+    "seniority": null,
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Jobicy"
+  },
+  {
+    "id": "f4363c75af59",
+    "title": "Principal Network Engineer",
+    "company": "Quantum Health",
+    "url": "https://himalayas.app/companies/quantum-health/jobs/principal-network-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "d2dad26ddf24",
+    "title": "Principal Electrical Integration Engineer - Data Center Infrastructure",
+    "company": "Jabil",
+    "url": "https://himalayas.app/companies/jabil/jobs/principal-electrical-integration-engineer-data-center-infrastructure-7463031597?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": "$132,400 - $238,400 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "f719a10d873c",
+    "title": "Mid/Senior AI LLM Engineer",
+    "company": "David Kennedy Recruitment",
+    "url": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/mid-senior-ai-llm-engineer?utm_source=api",
+    "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria…",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "AI",
+      "LLM"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "1e4b28b55064",
+    "title": "ML Infrastructure Engineer (Real-time Decisioning)",
+    "company": "HI Technology & Innovation",
+    "url": "https://himalayas.app/companies/hi-technology-innovation/jobs/ml-infrastructure-engineer-real-time-decisioning?utm_source=api",
+    "location": "New Zealand",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "ML"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "35fff224f94c",
+    "title": "Lead System Design Engineer",
+    "company": "ZBETA Consulting",
+    "url": "https://himalayas.app/companies/zbeta-consulting/jobs/lead-system-design-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "7055ff2464fb",
+    "title": "Lead DevOps Engineer",
+    "company": "ActionKit",
+    "url": "https://himalayas.app/companies/actionkit/jobs/lead-devops-engineer-5625200342?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "fea6f1460d76",
+    "title": "Lead Compliance Data & Integration Engineer",
+    "company": "Watlow Recruitment Team",
+    "url": "https://himalayas.app/companies/watlow-recruitment-team/jobs/lead-compliance-data-integration-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "d493244eba45",
+    "title": "Information Systems Security Engineer",
+    "company": "Nüvitek",
+    "url": "https://himalayas.app/companies/nuvitek/jobs/information-systems-security-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Security"
+    ],
+    "salary": "$112,000 - $115,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "8394100669e2",
+    "title": "Harness Engineer (Brazil - Remote)",
+    "company": "Segura®",
+    "url": "https://himalayas.app/companies/segura/jobs/harness-engineer-brazil-remote?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "8ec715c29ad2",
+    "title": "Full Stack Developer | Java + Angular | Remoto",
+    "company": "knowmad mood",
+    "url": "https://himalayas.app/companies/buzzmn/jobs/full-stack-developer-java-angular-remoto-9427800802?utm_source=api",
+    "location": "Spain",
+    "region": "spain",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "Fullstack",
+    "tags": [
+      "Angular",
+      "Java"
+    ],
+    "salary": "$33,000 - $40,000 EUR",
+    "source": "Himalayas"
+  },
+  {
+    "id": "46ede2777071",
+    "title": "Front-End Usability Expert",
+    "company": "RTX",
+    "url": "https://himalayas.app/companies/rtx/jobs/front-end-usability-expert?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Frontend",
+    "tags": [],
+    "salary": "$132,400 - $251,600 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "07b0e1b43cca",
+    "title": "Flutter Developer",
+    "company": "Hivex",
+    "url": "https://himalayas.app/companies/hivex/jobs/flutter-developer-933154849?utm_source=api",
+    "location": "Worldwide",
+    "region": "worldwide",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "Mobile",
+    "tags": [
+      "Flutter"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "967b19bab97c",
+    "title": "Expert Site Reliability Engineer",
+    "company": "Harris",
+    "url": "https://himalayas.app/companies/harris/jobs/expert-site-reliability-engineer-4434856504?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": "$110,000 - $140,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "d6c071480d1f",
+    "title": "Enterprise Solutions Engineer - Mexico",
+    "company": "Elevenlabs",
+    "url": "https://jobicy.com/jobs/159206-enterprise-solutions-engineer-mexico",
+    "location": "Mexico",
+    "region": "latam",
+    "seniority": null,
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Jobicy"
+  },
+  {
+    "id": "1b9c6a48f1b9",
+    "title": "Engineering Manager",
+    "company": "Supabase",
+    "url": "https://jobicy.com/jobs/154552-engineering-manager-9",
+    "location": "Anywhere",
+    "region": "worldwide",
+    "seniority": "lead",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Jobicy"
+  },
+  {
+    "id": "6c0c8dd3745f",
+    "title": "Devops Engineer/ Senior Devops Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/devops-engineer-senior-devops-engineer-9011145631?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "c666e327262e",
+    "title": "Desenvolvedor Full Stack Sênior- (Remoto)",
+    "company": "Digix",
+    "url": "https://himalayas.app/companies/digix/jobs/desenvolvedor-full-stack-senior-remoto?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "Fullstack",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "4021cad7a923",
+    "title": "Databricks Developer",
+    "company": "Diaconia LLC",
+    "url": "https://himalayas.app/companies/diaconia-llc/jobs/databricks-developer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "4ef0a933b88d",
+    "title": "Data Analyst",
+    "company": "Cardinal Health",
+    "url": "https://himalayas.app/companies/cardinal-health/jobs/data-analyst?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": "$82,100 - $117,200 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "70a0dc04a091",
+    "title": "Cloud Solutions Architect (Remote | Portugal)",
+    "company": "DB Services",
+    "url": "https://himalayas.app/companies/db-services/jobs/cloud-solutions-architect-remote-portugal?utm_source=api",
+    "location": "Portugal",
+    "region": "europe",
+    "seniority": "semi",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "8ec4a713570d",
+    "title": "Azure Cloud Engineer",
+    "company": "ROK Technologies",
+    "url": "https://himalayas.app/companies/rok-technologies/jobs/azure-cloud-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Azure"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "b5562c91e937",
+    "title": "AI/ML Engineer ( 102 )",
+    "company": "OpsBrasil Serviços Cloud LTDA",
+    "url": "https://himalayas.app/companies/opsbrasil-servicos-cloud-ltda/jobs/ai-ml-engineer-102?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-06",
+    "category": "AI / Data",
+    "tags": [
+      "AI",
+      "ML"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
     "id": "15759777f128",
     "title": "Tech Lead",
     "company": "Enumerate",
@@ -30,20 +850,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "20bcdbc6bc3a",
-    "title": "Solutions Engineer",
-    "company": "Itential",
-    "url": "https://himalayas.app/companies/itential/jobs/solutions-engineer?utm_source=api",
-    "location": "United Kingdom",
-    "region": "europe",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "5c7a561ca9a6",
     "title": "Solutions Architect for Automotive",
     "company": "Canonical",
@@ -56,20 +862,6 @@
     "tags": [],
     "salary": null,
     "source": "Jobicy"
-  },
-  {
-    "id": "d2fb2571f764",
-    "title": "Solution Engineer",
-    "company": "Snowflake",
-    "url": "https://himalayas.app/companies/snowflake/jobs/solution-engineer?utm_source=api",
-    "location": "Argentina",
-    "region": "argentina",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "3352d9161c1d",
@@ -114,34 +906,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "34d9c78cd5f0",
-    "title": "Software Engineer",
-    "company": "Peraton",
-    "url": "https://himalayas.app/companies/peraton/jobs/software-engineer-9349322439?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$80,000 - $128,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "c82082d24f4b",
-    "title": "Software Engineer",
-    "company": "TheHiveCareers",
-    "url": "https://himalayas.app/companies/thehivecareers/jobs/software-engineer-6219273850?utm_source=api",
-    "location": "Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize…",
-    "region": "argentina",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "a4903277ab92",
     "title": "Software Architect - Containers / Virtualisation",
     "company": "Canonical",
@@ -172,36 +936,18 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "c6703d22bff3",
-    "title": "Senior Test Automation Engineer (Java) (3-month contract)",
-    "company": "gravity9",
-    "url": "https://himalayas.app/companies/gravity9/jobs/senior-test-automation-engineer-java-3-month-contract?utm_source=api",
-    "location": "United Kingdom",
+    "id": "364bbe1cbf8c",
+    "title": "Senior Solutions Architect",
+    "company": "GitLab",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-solutions-architect-gitlab-1138592",
+    "location": "Europe",
     "region": "europe",
     "seniority": "senior",
     "date": "2026-12-05",
     "category": "Backend",
-    "tags": [
-      "Java"
-    ],
+    "tags": [],
     "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "5ac7f3a8a6fd",
-    "title": "Senior SwiftUI Engineer (iOS & macOS)",
-    "company": "Daysheets",
-    "url": "https://himalayas.app/companies/daysheets/jobs/senior-swiftui-engineer-ios-macos?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "Mobile",
-    "tags": [
-      "iOS"
-    ],
-    "salary": null,
-    "source": "Himalayas"
+    "source": "RemoteOK"
   },
   {
     "id": "6d1d52660930",
@@ -218,18 +964,18 @@
     "source": "Jobicy"
   },
   {
-    "id": "5af5f7ac213c",
-    "title": "Senior Modern Workplace Engineer",
-    "company": "VFX Financial",
-    "url": "https://himalayas.app/companies/vfx-financial/jobs/senior-modern-workplace-engineer?utm_source=api",
-    "location": "Portugal",
-    "region": "europe",
+    "id": "4342334c3117",
+    "title": "Senior GRC & Customer Trust Engineer",
+    "company": "Lattice",
+    "url": "https://remoteOK.com/remote-jobs/remote-senior-grc-customer-trust-engineer-lattice-1138595",
+    "location": "Canada Only",
+    "region": "canada",
     "seniority": "senior",
     "date": "2026-12-05",
     "category": "General",
     "tags": [],
     "salary": null,
-    "source": "Himalayas"
+    "source": "RemoteOK"
   },
   {
     "id": "72fbc9463f8c",
@@ -246,20 +992,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "3312369b2ab7",
-    "title": "Senior Electrical Design Engineer",
-    "company": "Muon Space",
-    "url": "https://himalayas.app/companies/muon-space/jobs/senior-electrical-design-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$192,000 - $212,000 USD",
-    "source": "Himalayas"
-  },
-  {
     "id": "fbeba1c70a6b",
     "title": "Senior Demo Platform Engineer",
     "company": "Keeper Security",
@@ -274,20 +1006,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "b85a8930df52",
-    "title": "Senior Data Scientist",
-    "company": "Description Ciklum",
-    "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-data-scientist?utm_source=api",
-    "location": "Bulgaria",
-    "region": "other",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "AI / Data",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "7ae7c4d82a02",
     "title": "Senior Backend Engineer, IAM",
     "company": "Reddit",
@@ -300,64 +1018,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "4279a8036e38",
-    "title": "Senior (Lead) Java Developer (all genders)",
-    "company": "Dein Einstieg bei der ]init[ AG",
-    "url": "https://himalayas.app/companies/dein-einstieg-bei-der-init-ag/jobs/senior-lead-java-developer-all-genders?utm_source=api",
-    "location": "Germany",
-    "region": "europe",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "Backend",
-    "tags": [
-      "Java"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "d6e59ebd4284",
-    "title": "Remote Head of Engineering",
-    "company": "TheHiveCareers",
-    "url": "https://himalayas.app/companies/thehivecareers/jobs/remote-head-of-engineering?utm_source=api",
-    "location": "Anguilla, Antigua and Barbuda, Aruba, Bahamas, Barbados, Bonaire, Sint…",
-    "region": "other",
-    "seniority": "lead",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "41b2582ce232",
-    "title": "QA Automação Pleno - Segmento Financeiro",
-    "company": "DB | CRESCER com propósito!",
-    "url": "https://himalayas.app/companies/db-crescer-com-proposito/jobs/qa-automacao-pleno-segmento-financeiro?utm_source=api",
-    "location": "Brazil",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "25e2cb7dffc3",
-    "title": "QA - Guidewire | Remote in Mexico",
-    "company": "GSB Solutions",
-    "url": "https://himalayas.app/companies/gsb-solutions/jobs/qa-guidewire-remote-in-mexico?utm_source=api",
-    "location": "Mexico",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$100,000+ MXN",
-    "source": "Himalayas"
   },
   {
     "id": "93781c0d2aaf",
@@ -390,34 +1050,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "f173accd98c3",
-    "title": "Network Analyst/Network Engineer",
-    "company": "TheHiveCareers",
-    "url": "https://himalayas.app/companies/thehivecareers/jobs/network-analyst-network-engineer-1835783373?utm_source=api",
-    "location": "Trinidad and Tobago",
-    "region": "other",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "DevOps / Cloud",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "6aaa049f05a1",
-    "title": "Mechanical Engineer II - Refrigeration",
-    "company": "Bowman",
-    "url": "https://himalayas.app/companies/bowman/jobs/mechanical-engineer-ii-refrigeration?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$86,000 - $110,000 USD",
-    "source": "Himalayas"
-  },
-  {
     "id": "4e08fbe9e3bf",
     "title": "Linux devices software engineer - snapd",
     "company": "Canonical",
@@ -430,20 +1062,6 @@
     "tags": [],
     "salary": null,
     "source": "Jobicy"
-  },
-  {
-    "id": "b05b4d2d980a",
-    "title": "Lead UI Human Factors Engineer",
-    "company": "Lifelancer",
-    "url": "https://himalayas.app/companies/lifelancer/jobs/lead-ui-human-factors-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "Frontend",
-    "tags": [],
-    "salary": "$100,200 - $278,900 USD",
-    "source": "Himalayas"
   },
   {
     "id": "bc32700095d7",
@@ -474,20 +1092,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "9d3c754a4f48",
-    "title": "Job Developer Manager",
-    "company": "GRID Alternatives",
-    "url": "https://himalayas.app/companies/grid-alternatives/jobs/job-developer-manager?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$80,000 - $90,000 USD",
-    "source": "Himalayas"
-  },
-  {
     "id": "0cbd3d2a2d15",
     "title": "Information Security Engineer",
     "company": "Zscaler",
@@ -504,20 +1108,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "2a8a2b7fb89f",
-    "title": "Head de Engenharia de Software | Remoto",
-    "company": "NSTECH",
-    "url": "https://himalayas.app/companies/nstech/jobs/head-de-engenharia-de-software-remoto?utm_source=api",
-    "location": "Brazil",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "c3055460bb74",
     "title": "Fullstack Software Engineer",
     "company": "Amplemarket",
@@ -530,23 +1120,6 @@
     "tags": [],
     "salary": null,
     "source": "Jobicy"
-  },
-  {
-    "id": "e48cca69fbd5",
-    "title": "Full-Stack Web Engineer (Vue.js + Python)",
-    "company": "Daysheets",
-    "url": "https://himalayas.app/companies/daysheets/jobs/full-stack-web-engineer-vue-js-python?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "Fullstack",
-    "tags": [
-      "Python",
-      "Vue"
-    ],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "446b6f1e5601",
@@ -593,20 +1166,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "f2a2b5c9f939",
-    "title": "Engineering Manager - Reactor Design",
-    "company": "GE Vernova",
-    "url": "https://himalayas.app/companies/ge-vernova/jobs/engineering-manager-reactor-design?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$131,700 - $219,300 USD",
-    "source": "Himalayas"
-  },
-  {
     "id": "f65711f3709a",
     "title": "Engineering Manager - Public Cloud, Python, Golang",
     "company": "Canonical",
@@ -624,81 +1183,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "1df5cd073a0c",
-    "title": "Director, Americas Solutions Engineering",
-    "company": "Alteryx",
-    "url": "https://himalayas.app/companies/alteryx/jobs/director-americas-solutions-engineering?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "lead",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$285,000 - $312,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "0c62d0e6e8b0",
-    "title": "Desenvolvedor Front-end React Native Sr",
-    "company": "Stefanini",
-    "url": "https://himalayas.app/companies/stefanini/jobs/desenvolvedor-front-end-react-native-sr?utm_source=api",
-    "location": "Brazil",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "Mobile",
-    "tags": [
-      "React",
-      "React Native"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "7170d2bb31f3",
-    "title": "Delivery Manager, Data Engineering 4D",
-    "company": "Genpact",
-    "url": "https://himalayas.app/companies/genpact/jobs/delivery-manager-data-engineering-4d?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "AI / Data",
-    "tags": [],
-    "salary": "$80,000 - $100,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "598b537ce402",
-    "title": "Database Engineer II",
-    "company": "SelectQuote",
-    "url": "https://himalayas.app/companies/selectquote/jobs/database-engineer-ii?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$95,000 - $105,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "a2353adc9ce6",
-    "title": "Data Loss Prevention Engineer, IS Security, Fully Remote",
-    "company": "Norton Healthcare",
-    "url": "https://himalayas.app/companies/norton-healthcare/jobs/data-loss-prevention-engineer-is-security-fully-remote?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-05",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Security"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "dc8ccaec944c",
     "title": "Data Engineer [Immediate Joining Needed]",
     "company": "Solvative",
@@ -711,52 +1195,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "2f96ec27bf85",
-    "title": "Data Engineer Apache Spark y Kubernetes",
-    "company": "TECDATA ENGINEERING",
-    "url": "https://himalayas.app/companies/tecdata-engineering/jobs/data-engineer-apache-spark-y-kubernetes?utm_source=api",
-    "location": "Spain",
-    "region": "spain",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "AI / Data",
-    "tags": [
-      "Kubernetes"
-    ],
-    "salary": "$40,000+ EUR",
-    "source": "Himalayas"
-  },
-  {
-    "id": "3446663697f7",
-    "title": "Data & AI Engineer",
-    "company": "AmeriLife",
-    "url": "https://himalayas.app/companies/amerilife/jobs/data-ai-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": "$110,000+ USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "8c5ea8761df8",
-    "title": "Commercial Data & BI Engineer",
-    "company": "Evergen",
-    "url": "https://himalayas.app/companies/evergen/jobs/commercial-data-bi-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$110,000 - $120,000 USD",
-    "source": "Himalayas"
   },
   {
     "id": "368119055cc1",
@@ -773,20 +1211,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "e1d0c5f94f5f",
-    "title": "Back-End Developer",
-    "company": "TheHiveCareers",
-    "url": "https://himalayas.app/companies/thehivecareers/jobs/back-end-developer-3696369374?utm_source=api",
-    "location": "Trinidad and Tobago",
-    "region": "other",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "8353554d3db0",
     "title": "Azure Data Engineer",
     "company": "Lingaro",
@@ -801,39 +1225,6 @@
     ],
     "salary": null,
     "source": "Jobicy"
-  },
-  {
-    "id": "39d5caa4b0b1",
-    "title": "ARQUITETO DEVOPS",
-    "company": "Seja Globalweb",
-    "url": "https://himalayas.app/companies/seja-globalweb/jobs/arquiteto-devops?utm_source=api",
-    "location": "Brazil",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "DevOps"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "ab94149009b9",
-    "title": "AI & Machine Learning Researcher",
-    "company": "Handshake",
-    "url": "https://himalayas.app/companies/handshake/jobs/ai-machine-learning-researcher?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-05",
-    "category": "AI / Data",
-    "tags": [
-      "AI",
-      "Machine Learning"
-    ],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "01296c024cda",
@@ -876,20 +1267,6 @@
     "tags": [],
     "salary": "$217,000 - $220,000 USD",
     "source": "RemoteOK"
-  },
-  {
-    "id": "692c3c911227",
-    "title": "Staff Software Engineer",
-    "company": "CodePath",
-    "url": "https://jobicy.com/jobs/152299-staff-software-engineer-5",
-    "location": "LATAM, Canada, Europe, USA",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-04",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Jobicy"
   },
   {
     "id": "dccb58550fff",
@@ -994,20 +1371,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "269b871e4ddc",
-    "title": "Senior Full-Stack Engineer (LATAM)",
-    "company": "Hispanos Comunidad",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-latam-hispanos-comunidad-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-04",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,050 - $1,500",
-    "source": "Get on Board"
-  },
-  {
     "id": "916e2ff73339",
     "title": "Senior Data Scientist, Platform",
     "company": "Coinbase",
@@ -1034,66 +1397,6 @@
     "tags": [],
     "salary": null,
     "source": "RemoteOK"
-  },
-  {
-    "id": "c9994d6462bf",
-    "title": "Senior Appian Developer",
-    "company": "ycg",
-    "url": "https://www.getonbrd.com/jobs/senior-appian-developer-ycg-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-04",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "3b9de98d8353",
-    "title": "Semi Senior Developer Back-end Golang (Bilingüe)",
-    "company": "23people",
-    "url": "https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-04",
-    "category": "Backend",
-    "tags": [
-      "Go"
-    ],
-    "salary": "$2,300 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "477b7a8d2b11",
-    "title": "Salesforce Developer Senior",
-    "company": "Xintec",
-    "url": "https://www.getonbrd.com/jobs/salesforce-developer-senior-xintec-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-04",
-    "category": "General",
-    "tags": [
-      "Salesforce"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "8bb5817a4ef3",
-    "title": "QA Analyst (Future Roles)",
-    "company": "Testlio",
-    "url": "https://jobicy.com/jobs/152333-qa-analyst-future-roles",
-    "location": "Argentina, Brazil, Canada, Czechia, Estonia, Ireland, Mexico, Poland…",
-    "region": "argentina",
-    "seniority": null,
-    "date": "2026-12-04",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Jobicy"
   },
   {
     "id": "e5e23d19885a",
@@ -1244,34 +1547,6 @@
     "source": "RemoteOK"
   },
   {
-    "id": "3367e3348028",
-    "title": "Desarrollador Front-end",
-    "company": "3IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-frontend-3it-santiago-dceb",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-04",
-    "category": "Frontend",
-    "tags": [],
-    "salary": "$2,200 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "57373525513e",
-    "title": "Cloud Technical Lead",
-    "company": "ARKHO",
-    "url": "https://www.getonbrd.com/jobs/technical-lead-cloud-arkho-santiago",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-04",
-    "category": "DevOps / Cloud",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "f8f8b295b4a6",
     "title": "Associate Forward Deployed Engineer (FDE)",
     "company": "Databricks",
@@ -1298,22 +1573,6 @@
     "tags": [],
     "salary": "$101,481 - $140,000 USD",
     "source": "RemoteOK"
-  },
-  {
-    "id": "7610d0b77c68",
-    "title": "Tech Lead Senior – Riesgo GCP",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/tech-lead-senior-riesgo-gcp-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-03",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "GCP"
-    ],
-    "salary": "$1,700 - $2,300",
-    "source": "Get on Board"
   },
   {
     "id": "66b488a49b0d",
@@ -1358,52 +1617,6 @@
     ],
     "salary": null,
     "source": "RemoteOK"
-  },
-  {
-    "id": "ba2e2e2a4527",
-    "title": "Senior Technical Support Engineer",
-    "company": "BriteCore",
-    "url": "https://jobicy.com/jobs/166695-senior-technical-support-engineer-3",
-    "location": "Argentina",
-    "region": "argentina",
-    "seniority": "senior",
-    "date": "2026-12-03",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Jobicy"
-  },
-  {
-    "id": "86818f78a847",
-    "title": "Senior Python Backend Engineer, Financial Systems",
-    "company": "BriteCore",
-    "url": "https://jobicy.com/jobs/166693-senior-python-backend-engineer-financial-systems",
-    "location": "Argentina, Brazil",
-    "region": "argentina",
-    "seniority": "senior",
-    "date": "2026-12-03",
-    "category": "Backend",
-    "tags": [
-      "Python"
-    ],
-    "salary": null,
-    "source": "Jobicy"
-  },
-  {
-    "id": "35f44d50c121",
-    "title": "Senior Python Backend Engineer",
-    "company": "BriteCore",
-    "url": "https://jobicy.com/jobs/166691-senior-python-backend-engineer",
-    "location": "Argentina, Brazil",
-    "region": "argentina",
-    "seniority": "senior",
-    "date": "2026-12-03",
-    "category": "Backend",
-    "tags": [
-      "Python"
-    ],
-    "salary": null,
-    "source": "Jobicy"
   },
   {
     "id": "affe797a2a7a",
@@ -1480,20 +1693,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "847c2e863bd4",
-    "title": "Líder Técnico Senior (Tech Lead)",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/lider-tecnico-senior-tech-lead-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-03",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "e79134205cc5",
     "title": "IT Systems Engineer, Client Platform Engineer, ChromeOS",
     "company": "Anthropic",
@@ -1506,38 +1705,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "63e39144c556",
-    "title": "Full-Stack (Angular 17+ Java + Spring Boot)",
-    "company": "3IT",
-    "url": "https://www.getonbrd.com/jobs/full-stack-angular-17-java-spring-boot-3it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-03",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Java",
-      "Spring"
-    ],
-    "salary": "$2,000 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "601cfb88e6fa",
-    "title": "Frontend Software Engineer",
-    "company": "Amplemarket",
-    "url": "https://jobicy.com/jobs/166705-frontend-software-engineer-2",
-    "location": "EMEA, LATAM",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-03",
-    "category": "Frontend",
-    "tags": [],
-    "salary": null,
-    "source": "Jobicy"
   },
   {
     "id": "90875f1846cd",
@@ -1554,106 +1721,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "a2edacbc4bef",
-    "title": "Engineering Manager",
-    "company": "Amplemarket",
-    "url": "https://jobicy.com/jobs/166702-engineering-manager-19",
-    "location": "EMEA, LATAM, Canada, USA",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-03",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Jobicy"
-  },
-  {
-    "id": "efd4215050ad",
-    "title": "DevOps",
-    "company": "Cumplo",
-    "url": "https://www.getonbrd.com/jobs/dev-ops-cumplo-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-03",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "DevOps"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "24397e59ffed",
-    "title": "Desarrollador/a Full-Stack Semi Senior",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-semi-senior-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-03",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "cfa1b5d1b5cf",
-    "title": "Desarrollador Full-Stack Senior",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-factor-it-santiago-5886",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-03",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "ad9b67ff509f",
-    "title": "Tech Lead",
-    "company": "Grupo Mariposa",
-    "url": "https://www.getonbrd.com/jobs/tech-lead-grupo-mariposa-remote-09e1",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "9cec062ed95f",
-    "title": "Software Engineer Full-Stack",
-    "company": "Xintec",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-full-stack-xintec-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "ed8037b68f43",
-    "title": "Software Engineer Full-Stack",
-    "company": "NeuralWorks",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-neuralworks-santiago-ab3e",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "42ce5bf03d73",
     "title": "Software Engineer - Mobile iOS (Remote Eligible in Bulgaria)",
     "company": "Smartsheet",
@@ -1668,50 +1735,6 @@
     ],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "fedc0d15d9cf",
-    "title": "Senior Software Engineer – Integraciones (Crawler)",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-integraciones-crawler-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,800 - $4,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f7a754d3c14d",
-    "title": "Senior Software Engineer – Data Sources",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-data-sources-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,500 - $4,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "23c7000728fa",
-    "title": "Senior Machine Learning Engineer, Personalization",
-    "company": "Spotify",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
-    "location": "US Only",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-02",
-    "category": "AI / Data",
-    "tags": [
-      "Machine Learning"
-    ],
-    "salary": null,
-    "source": "RemoteOK"
   },
   {
     "id": "fedb15b6ef01",
@@ -1742,22 +1765,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "e1e6b3f16fce",
-    "title": "Security Engineer - Incident Management",
-    "company": "Spotify",
-    "url": "https://remoteOK.com/remote-jobs/remote-security-engineer-incident-management-spotify-1138451",
-    "location": "US Only",
-    "region": "usa",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Security"
-    ],
-    "salary": null,
-    "source": "RemoteOK"
-  },
-  {
     "id": "0fef0875748b",
     "title": "Principal Software Engineer, Infrastructure",
     "company": "Reddit",
@@ -1770,158 +1777,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "69005cc3305b",
-    "title": "Junior Salesforce Developer",
-    "company": "Crest IT Resources LLC",
-    "url": "https://www.getonbrd.com/jobs/junior-salesforce-developer-crest-it-resources-llc-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [
-      "Salesforce"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "4e4ebe8bd6dc",
-    "title": "Ingeniero de Software Senior // Back-end",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/senior-back-end-engineer-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-02",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$3,500 - $4,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "65523a938bd8",
-    "title": "Future Opportunities – Design, Engineering, Product Strategy & Delivery",
-    "company": "TXI Digital",
-    "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
-    "location": "US Only",
-    "region": "usa",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "RemoteOK"
-  },
-  {
-    "id": "0bae141a79df",
-    "title": "Full-Stack Sr (Java, Spring Boot, Angular, Apigee)",
-    "company": "42Labs",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-42labs-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Java",
-      "Spring"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "1f588f7defc9",
-    "title": "Full-Stack Developer",
-    "company": "TCIT",
-    "url": "https://www.getonbrd.com/jobs/fullstack-developer-tcit-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "d4b96adc8b4e",
-    "title": "Desarrollador/a Full-Stack Semisenior .NET y Angular",
-    "company": "Agroprime",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-semisenior-agroprime-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      ".NET"
-    ],
-    "salary": "$1,700 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "c757b950171d",
-    "title": "Desarrollador(a) Full-Stack",
-    "company": "GRUPO SUD",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-grupo-sud-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,400 - $3,100",
-    "source": "Get on Board"
-  },
-  {
-    "id": "297d2f518d3d",
-    "title": "Desarrollador Full-Stack Java / .NET",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-java-net-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Fullstack",
-    "tags": [
-      "Java",
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "335025bd2424",
-    "title": "Customer Success Engineer, Northeast",
-    "company": "Cribl",
-    "url": "https://remoteOK.com/remote-jobs/remote-customer-success-engineer-northeast-cribl-1138461",
-    "location": "US Only",
-    "region": "usa",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "RemoteOK"
-  },
-  {
-    "id": "50475a91696b",
-    "title": "Commercial Solutions Architect - France",
-    "company": "ClickHouse",
-    "url": "https://remoteOK.com/remote-jobs/remote-commercial-solutions-architect-france-clickhouse-1138468",
-    "location": "Europe",
-    "region": "europe",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "RemoteOK"
   },
   {
     "id": "7925f82e5b58",
@@ -1941,36 +1796,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "6d91c7e1dca8",
-    "title": "AI Product Engineer – Forward Deployed Engineer",
-    "company": "Nine-67",
-    "url": "https://www.getonbrd.com/jobs/ai-product-engineer-forward-deployed-engineer-nine-67-remote-6db0",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-02",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": "$2,500 - $3,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "42d7a8f37824",
-    "title": "Tech Lead",
-    "company": "NeuralWorks",
-    "url": "https://www.getonbrd.com/jobs/tech-lead-neuralworks-santiago-0e9f",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-12-01",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "7b3707bba13d",
     "title": "Staff Software Engineer - Product Security",
     "company": "Maven Clinic",
@@ -1987,20 +1812,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "ce94f7886e81",
-    "title": "Senior Software Engineer",
-    "company": "NeoEvolution AI",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-neoevolution-ai-remote-679d",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-01",
-    "category": "General",
-    "tags": [],
-    "salary": "$4,000 - $6,000",
-    "source": "Get on Board"
-  },
-  {
     "id": "0cf0b936bf7e",
     "title": "Senior Data Platform Engineer",
     "company": "Upstart",
@@ -2013,80 +1824,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "243ad2cc7e0b",
-    "title": "Ingeniero/a de Software Full-Stack",
-    "company": "Macal",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-software-full-stack-macal-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,200 - $2,700",
-    "source": "Get on Board"
-  },
-  {
-    "id": "cf3c4c4e2b0b",
-    "title": "DevOps Engineer",
-    "company": "MANTECH",
-    "url": "https://weworkremotely.com/remote-jobs/mantech-devops-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": null,
-    "date": "2026-12-01",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "DevOps"
-    ],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "fc1f1e93896f",
-    "title": "Desarrollador Full-Stack (USA)",
-    "company": "Mediastream",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-mediastream-remote-971f",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$4,000 - $5,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "b87fa964ebdd",
-    "title": "Desarrollador Full-Stack",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-bc-tecnologia-remote-58ae",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,900 - $2,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "7601c55a59bc",
-    "title": "Back-end Engineer (Python)",
-    "company": "Fren One",
-    "url": "https://www.getonbrd.com/jobs/backend-engineer-python-fren-one-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-01",
-    "category": "Backend",
-    "tags": [
-      "Python"
-    ],
-    "salary": "$2,500 - $4,000",
-    "source": "Get on Board"
   },
   {
     "id": "354580724c63",
@@ -2117,20 +1854,6 @@
     ],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "609f4ef88ac6",
-    "title": "Software Engineer",
-    "company": "GeoVictoria",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-geovictoria-santiago-4bc9",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-30",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
   },
   {
     "id": "12138569d250",
@@ -2345,23 +2068,6 @@
     "source": "Remotive"
   },
   {
-    "id": "38931051c9fe",
-    "title": "Back-end Developer (Python/Django)",
-    "company": "HedgeApple",
-    "url": "https://www.getonbrd.com/jobs/backend-developer-python-django-hedgeapple-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-29",
-    "category": "Backend",
-    "tags": [
-      "Python",
-      "Django"
-    ],
-    "salary": "$3,000 - $5,000",
-    "source": "Get on Board"
-  },
-  {
     "id": "0d1188b768a8",
     "title": "Senior Software Engineer",
     "company": "Talkspace",
@@ -2374,20 +2080,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "319c61a1e30a",
-    "title": "Desarrollador/a Semi Senior Full-Stack",
-    "company": "cenac",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-semi-senior-full-stack-cenac-santiago-fb1f",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-11-28",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,900+",
-    "source": "Get on Board"
   },
   {
     "id": "1a2c9f52c6c4",
@@ -2525,68 +2217,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "65d1432f69e7",
-    "title": "Lead Front-end Engineer (React/.NET)",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/lead-frontend-engineer-react-net-niuro-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-27",
-    "category": "Frontend",
-    "tags": [
-      "React",
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "2fbdb87c826c",
-    "title": "Desarrollador Full-Stack Java / Angular 2+ Cl",
-    "company": "Imagemaker",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-java-angular-2-cl-imagemaker-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-27",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "34526780e11b",
-    "title": "Desarrollador Back-end Senior",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-backend-senior-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-27",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "97cdb1269775",
-    "title": "Back-end Developer",
-    "company": "Grupo Mariposa",
-    "url": "https://www.getonbrd.com/jobs/back-end-developer-grupo-mariposa-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-27",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "48b75b88c941",
     "title": "Senior Software Engineer, Enterprise Platform",
     "company": "Discord",
@@ -2615,20 +2245,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "785bdd61d6de",
-    "title": "Lead VoIP Engineer (Asterisk, Vicidial)",
-    "company": "RingVex LLC",
-    "url": "https://www.getonbrd.com/jobs/lead-voip-engineer-asterisk-vicidial-ringvex-llc-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-26",
-    "category": "General",
-    "tags": [],
-    "salary": "$5,000 - $7,000",
-    "source": "Get on Board"
-  },
-  {
     "id": "9b8d8ad11d15",
     "title": "Infrastructure Software Engineer, Orchestration",
     "company": "Dropbox",
@@ -2641,40 +2257,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "66a998ea36e0",
-    "title": "Full-Stack SeniorNode.js, TypeScript y React. con IA",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-seniornode-js-typescript-y-react-con-ia-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-26",
-    "category": "Fullstack",
-    "tags": [
-      "TypeScript",
-      "React"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "fbf773f72c5e",
-    "title": "Front-end Engineer (React + TypeScript)",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/frontend-engineer-react-typescript-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-26",
-    "category": "Frontend",
-    "tags": [
-      "TypeScript",
-      "React"
-    ],
-    "salary": "$2,800 - $3,600",
-    "source": "Get on Board"
   },
   {
     "id": "e46dd3ee5874",
@@ -2747,20 +2329,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "4d10ef7e3e5b",
-    "title": "Arquitecto de Software Cl",
-    "company": "Imagemaker",
-    "url": "https://www.getonbrd.com/jobs/arquitecto-de-software-cl-imagemaker-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-26",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "0af987c9348e",
     "title": "Solution Architect, New Logo (Presales)",
     "company": "JFrog",
@@ -2805,34 +2373,6 @@
     "source": "Working Nomads"
   },
   {
-    "id": "ef4419381eb1",
-    "title": "Product Development Engineer",
-    "company": "Healthatom",
-    "url": "https://www.getonbrd.com/jobs/software-development-engineer-healthatom-remote-7fe9",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-25",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "d201f317791b",
-    "title": "Back-end Developer",
-    "company": "Apside",
-    "url": "https://www.getonbrd.com/jobs/backend-developer-apside-remote-85f0",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-25",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$900 - $1,200",
-    "source": "Get on Board"
-  },
-  {
     "id": "56e43ec7d391",
     "title": "WordPress Theme & Plugin Developer",
     "company": "Steward Web Development",
@@ -2865,34 +2405,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "1aa5c8dcca97",
-    "title": "Software Engineer Technical Lead Data Acquisition",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-technical-lead-data-acquisition-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-24",
-    "category": "General",
-    "tags": [],
-    "salary": "$4,500 - $5,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "4a7a1339b021",
-    "title": "Senior Software Engineer Data Acquisition Team",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-data-acquisition-team-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-24",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,700 - $4,300",
-    "source": "Get on Board"
-  },
-  {
     "id": "e20ab2deeb9e",
     "title": "Senior Security Engineer, Offensive Security",
     "company": "Dropbox",
@@ -2907,20 +2419,6 @@
     ],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "526587513329",
-    "title": "Engineering Manager, Data Acquisition Livecheck",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/engineering-manager-data-acquisition-livecheck-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-24",
-    "category": "General",
-    "tags": [],
-    "salary": "$6,700 - $8,000",
-    "source": "Get on Board"
   },
   {
     "id": "0d4ff8a070b3",
@@ -3051,76 +2549,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "d8f77fa20ca9",
-    "title": "Desarrollador/a Full-Stack (NestJS + Angular/React)",
-    "company": "WiTi",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-nestjs-angular-react-witi-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-23",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Angular"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c14e8bcc29f1",
-    "title": "Desarrollador/a Front-end (Angular o React · TypeScript)",
-    "company": "WiTi",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-frontend-angular-o-react-typescript-witi-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-23",
-    "category": "Frontend",
-    "tags": [
-      "TypeScript",
-      "React",
-      "Angular"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "52ffcf076ba2",
-    "title": "Desarrollador Full-Stack Junior (Python, Django, React)",
-    "company": "Magnet",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-junior-python-django-react-magnet-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-11-23",
-    "category": "Fullstack",
-    "tags": [
-      "Python",
-      "React",
-      "Django"
-    ],
-    "salary": "$1,600 - $1,900",
-    "source": "Get on Board"
-  },
-  {
-    "id": "b5ff50ba87a7",
-    "title": "Back-end Developer (Java/Spring Boot/apigee)",
-    "company": "42Labs",
-    "url": "https://www.getonbrd.com/jobs/back-end-developer-java-springboot-apigee-42labs-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-23",
-    "category": "Backend",
-    "tags": [
-      "Java",
-      "Spring"
-    ],
-    "salary": null,
-    "source": "Get on Board"
   },
   {
     "id": "dda921d280b5",
@@ -3369,37 +2797,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "43293b37230e",
-    "title": "Desarrollador Back-end",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-backend-bc-tecnologia-santiago-a1eb",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-20",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$2,000 - $2,200",
-    "source": "Get on Board"
-  },
-  {
-    "id": "8ff95c6fa358",
-    "title": "Technical Lead (Python, AWS, API)",
-    "company": "42Labs",
-    "url": "https://www.getonbrd.com/jobs/technical-lead-python-aws-api-42labs-santiago-vina-del-mar-rancagua",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-19",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Python",
-      "AWS"
-    ],
-    "salary": "$2,200 - $2,800",
-    "source": "Get on Board"
-  },
-  {
     "id": "89137bb804e3",
     "title": "Staff Software Engineer",
     "company": "CircleCI",
@@ -3520,48 +2917,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "40268f24a430",
-    "title": "Senior Product Engineer",
-    "company": "Kudert",
-    "url": "https://www.getonbrd.com/jobs/senior-product-engineer-kudert-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-18",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,000 - $2,200",
-    "source": "Get on Board"
-  },
-  {
-    "id": "40f0d7c0c469",
-    "title": "Lead Microsoft 365 Project Engineer",
-    "company": "Synogen Solutions",
-    "url": "https://www.getonbrd.com/jobs/senior-technical-project-manager-microsoft-365-synogen-solutions-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-18",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,000 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "3251a45fd6b0",
-    "title": "Software Engineer (6 Meses)",
-    "company": "Grupo Lagos",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-grupo-lagos-santiago-543b",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-17",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,300 - $1,800",
-    "source": "Get on Board"
-  },
-  {
     "id": "c6181f5a373c",
     "title": "Staff DevOps Engineer",
     "company": "Bloomreach",
@@ -3576,20 +2931,6 @@
     ],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "352a28f91ed9",
-    "title": "Senior Engineering Manager",
-    "company": "EVEN",
-    "url": "https://www.getonbrd.com/jobs/senior-engineering-manager-even-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-16",
-    "category": "General",
-    "tags": [],
-    "salary": "$8,500 - $9,000",
-    "source": "Get on Board"
   },
   {
     "id": "f928668f52e3",
@@ -3624,34 +2965,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "f2f9c8122eb7",
-    "title": "Ingeniero(a) Full-Stack",
-    "company": "Ameris Capital",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-a-full-stack-ameris-capital-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-16",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,000 - $1,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f66a9a76620e",
-    "title": "Ingeniero de Software Senior",
-    "company": "INTEGRATZ",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-de-software-senior-integratz-vina-del-mar-2278",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-16",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,200 - $4,000",
-    "source": "Get on Board"
-  },
-  {
     "id": "d80a42be4ae6",
     "title": "Head of Technology",
     "company": "Sanctuary Computer",
@@ -3664,36 +2977,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "09f480383172",
-    "title": "Full-Stack Developer",
-    "company": "Blueworks CRM",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-blueworks-crm-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-16",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,200 - $1,800",
-    "source": "Get on Board"
-  },
-  {
-    "id": "6c43f2cf93cb",
-    "title": "Desarrollador Full-Stack Senior Java + AngularJS",
-    "company": "3IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-java-angularjs-3it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-16",
-    "category": "Fullstack",
-    "tags": [
-      "Java"
-    ],
-    "salary": "$2,200 - $2,700",
-    "source": "Get on Board"
   },
   {
     "id": "4e0671a7291d",
@@ -3776,24 +3059,6 @@
     "source": "Working Nomads"
   },
   {
-    "id": "0418ede48e52",
-    "title": "Full-Stack Semi Senior – Node.js / TypeScript / React / IA",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-bc-tecnologia-santiago-b211",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-11-13",
-    "category": "Fullstack",
-    "tags": [
-      "TypeScript",
-      "React",
-      "Node"
-    ],
-    "salary": "$2,000+",
-    "source": "Get on Board"
-  },
-  {
     "id": "4d99818660e1",
     "title": "Director, Solutions Engineering",
     "company": "RHONDOS Inc",
@@ -3820,64 +3085,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "a95981d7a6b5",
-    "title": "Automation Engineer (Híbrido 3x2, Las Condes)",
-    "company": "ProntoPaga",
-    "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-13",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "3092aaa96523",
-    "title": "Senior Software Engineer Back-end / Tech Lead",
-    "company": "Capital Express",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-backend-tech-lead-capital-express-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-12",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$2,400 - $3,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "54fad654b25e",
-    "title": "Full-Stack Developer GCP (Inglés Avanzado)",
-    "company": "TCIT",
-    "url": "https://www.getonbrd.com/jobs/fullstack-developer-gcp-ingles-avanzado-tcit-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-12",
-    "category": "Fullstack",
-    "tags": [
-      "GCP"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "8b19c5287450",
-    "title": "Full-Stack Developer",
-    "company": "ZipISA",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-zipisa-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-12",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,200 - $3,500",
-    "source": "Get on Board"
   },
   {
     "id": "71cdc19ba3b5",
@@ -3994,23 +3201,6 @@
     "source": "Working Nomads"
   },
   {
-    "id": "9f51ad464b0e",
-    "title": "Desarrollador/a Full-Stack Java/angular",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-java-angular-bc-tecnologia-santiago-ac9f",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-10",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "c2ab51b9476d",
     "title": "Cloud Engineer",
     "company": "Knack",
@@ -4023,34 +3213,6 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "c809561d5255",
-    "title": "Wireless Engineer",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/wireless-engineer-niuro-san-salvador",
-    "location": "El Salvador · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-09",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "bda58486f2e6",
-    "title": "Web App Full-Stack Engineer",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/web-app-full-stack-engineer-niuro-remote-03c6",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-09",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
   },
   {
     "id": "892c8e36d274",
@@ -4330,38 +3492,6 @@
     "source": "Working Nomads"
   },
   {
-    "id": "7ef183615121",
-    "title": "Senior .NET Back-end Engineer (Modern Platform)",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/senior-net-backend-engineer-modern-platform-niuro-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-09",
-    "category": "Backend",
-    "tags": [
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "0891dd1dcfb2",
-    "title": "Senior .NET Back-end Developer (Legacy Platform)",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/senior-net-backend-developer-legacy-platform-niuro-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-09",
-    "category": "Backend",
-    "tags": [
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "5ff2424e4455",
     "title": "Full-Stack Platform Engineer",
     "company": "Edgewater Federal Solutions, Inc.",
@@ -4449,23 +3579,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "20d418660f07",
-    "title": "Software Engineer (.NET & Azure)",
-    "company": "Improving",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-net-azure-improving-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-06",
-    "category": "DevOps / Cloud",
-    "tags": [
-      ".NET",
-      "Azure"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
     "id": "1484ff3d02d5",
     "title": "Full-Stack Engineer",
     "company": "OpenTrain AI",
@@ -4478,1864 +3591,5 @@
     "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
-  },
-  {
-    "id": "743eb2000ff4",
-    "title": "Web Applications Programmer II (Sitecore Development Required)",
-    "company": "Golden 1 Credit Union",
-    "url": "https://weworkremotely.com/remote-jobs/golden-1-credit-union-web-applications-programmer-ii-sitecore-development-required?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": null,
-    "date": "2026-11-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "8927b16b8de1",
-    "title": "Senior Web Application Security Engineer",
-    "company": "EPAM Systems",
-    "url": "https://weworkremotely.com/remote-jobs/epam-systems-senior-web-application-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": "senior",
-    "date": "2026-11-05",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Security"
-    ],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "97645d7a4acf",
-    "title": "Desarrollador Full-Stack React",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-react-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-05",
-    "category": "Fullstack",
-    "tags": [
-      "React"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "cecca46775c3",
-    "title": "Desarrollador Full-Stack Java",
-    "company": "CI Canadá",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-java-ci-canada-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-05",
-    "category": "Fullstack",
-    "tags": [
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "1a483cf9c4d0",
-    "title": "Analista de Sistemas Full-Stack",
-    "company": "Agilesoft SpA",
-    "url": "https://www.getonbrd.com/jobs/analista-de-sistemas-full-stack-agilesoft-spa-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-05",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c920f5620f7e",
-    "title": "Desarrollador/a Full-Stack – Front-end & Datos",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-frontend-datos-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-04",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,000 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f9707bf007e2",
-    "title": "Senior .NET Engineer",
-    "company": "AutoRaptor",
-    "url": "https://www.getonbrd.com/jobs/net-engineer-autoraptor-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-11-03",
-    "category": "General",
-    "tags": [
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c8e8376cf24d",
-    "title": "Full-Stack Engineer (TypeScript/React)",
-    "company": "Dynamic Devs",
-    "url": "https://www.getonbrd.com/jobs/full-stack-engineer-typescript-react-dynamic-devs-santiago-d476",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-03",
-    "category": "Fullstack",
-    "tags": [
-      "TypeScript",
-      "React"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "6f6b5afa9042",
-    "title": "Full-Stack Developer Semi Senior",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-semi-senior-factor-it-santiago-00d4",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-11-03",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "12af97b285de",
-    "title": "Desarrollador/a Full-Stack",
-    "company": "Xintec",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-xintec-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-03",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "0e40863dc208",
-    "title": "AI Engineering Lead",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/ai-engineering-lead-niuro-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-11-03",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": "$5,500 - $6,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "3ba35a9f0321",
-    "title": "Full-Stack Senior con IA & Agentes",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-senior-con-ia-agentes-bc-tecnologia-remote-9cff",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-30",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "f7e011939a89",
-    "title": "Back-end Senior Java – Apigee y GCP",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/backend-developer-senior-java-25-spring-boot-3-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-30",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Java",
-      "GCP"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "50f3ed150c0c",
-    "title": "Senior JavaScript Developer",
-    "company": "LeytonMedia",
-    "url": "https://www.getonbrd.com/jobs/senior-javascript-developer-leytonmedia-santiago-d2d0",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-29",
-    "category": "General",
-    "tags": [
-      "JavaScript"
-    ],
-    "salary": "$3,100 - $4,800",
-    "source": "Get on Board"
-  },
-  {
-    "id": "392174d253db",
-    "title": "Full-Stack Software Engineer",
-    "company": "Llamabara Tech SAC",
-    "url": "https://www.getonbrd.com/jobs/full-stack-software-engineer-llamabara-tech-sac-lima",
-    "location": "Peru · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-29",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,500 - $2,100",
-    "source": "Get on Board"
-  },
-  {
-    "id": "b1eecc81f2a4",
-    "title": "Developer Full-Stack",
-    "company": "BICE VIDA",
-    "url": "https://www.getonbrd.com/jobs/developer-full-stack-bice-vida-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-29",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "287290d761a9",
-    "title": "Desarrollador Back-end",
-    "company": "3IT",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-backend-3it-santiago-ea61",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-29",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$2,000 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f3572ba749d3",
-    "title": "Arquitecto de Integración (Software)",
-    "company": "Devsu",
-    "url": "https://www.getonbrd.com/jobs/arquitecto-de-integracion-software-sector-ban-devsu-quito",
-    "location": "Ecuador · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-29",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "16d8a877042a",
-    "title": "Back-end Developer para Datos Industriales",
-    "company": "Detroit S.A.",
-    "url": "https://www.getonbrd.com/jobs/back-end-developer-para-datos-industriales-detroit-s-a-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-28",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$2,000 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "61298308acff",
-    "title": "Junior Back-end Engineer Santiago",
-    "company": "Krunchbox",
-    "url": "https://www.getonbrd.com/jobs/junior-backend-engineer-santiago-krunchbox-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-10-27",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$1,400 - $2,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "92189b9c0d4d",
-    "title": "Desarrollador/a Full-Stack",
-    "company": "Financia Capital",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-financia-capital-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-27",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,700 - $2,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "255d4393ab3b",
-    "title": "Senior Software Engineer – Serverless Workflow",
-    "company": "Hyqoo",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-serverless-workflow-hyqoo-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-26",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,000 - $4,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "1e7323091b42",
-    "title": "Full-Stack Engineer Senior (Node.js, React, AWS)",
-    "company": "Continuum",
-    "url": "https://www.getonbrd.com/jobs/fullstack-engineer-senior-node-js-react-aws-continuum-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-26",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Node",
-      "AWS"
-    ],
-    "salary": "$3,000 - $3,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "39f858f21505",
-    "title": "Desarrollador/a Full-Stack – Angular / .NET / Azure (Perú)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-angular-net-azure-peru-bc-tecnologia-lima-3961",
-    "location": "Peru · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-26",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      ".NET",
-      "Azure"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "763dc3cf51f7",
-    "title": "Technical Lead Senior",
-    "company": "Bci",
-    "url": "https://www.getonbrd.com/jobs/technical-lead-senior-bci-santiago-3e19",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-10-21",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "385709be9492",
-    "title": "Desarrollador Full-Stack",
-    "company": "Grafton Latam",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-grafton-latam-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-21",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,300 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "fea602094ebe",
-    "title": "Ingeniero Full-Stack Laravel/Vue",
-    "company": "PoderJudicialVirtual.com",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-full-stack-laravel-vue-poderjudicialvirtual-com-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-20",
-    "category": "Fullstack",
-    "tags": [
-      "Vue",
-      "Laravel"
-    ],
-    "salary": "$2,000 - $3,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "3dcf91af23db",
-    "title": "Desarrollador Full-Stack Liferay LATAM",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-liferay-bc-tecnologia-santiago",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-20",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "31b0370ab4c0",
-    "title": "Junior Integrations Developer",
-    "company": "Inversiones Vertice Limitada",
-    "url": "https://www.getonbrd.com/jobs/junior-integrations-developer-inversiones-vertice-limitada-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-10-19",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,000 - $1,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "73466a0f38f7",
-    "title": "Technical Lead (Back-end Hubspot Integrations & Migrations)",
-    "company": "Wendt Partners",
-    "url": "https://www.getonbrd.com/jobs/technical-lead-backend-hubspot-integrations-migrations-wendt-partners-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-10-17",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$3,000 - $5,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "606218292344",
-    "title": "Software Engineer",
-    "company": "Examedi",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-examedi-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-15",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,600 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "a8284529a7e1",
-    "title": "Senior Software Engineer",
-    "company": "Solvo Global",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-solvo-global-ciudad-de-mexico-552f",
-    "location": "Mexico · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-14",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,000 - $3,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "3ebd48791eac",
-    "title": "Senior Product Engineer",
-    "company": "Chipax",
-    "url": "https://www.getonbrd.com/jobs/senior-product-engineer-chipax-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-14",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,800 - $3,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "2688c94ebb2e",
-    "title": "GTM Engineer",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/gtm-engineer-niuro-remote-9639",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-14",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "56753d49df69",
-    "title": "Desarrollador Front-end Senior",
-    "company": "TCIT",
-    "url": "https://www.getonbrd.com/jobs/senior-front-end-developer-tcit-santiago-ccfa",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-14",
-    "category": "Frontend",
-    "tags": [],
-    "salary": "$1,900 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "ad8644fb5906",
-    "title": "Developer Java",
-    "company": "BICE VIDA",
-    "url": "https://www.getonbrd.com/jobs/developer-java-bice-vida-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-13",
-    "category": "Backend",
-    "tags": [
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "e6879de759b9",
-    "title": "Developer Front-end",
-    "company": "BICE VIDA",
-    "url": "https://www.getonbrd.com/jobs/developer-frontend-bice-vida-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-10",
-    "category": "Frontend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "7771f1150fcd",
-    "title": "Tech Lead Outsystems con Inglés y Español (LATAM)",
-    "company": "I2B Technologies",
-    "url": "https://www.getonbrd.com/jobs/tech-lead-outsystems-con-ingles-y-espanol-latam-i2b-technologies-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-10-07",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "87db935740b7",
-    "title": "Operational Automation Engineer",
-    "company": "ComunidadFeliz",
-    "url": "https://www.getonbrd.com/jobs/operational-automation-engineer-comunidadfeliz-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-07",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,100 - $1,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "af3c75f95e06",
-    "title": "Back-end Software Engineer",
-    "company": "Zaelot",
-    "url": "https://www.getonbrd.com/jobs/backend-software-engineer-zaelot-remote-fbc2",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-07",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$4,000 - $6,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "d5dfea7a98bb",
-    "title": "Head of Product Engineering",
-    "company": "IT Trusted Partner",
-    "url": "https://www.getonbrd.com/jobs/head-of-product-engineering-it-trusted-partner-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-10-06",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,500 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "ea5f8664c113",
-    "title": "Desarrollador/a Full-Stack( Node.js NestJS. Ionic, Angular)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-bc-tecnologia-santiago-8935",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-06",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "b964498b4c13",
-    "title": "Desarrollador Front-end SEO y Tracking",
-    "company": "DSAC Chile",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-front-end-seo-y-tracking-dsac-chile-bogota",
-    "location": "Colombia · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-06",
-    "category": "Frontend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "5728668962d7",
-    "title": "Back-end Senior – GCP & Microservices",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/backend-senior-gcp-microservices-factor-it-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-06",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "GCP"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c99b6914ff41",
-    "title": "Senior Outsystems Developer con Inglés y Español",
-    "company": "I2B Technologies",
-    "url": "https://www.getonbrd.com/jobs/senior-outsystems-developer-con-ingles-y-espanol-i2b-technologies-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-10-05",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "de2d277b903d",
-    "title": "Desarrollador/a Full-Stack (Node.js/angular)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-node-angular-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-01",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "eaea4493e74d",
-    "title": "AI Automation Engineer — Contract",
-    "company": "Blupax Pharmaceuticals",
-    "url": "https://www.getonbrd.com/jobs/ai-automation-engineer-contract-blupax-pharmaceuticals-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-10-01",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "56ce292c2b19",
-    "title": "Senior Outsystems Solution Architect con Inglés y Español",
-    "company": "I2B Technologies",
-    "url": "https://www.getonbrd.com/jobs/outsystems-solution-architect-i2b-technologies-remote-c9f1",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-30",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "b51471c4a374",
-    "title": "Ingeniero Full-Stack Semi Senior Laravel React",
-    "company": "rFlex.io",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-full-stack-semi-senior-laravel-react-rflex-io-santiago-bd8c",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-09-30",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Laravel"
-    ],
-    "salary": "$2,100 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "c05ea1908a66",
-    "title": "Desarrollador Full-Stack (Híbrido)",
-    "company": "Agilesoft SpA",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-hibrido-agilesoft-spa-santiago-d50c",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-30",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "d460894354f6",
-    "title": "Desarrollador Back-end Java / Quarkus / Kafka",
-    "company": "Agilesoft SpA",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-back-end-agilesoft-spa-remote-b90b",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-30",
-    "category": "Backend",
-    "tags": [
-      "Java",
-      "Kafka"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "665e93d0d2b2",
-    "title": "Ingeniero de Software Senior",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-de-software-senior-checkr-santiago-e09f",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-29",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,000 - $4,200",
-    "source": "Get on Board"
-  },
-  {
-    "id": "09ef502f6d96",
-    "title": "Front-end Engineer",
-    "company": "Cumplo",
-    "url": "https://www.getonbrd.com/jobs/frontend-engineer-cumplo-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-29",
-    "category": "Frontend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "47ef3a12fdac",
-    "title": "Senior Forward Deployed Engineer",
-    "company": "Niuro",
-    "url": "https://www.getonbrd.com/jobs/forward-deployed-engineer-niuro-remote-87ec",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-28",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,500 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "ce86e73d837c",
-    "title": "Developer Back-end Python + Fastapi",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/developer-back-end-python-fastapi-bc-tecnologia-remote",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-28",
-    "category": "Backend",
-    "tags": [
-      "Python",
-      "FastAPI"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "48838559831a",
-    "title": "Back-end Data Engineer (Java)",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/backend-data-engineer-java-factor-it-lima",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-28",
-    "category": "AI / Data",
-    "tags": [
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "41f7af1f889f",
-    "title": "Arquitecto de Software/ Líder Técnico Java Senior",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/arquitecto-de-software-lider-tecnico-java-senior-bc-tecnologia-santiago-d401",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-09-28",
-    "category": "Backend",
-    "tags": [
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "d3e643dfbe67",
-    "title": "Developer Full-Stack Tribu Producto",
-    "company": "BICE VIDA",
-    "url": "https://www.getonbrd.com/jobs/developer-full-stack-tribu-producto-bice-vida-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-25",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "a65fc8abb801",
-    "title": "Back-end Developer Senior",
-    "company": "Factor IT",
-    "url": "https://www.getonbrd.com/jobs/backend-developer-senior-factor-it-santiago-d533",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-25",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "752782291bea",
-    "title": "Software Engineer (Node.js/React)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-node-js-react-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-24",
-    "category": "Frontend",
-    "tags": [
-      "React",
-      "Node"
-    ],
-    "salary": "$2,800 - $2,900",
-    "source": "Get on Board"
-  },
-  {
-    "id": "92b8546e5a51",
-    "title": "Software Engineer (Node.js/NestJS)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-node-js-nestjs-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-24",
-    "category": "Backend",
-    "tags": [
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "a759bf969d52",
-    "title": "Senior React Developer (Inglés) Commerce Team",
-    "company": "Smith",
-    "url": "https://www.getonbrd.com/jobs/sr-react-developer-ingles-intermedio-e-commerce-smith-remote-7b09",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-24",
-    "category": "Frontend",
-    "tags": [
-      "React"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "ac275d5629f1",
-    "title": "Front-end Developer (Web y BD)",
-    "company": "Detroit S.A.",
-    "url": "https://www.getonbrd.com/jobs/front-end-developer-web-y-bd-detroit-s-a-lima-puerto-montt-santiago",
-    "location": "Chile, Peru · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-24",
-    "category": "Frontend",
-    "tags": [],
-    "salary": "$2,000 - $2,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "b888c9e75498",
-    "title": "Fractional Full-Stack Engineer",
-    "company": "Valsnapp",
-    "url": "https://www.getonbrd.com/jobs/fractional-full-stack-engineer-valsnapp-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-24",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "231ca5e8a69a",
-    "title": "Desarrollador Full-Stack Laravel",
-    "company": "Usercode SpA",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-laravel-usercode-spa-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-24",
-    "category": "Fullstack",
-    "tags": [
-      "Laravel"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "108bf18c742d",
-    "title": "Technical Lead Full-Stack",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/technical-lead-full-stack-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-09-23",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$3,500 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "474d135c2b91",
-    "title": "Software Engineer Semi Senior",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-semi-senior-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-09-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,000 - $2,400",
-    "source": "Get on Board"
-  },
-  {
-    "id": "43e9f74d64ce",
-    "title": "Ingeniero Senior Back-end",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-senior-backend-checkr-santiago-c60a",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-23",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$3,700 - $4,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "6ff3cf9b8eb9",
-    "title": "Front-end Software Engineer",
-    "company": "Zaelot",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-zaelot-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-23",
-    "category": "Frontend",
-    "tags": [],
-    "salary": "$4,000 - $6,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "649e7abe92b8",
-    "title": "Senior Go Software Engineer",
-    "company": "The Configurations Lab",
-    "url": "https://www.getonbrd.com/jobs/senior-software-engineer-the-configurations-lab-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-21",
-    "category": "Backend",
-    "tags": [
-      "Go"
-    ],
-    "salary": "$5,000 - $7,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "7fd1057adf78",
-    "title": "Principal Engineer",
-    "company": "Cocoon",
-    "url": "https://www.getonbrd.com/jobs/principal-engineer-cocoon-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-09-21",
-    "category": "General",
-    "tags": [],
-    "salary": "$7,100 - $9,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "cd1bb109edcd",
-    "title": "Desarrollador/a Drupal Full-Stack",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-drupal-full-stack-bc-tecnologia-lima",
-    "location": "Peru · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-15",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "6b8bffae70c1",
-    "title": "Full-Stack Developer – Python / Fastapi / React",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/fullstack-developer-python-fastapi-react-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-14",
-    "category": "Fullstack",
-    "tags": [
-      "Python",
-      "React",
-      "FastAPI"
-    ],
-    "salary": "$2,500 - $2,800",
-    "source": "Get on Board"
-  },
-  {
-    "id": "1cae27b5cde7",
-    "title": "Senior Full-Stack Engineer",
-    "company": "LDD",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-ldd-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-13",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$3,500 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f7f7aec9953e",
-    "title": "Developer – Dynamics 365 & Integraciones",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/senior-backend-developer-dynamics-365-i-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-11",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "5a24aae039d8",
-    "title": "Desarrollador(a) Back-end",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-backend-bc-tecnologia-lima",
-    "location": "Peru · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-11",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "de263a55559b",
-    "title": "Desarrollador Full-Stack (React, Spring Boot, Oracle DB)",
-    "company": "SONDA",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-react-spring-boot-oracle-db-sonda-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-10",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Spring"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "309f32f900a0",
-    "title": "Forward Deployed Engineer",
-    "company": "Diverse Programmers",
-    "url": "https://www.getonbrd.com/jobs/forward-deployed-engineer-diverse-programmers-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-09",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,500 - $3,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "b438fe6c8300",
-    "title": "Full-Stack Developer – Node.js / TypeScript / React / AWS",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/fullstack-developer-node-js-typescript-react-aws-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-08",
-    "category": "Fullstack",
-    "tags": [
-      "TypeScript",
-      "React",
-      "Node",
-      "AWS"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "f64f4837c5c2",
-    "title": "E-commerce Developer",
-    "company": "Fullkom",
-    "url": "https://www.getonbrd.com/jobs/e-commerce-developer-fullkom-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-08",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,300 - $1,800",
-    "source": "Get on Board"
-  },
-  {
-    "id": "e6f685c1e90b",
-    "title": "Desarrollador/a Full-Stack Node.js",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-node-js-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-08",
-    "category": "Fullstack",
-    "tags": [
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "02a209d1790d",
-    "title": "Desarrollador Full-Stack (MEAN)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-mean-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-08",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "6377f61c30b7",
-    "title": "Software Engineer II",
-    "company": "Dugu",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-ii-dugu-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-05",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,400 - $5,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "ed9617bf6aaa",
-    "title": "Full-Stack C#/.NET + React — Freelance 4 Meses",
-    "company": "Continuum",
-    "url": "https://www.getonbrd.com/jobs/fullstack-c-net-react-freelance-4-meses-remoto-continuum-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-05",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "C#",
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "06fd5e12f745",
-    "title": "Ingeniero de Software Mid Senior",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-de-software-mid-senior-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-09-04",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,600 - $3,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "2315405e48d1",
-    "title": "Senior Full-Stack Engineer",
-    "company": "Vequity",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-vequity-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-09-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$3,000 - $5,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "27b621e014e6",
-    "title": "Programador Full-Stack (Contabilidad)",
-    "company": "C&D Agromanagement",
-    "url": "https://www.getonbrd.com/jobs/programador-fullstack-contabilidad-c-d-agromanagement-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-09-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$1,500 - $2,200",
-    "source": "Get on Board"
-  },
-  {
-    "id": "0035ed657dc7",
-    "title": "Front-end Developer React / Next.JS (SEO)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/front-end-developer-react-next-js-seo-bc-tecnologia-buenos-aires",
-    "location": "Argentina · Hybrid",
-    "region": "argentina",
-    "seniority": null,
-    "date": "2026-09-01",
-    "category": "Frontend",
-    "tags": [
-      "React",
-      "Next.js"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "2c3789a8efc7",
-    "title": "Software Engineer",
-    "company": "Carvuk",
-    "url": "https://www.getonbrd.com/jobs/software-engineer-carvuk-santiago-154f",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-31",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,000 - $2,900",
-    "source": "Get on Board"
-  },
-  {
-    "id": "c5b5f9514e21",
-    "title": "Desarrollador Full-Stack Semi Senior",
-    "company": "HF Solutions",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-semi-senior-hf-solutions-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-08-31",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "2e0d2c3b9553",
-    "title": "Senior Full-Stack Engineer (Go + Next.JS + React Native)",
-    "company": "California Injury Group, APC",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-go-react-native-california-injury-group-apc-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-28",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "React Native",
-      "Next.js",
-      "Go"
-    ],
-    "salary": "$3,500 - $5,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "08cee7e552b9",
-    "title": "Desarrollador Full-Stack Senior Java/angular",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-senior-java-angular-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-28",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "9ec567db10e1",
-    "title": "Back-end Developer – TypeScript / NestJS + IA Generati",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/backend-developer-typescript-nestjs-ia-generati-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-28",
-    "category": "Backend",
-    "tags": [
-      "TypeScript"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "82167d065d9b",
-    "title": "Ingeniero/a de Software C/C++",
-    "company": "ATENTUS",
-    "url": "https://www.getonbrd.com/jobs/ingeniero-a-de-software-c-c-atentus-cordoba-buenos-aires-mendoza-santiago",
-    "location": "Chile, Argentina · Hybrid",
-    "region": "argentina",
-    "seniority": null,
-    "date": "2026-08-27",
-    "category": "General",
-    "tags": [],
-    "salary": "$1,500 - $2,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "83cd62b7a71e",
-    "title": "Senior Back-end Developer – TypeScript / NestJS",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/senior-backend-developer-typescript-nestjs-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-26",
-    "category": "Backend",
-    "tags": [
-      "TypeScript"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "37b82e591d90",
-    "title": "Full-Stack Developer",
-    "company": "Laboratorio Laboral SPA",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-laboratorio-laboral-spa-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-24",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$2,500 - $2,700",
-    "source": "Get on Board"
-  },
-  {
-    "id": "af9c56b8ba1f",
-    "title": "Head of Engineering Kastor",
-    "company": "KASTOR SPA",
-    "url": "https://www.getonbrd.com/jobs/vp-of-engineering-kastor-acp-s-a-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "lead",
-    "date": "2026-08-20",
-    "category": "General",
-    "tags": [],
-    "salary": "$3,000 - $4,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "7f96486d809f",
-    "title": "WordPress Content Publishing Specialist / Junior Front-end D",
-    "company": "Josh Brown Consulting",
-    "url": "https://www.getonbrd.com/jobs/wordpress-content-publishing-specialist-junior-front-end-d-josh-brown-consulting-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-08-19",
-    "category": "Frontend",
-    "tags": [
-      "WordPress"
-    ],
-    "salary": "$1,200 - $1,500",
-    "source": "Get on Board"
-  },
-  {
-    "id": "f1dd6268820b",
-    "title": "Full-Stack Developer Python Node.js",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-python-nodejs-bc-tecnologia-santiago",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-19",
-    "category": "Fullstack",
-    "tags": [
-      "Python",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c67ec3990efc",
-    "title": "Desarrollador(a) Full-Stack – IA / React / Node.js",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-ia-react-node-js-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-19",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Node"
-    ],
-    "salary": "$3,000 - $3,300",
-    "source": "Get on Board"
-  },
-  {
-    "id": "8de17addb1ac",
-    "title": "Full-Stack Developer AWS",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-aws-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-18",
-    "category": "Fullstack",
-    "tags": [
-      "AWS"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "27a44c966cf0",
-    "title": "Sr Software Engineer Devx",
-    "company": "Checkr",
-    "url": "https://www.getonbrd.com/jobs/sr-software-engineer-devx-checkr-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-14",
-    "category": "General",
-    "tags": [],
-    "salary": "$4,000 - $5,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "eb5da15c9577",
-    "title": "Desarrollador/a Full-Stack (Semi Senior / Senior)",
-    "company": "TIMINING",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-semi-senior-senior-timining-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-08-13",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "3a7fe672e273",
-    "title": "Desarrollador/a Back-end Junior",
-    "company": "Inversiones Vertice Limitada",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-backend-junior-inversiones-vertice-limitada-santiago",
-    "location": "Chile · No remote",
-    "region": "latam",
-    "seniority": "junior",
-    "date": "2026-08-11",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$1,200 - $1,600",
-    "source": "Get on Board"
-  },
-  {
-    "id": "03dc1696d731",
-    "title": "Arquitecto/a de Software Cloud AWS",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/arquitecto-a-de-software-cloud-aws-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-08-10",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "AWS"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "4633888e694c",
-    "title": "Senior Full-Stack Engineer",
-    "company": "Bavardio",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-engineer-bavardio-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-06",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": "$4,000 - $6,000",
-    "source": "Get on Board"
-  },
-  {
-    "id": "3fe0dccc02ca",
-    "title": "Senior Full-Stack Node.js/GCP",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/senior-fullstack-node-js-gcp-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-08-03",
-    "category": "Fullstack",
-    "tags": [
-      "Node",
-      "GCP"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "0c5a5c71dd4a",
-    "title": "Desarrollador Full-Stack",
-    "company": "SONDA",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullstack-sonda-santiago-333d",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-07-30",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "5033a1c35154",
-    "title": "Desarrollador Full-Stack Node.js / Angular",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-node-js-angular-bc-tecnologia-remote-2c3b",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-07-27",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "2ac25b808560",
-    "title": "Senior Back-end Engineer (Node.js / TypeScript / AWS)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/senior-backend-engineer-node-js-typescript-aws-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-07-13",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "TypeScript",
-      "Node",
-      "AWS"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "5b35861ec743",
-    "title": "Desarrollador(a) Full-Stack Java/React",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-java-react-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-07-09",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Java"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "707a2d5c595b",
-    "title": "Desarrollador Full-Stack – React | Node.js | IA (LATAM)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-full-stack-react-node-js-ia-latam-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-06-26",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "c2a261ec00f7",
-    "title": "Salesforce Developer",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollo-salesforce-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-06-25",
-    "category": "General",
-    "tags": [
-      "Salesforce"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "7af0977e7724",
-    "title": "Senior Full-Stack NestJS React (LATAM)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/senior-full-stack-nestjs-react-latam-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-06-17",
-    "category": "Fullstack",
-    "tags": [
-      "React"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "b3fe3978d5ea",
-    "title": "Full-Stack Developer Senior (LATAM)",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-senior-latam-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-06-17",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "6f08dbc22159",
-    "title": "Full-Stack Developer",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/full-stack-developer-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-06-12",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "473adfeece78",
-    "title": "Desarrollador/a Full-Stack con IA",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-fullstack-con-ia-bc-tecnologia-remote",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-06-01",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "d627f52253f1",
-    "title": "Full-Stack Senior Node.js",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/fullstack-senior-node-js-gcp-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-05-28",
-    "category": "Fullstack",
-    "tags": [
-      "Node"
-    ],
-    "salary": "$2,500 - $2,700",
-    "source": "Get on Board"
-  },
-  {
-    "id": "e4d15b62292e",
-    "title": "Desarrollador/a Full-Stack",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-bc-tecnologia-remote-6f97",
-    "location": "Remote · Fully remote",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-05-26",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "6686c012f329",
-    "title": "Desarrollador(a) Full-Stack",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-full-stack-bc-tecnologia-santiago-89e8",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-05-21",
-    "category": "Fullstack",
-    "tags": [],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "75145b885064",
-    "title": "Full-Stack Developer Angular Node.js",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-fullsatck-bc-tecnologia-remote",
-    "location": "Remote · Remote (local)",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-05-20",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "Node"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "ea332ae21f48",
-    "title": "Desarrollador Back-end .NET",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-backend-net-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-05-19",
-    "category": "Backend",
-    "tags": [
-      ".NET"
-    ],
-    "salary": null,
-    "source": "Get on Board"
-  },
-  {
-    "id": "e8d4cb91297f",
-    "title": "Back-end Integration Developer",
-    "company": "BC Tecnología",
-    "url": "https://www.getonbrd.com/jobs/backend-integration-developer-bc-tecnologia-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-05-18",
-    "category": "Backend",
-    "tags": [],
-    "salary": "$2,500 - $2,800",
-    "source": "Get on Board"
   }
 ]
