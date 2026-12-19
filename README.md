@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![Security](https://img.shields.io/badge/Security-46%20vacantes-indigo) ![React](https://img.shields.io/badge/React-27%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-26%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-17%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-15%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-14%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-13%20vacantes-indigo)
+![Security](https://img.shields.io/badge/Security-46%20vacantes-indigo) ![React](https://img.shields.io/badge/React-26%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-24%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-17%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-15%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-14%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-13%20vacantes-indigo)
 
-<sub>437 ofertas activas · 7 fuentes · 27% con salario publicado · actualizado cada 6 h</sub>
+<sub>434 ofertas activas · 7 fuentes · 30% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-12-19 16:51 UTC** · Ofertas activas: **437***
+*Última actualización automática: **2026-12-19 21:06 UTC** · Ofertas activas: **434***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[Technical Support Engineer 3](https://himalayas.app/companies/twilio/jobs/technical-support-engineer-3?utm_source=api)** | Twilio | `General` | - | United States | 19/12/2026 |
+| **[Web Application Developer / Analyst](https://himalayas.app/companies/general-dynamics-information-technology/jobs/web-application-developer-analyst?utm_source=api)** | General Dynamics Information Technology | `General` | - | United States | 19/12/2026 |
+| **[Undergrad Co-op Engineering](https://himalayas.app/companies/amgen/jobs/undergrad-co-op-engineering?utm_source=api)** | Amgen | `General` | - | United States | 19/12/2026 |
+| **[Test Engineer - Mid](https://himalayas.app/companies/general-dynamics-information-technology/jobs/test-engineer-mid?utm_source=api)** | General Dynamics Information Technology | `General` | - | United States | 19/12/2026 |
+| **[Test Engineer - Jr](https://himalayas.app/companies/general-dynamics-information-technology/jobs/test-engineer-jr?utm_source=api)** | General Dynamics Information Technology | `General` | - | United States | 19/12/2026 |
 | **[Technical Manager - Platform Services Mobile Foundations](https://jobicy.com/jobs/170033-technical-manager-platform-services-mobile-foundations-2)** | Wellhub | `Mobile` | - | Brazil | 19/12/2026 |
-| **[Systems Software Analyst](https://himalayas.app/companies/ngc/jobs/systems-software-analyst?utm_source=api)** | Northrop Grumman | `General` | - | United States | 19/12/2026 |
-| **[Staff Security Engineer](https://himalayas.app/companies/orbis-operations-llc/jobs/staff-security-engineer?utm_source=api)** | Orbis Operations LLC | `DevOps / Cloud` | `Security` | Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria… | 19/12/2026 |
-| **[Staff Data Engineer](https://himalayas.app/companies/vannevar-labs/jobs/staff-data-engineer?utm_source=api)** | Vannevar Labs | `AI / Data` | - | United States | 19/12/2026 |
+| **[Sr. Principal Cloud Developer](https://himalayas.app/companies/general-dynamics-information-technology/jobs/sr-principal-cloud-developer?utm_source=api)** | General Dynamics Information Technology | `DevOps / Cloud` | - | United States | 19/12/2026 |
 | **[Sr. AI/ML Engineer (MXC)](https://jobicy.com/jobs/156953-sr-ai-ml-engineer-mxc)** | AlertMedia | `AI / Data` | `AI` `ML` | Mexico | 19/12/2026 |
-| **[Sr Software Engineer - QA Automation](https://himalayas.app/companies/moneygram/jobs/sr-software-engineer-qa-automation?utm_source=api)** | MoneyGram | `General` | - | India | 19/12/2026 |
+| **[Software Engineer Senior Principal, Online Experience](https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/software-engineer-senior-principal-online-experience?utm_source=api)** | HOME DEPOT U.S.A., INC. | `General` | - | United States | 19/12/2026 |
 | **[Software Engineer - Auth](https://jobicy.com/jobs/153449-software-engineer-auth)** | Supabase | `General` | - | Anywhere | 19/12/2026 |
 | **[Software Engineer](https://jobicy.com/jobs/155660-software-engineer-12)** | Flex | `General` | - | Brazil | 19/12/2026 |
+| **[Software Development Manager](https://himalayas.app/companies/caci-international-inc/jobs/software-development-manager?utm_source=api)** | CACI International Inc | `General` | - | United States | 19/12/2026 |
 | **[Senior iOS Software Engineer - Brazil](https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2)** | Housecall Pro | `Mobile` | `iOS` | Brazil | 19/12/2026 |
 | **[Senior Software Engineer, AI Engineer (Brazil)](https://jobicy.com/jobs/155662-senior-software-engineer-ai-engineer-brazil)** | TRM Labs | `AI / Data` | `AI` | Brazil | 19/12/2026 |
-| **[Senior Software Engineer](https://himalayas.app/companies/fluxon/jobs/senior-software-engineer-2032216182?utm_source=api)** | Fluxon | `General` | - | India | 19/12/2026 |
 | **[Senior QA Engineer](https://jobicy.com/jobs/155766-senior-qa-engineer-3)** | Airtm | `General` | - | LATAM, Canada, USA | 19/12/2026 |
-| **[Senior Project Engineer - Electrical Design](https://himalayas.app/companies/global-abb/jobs/senior-project-engineer-electrical-design?utm_source=api)** | ABB | `General` | - | Mexico | 19/12/2026 |
-| **[Senior Platform Architect (FDE) – Industrial AI](https://himalayas.app/companies/rnb-consultancy/jobs/senior-platform-architect-fde-industrial-ai?utm_source=api)** | RnB Consultancy | `AI / Data` | `AI` | United States | 19/12/2026 |
-| **[Senior PCBA Design Engineer](https://himalayas.app/companies/apptronik/jobs/senior-pcba-design-engineer?utm_source=api)** | Apptronik | `General` | - | United States | 19/12/2026 |
-| **[Senior IT Engineer (MSP+WFH + Benefits)](https://himalayas.app/companies/remotepro-ph/jobs/senior-it-engineer-msp-wfh-benefits-7528016326?utm_source=api)** | RemotePro.Ph | `General` | - | Philippines | 19/12/2026 |
-| **[Senior Full-Stack Software Engineer (m/f/div.)](https://himalayas.app/companies/bosch-group/jobs/senior-full-stack-software-engineer-m-f-div?utm_source=api)** | Bosch Group | `Fullstack` | - | Germany | 19/12/2026 |
-| **[Senior Forward Deployed Engineer · Media Integrations](https://himalayas.app/companies/galaxies-labs/jobs/senior-forward-deployed-engineer-media-integrations?utm_source=api)** | Galaxies Labs | `General` | - | Brazil | 19/12/2026 |
-| **[Senior Forward Deployed Engineer · Activation](https://himalayas.app/companies/galaxies-labs/jobs/senior-forward-deployed-engineer-activation?utm_source=api)** | Galaxies Labs | `General` | - | Brazil | 19/12/2026 |
+| **[Senior Monitoring and Observability Engineer](https://himalayas.app/companies/leidos/jobs/senior-monitoring-and-observability-engineer?utm_source=api)** | Leidos | `General` | - | United States | 19/12/2026 |
 | **[Senior Data Scientist, Full Stack (Brazil)](https://jobicy.com/jobs/155658-senior-data-scientist-full-stack-brazil)** | TRM Labs | `Fullstack` | - | Brazil | 19/12/2026 |
-| **[Senior Data Platform Engineer II (Snowflake)](https://himalayas.app/companies/aledade/jobs/senior-data-platform-engineer-ii-snowflake?utm_source=api)** | Aledade | `AI / Data` | - | United States | 19/12/2026 |
-| **[Senior Data Engineer](https://himalayas.app/companies/dataroid/jobs/senior-data-engineer?utm_source=api)** | Dataroid | `AI / Data` | - | Turkey | 19/12/2026 |
 | **[Senior Backend Software Engineer - GPS](https://jobicy.com/jobs/170027-senior-backend-software-engineer-gps)** | Wellhub | `Backend` | - | Brazil | 19/12/2026 |
-| **[Senior AI Forward Deployment Engineer](https://himalayas.app/companies/scicom-infrastructure-services-inc/jobs/senior-ai-forward-deployment-engineer?utm_source=api)** | Scicom Infrastructure Services, Inc. | `AI / Data` | `AI` | United States | 19/12/2026 |
+| **[QA Analyst - Senior](https://himalayas.app/companies/general-dynamics-information-technology/jobs/qa-analyst-senior?utm_source=api)** | General Dynamics Information Technology | `General` | - | United States | 19/12/2026 |
+| **[QA Analyst - Mid](https://himalayas.app/companies/general-dynamics-information-technology/jobs/qa-analyst-mid?utm_source=api)** | General Dynamics Information Technology | `General` | - | United States | 19/12/2026 |
+| **[Principal Growth and Strategy Solutions Architect, Commercial Energy](https://himalayas.app/companies/leidos/jobs/principal-growth-and-strategy-solutions-architect-commercial-energy?utm_source=api)** | Leidos | `Backend` | - | United States | 19/12/2026 |
+| **[Network Orchestration and Analytics Engineering Intern](https://himalayas.app/companies/leidos/jobs/network-orchestration-and-analytics-engineering-intern?utm_source=api)** | Leidos | `General` | - | United States | 19/12/2026 |
+| **[NetApp Storage Architect – SME](https://himalayas.app/companies/leidos/jobs/netapp-storage-architect-sme?utm_source=api)** | Leidos | `Backend` | - | United States | 19/12/2026 |
+| **[Manufacturing Engineer- Virtual Electrical Manufacturing](https://himalayas.app/companies/ford/jobs/manufacturing-engineer-virtual-electrical-manufacturing?utm_source=api)** | Ford | `General` | - | United States | 19/12/2026 |
+| **[ML Ops Engineer - Senior](https://himalayas.app/companies/general-dynamics-information-technology/jobs/ml-ops-engineer-senior?utm_source=api)** | General Dynamics Information Technology | `AI / Data` | `ML` | United States | 19/12/2026 |
+| **[MECM Patching Engineer](https://himalayas.app/companies/caci-international-inc/jobs/mecm-patching-engineer?utm_source=api)** | CACI International Inc | `General` | - | United States | 19/12/2026 |
 
 <!-- JOBS_END -->
 
