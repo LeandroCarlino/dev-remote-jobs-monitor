@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-18T21:47:43+00:00",
-  "total_jobs": 443,
+  "last_updated": "2026-12-19T04:46:23+00:00",
+  "total_jobs": 436,
   "top_tags": {
-    "Security": 47,
-    "React": 29,
+    "Security": 45,
+    "React": 27,
     "AI": 25,
-    "Java": 18,
+    "Java": 19,
     "Node": 17,
-    "DevOps": 15,
     "AWS": 15,
+    "DevOps": 14,
     "Python": 13,
     "TypeScript": 11,
     ".NET": 8,
@@ -16,48 +16,48 @@
     "Azure": 7,
     "GCP": 7,
     "SQL": 7,
+    "Salesforce": 6,
     "JavaScript": 6,
-    "Salesforce": 5,
+    "LLM": 5,
     "Next.js": 5,
-    "Machine Learning": 4,
     "Go": 4,
-    "Blockchain": 3
+    "Django": 3
   },
   "categories": {
-    "General": 131,
-    "DevOps / Cloud": 108,
-    "Fullstack": 99,
-    "Backend": 47,
-    "AI / Data": 39,
-    "Frontend": 17,
+    "General": 129,
+    "DevOps / Cloud": 104,
+    "Fullstack": 96,
+    "Backend": 49,
+    "AI / Data": 40,
+    "Frontend": 16,
     "Mobile": 2
   },
   "regions": {
     "latam": 232,
-    "worldwide": 135,
-    "europe": 32,
-    "usa": 25,
-    "argentina": 8,
-    "apac": 4,
-    "canada": 3,
-    "other": 3,
-    "spain": 1
+    "worldwide": 136,
+    "europe": 28,
+    "usa": 18,
+    "other": 7,
+    "argentina": 7,
+    "apac": 6,
+    "spain": 1,
+    "canada": 1
   },
   "seniority": {
-    "unknown": 179,
-    "senior": 144,
-    "lead": 86,
-    "semi": 28,
+    "unknown": 181,
+    "senior": 142,
+    "lead": 83,
+    "semi": 24,
     "junior": 6
   },
   "sources": {
     "Get on Board": 194,
     "WeWorkRemotely": 126,
-    "Himalayas": 37,
     "Jobicy": 37,
+    "Himalayas": 31,
     "Working Nomads": 23,
-    "RemoteOK": 22,
+    "RemoteOK": 21,
     "Remotive": 4
   },
-  "salary_coverage": 26
+  "salary_coverage": 27
 }
