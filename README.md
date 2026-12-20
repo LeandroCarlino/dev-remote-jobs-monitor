@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![Security](https://img.shields.io/badge/Security-47%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-30%20vacantes-indigo) ![React](https://img.shields.io/badge/React-29%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-17%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-17%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-15%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-13%20vacantes-indigo)
+![Security](https://img.shields.io/badge/Security-48%20vacantes-indigo) ![React](https://img.shields.io/badge/React-28%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-27%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-19%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-17%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-15%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-15%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-15%20vacantes-indigo)
 
-<sub>439 ofertas activas · 7 fuentes · 25% con salario publicado · actualizado cada 6 h</sub>
+<sub>430 ofertas activas · 7 fuentes · 25% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-12-20 04:36 UTC** · Ofertas activas: **439***
+*Última actualización automática: **2026-12-20 11:54 UTC** · Ofertas activas: **430***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[🚀 - Full Stack Developer with Generative AI Experience - Senior](https://himalayas.app/companies/gx2-tecnologia/jobs/full-stack-developer-with-generative-ai-experience-senior?utm_source=api)** | GX2 Tecnologia | `Fullstack` | `AI` | Brazil | 20/12/2026 |
-| **[Technical Architect, Value Platforms - Splunk](https://himalayas.app/companies/cisco/jobs/technical-architect-value-platforms-splunk?utm_source=api)** | Cisco | `Backend` | - | Afghanistan, Albania, Algeria, Andorra, Angola, Anguilla, Antarctica, Antigua… | 20/12/2026 |
-| **[System Security Engineer](https://himalayas.app/companies/hathiant/jobs/system-security-engineer?utm_source=api)** | Hathiant | `DevOps / Cloud` | `Security` | United States | 20/12/2026 |
-| **[Sr Software Engineer- Frontend](https://himalayas.app/companies/nurdsoft/jobs/sr-software-engineer-frontend?utm_source=api)** | Nurdsoft | `Frontend` | - | Argentina, Bolivia, Brazil, Chile, Colombia, Ecuador, Falkland Islands… | 20/12/2026 |
-| **[Solutions Architect - ESP](https://himalayas.app/companies/gitlab-com/jobs/solutions-architect-esp?utm_source=api)** | GitLab | `Backend` | - | Spain | 20/12/2026 |
-| **[Software Engineer - Global, Remote - Contract](https://himalayas.app/companies/xperteez-technology/jobs/software-engineer-global-remote-contract?utm_source=api)** | Xperteez Technology | `General` | - | Worldwide | 20/12/2026 |
-| **[Software Developer - Cellexia Labs](https://himalayas.app/companies/cellexia-ltd/jobs/software-developer-cellexia-labs?utm_source=api)** | Cellexia Ltd | `General` | - | India | 20/12/2026 |
-| **[Senior Web Developer & Technical SEO Lead](https://himalayas.app/companies/cloudbolt-software/jobs/senior-web-developer-technical-seo-lead?utm_source=api)** | CloudBolt Software | `General` | - | United States | 20/12/2026 |
-| **[Senior Solutions Engineer](https://himalayas.app/companies/ionix/jobs/senior-solutions-engineer?utm_source=api)** | IONIX | `General` | - | United States | 20/12/2026 |
-| **[Senior Software Engineer (Scottsdale, AZ, US, 85255)](https://himalayas.app/companies/sumitomo-mitsui-banking-corporation/jobs/senior-software-engineer-scottsdale-az-us-85255?utm_source=api)** | Sumitomo Mitsui Banking Corporation | `General` | - | United States | 20/12/2026 |
-| **[Senior Software Engineer](https://himalayas.app/companies/talogy/jobs/senior-software-engineer?utm_source=api)** | Talogy | `General` | - | United Kingdom | 20/12/2026 |
-| **[Senior Software Developer (AI-first, Full-stack)](https://himalayas.app/companies/tulip-interfaces/jobs/senior-software-developer-ai-first-full-stack?utm_source=api)** | Tulip Interfaces | `Fullstack` | `AI` | Canada | 20/12/2026 |
-| **[Senior Ruby on Rails Engineer](https://himalayas.app/companies/onthegosystems/jobs/senior-ruby-on-rails-engineer?utm_source=api)** | OnTheGoSystems | `Backend` | `Ruby` `Rails` | Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria… | 20/12/2026 |
-| **[Senior Ruby On Rails Developer](https://himalayas.app/companies/onthegosystems/jobs/senior-ruby-on-rails-developer?utm_source=api)** | OnTheGoSystems | `Backend` | `Ruby` `Rails` | Afghanistan, Albania, Algeria, Andorra, Angola, Antarctica, Armenia, Austria… | 20/12/2026 |
-| **[Senior React Frontend Developer](https://himalayas.app/companies/sproutsai-inc/jobs/senior-react-frontend-developer?utm_source=api)** | SproutsAI, Inc. | `Frontend` | `React` | India | 20/12/2026 |
-| **[Senior QA Engineer- India](https://himalayas.app/companies/nurdsoft/jobs/senior-qa-engineer-india?utm_source=api)** | Nurdsoft | `General` | - | India | 20/12/2026 |
-| **[Senior QA Automation Engineer - US Public Sector [US Citizenship Required]](https://himalayas.app/companies/claroty/jobs/senior-qa-automation-engineer-us-public-sector-us-citizenship-required?utm_source=api)** | Claroty | `General` | - | United States | 20/12/2026 |
-| **[Senior PHP Symfony Developer](https://himalayas.app/companies/wire-it/jobs/senior-php-symfony-developer?utm_source=api)** | WIRE IT | `Backend` | `PHP` | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 20/12/2026 |
-| **[Senior Full-Stack Software Engineer - Remote](https://himalayas.app/companies/trustlayer-inc/jobs/senior-full-stack-software-engineer-remote?utm_source=api)** | TrustLayer, Inc. | `Fullstack` | - | United States | 20/12/2026 |
-| **[Senior Field Technical Services Engineer - (Fully Remote - US) (USA - Winona, MN](https://himalayas.app/companies/syensqo/jobs/senior-field-technical-services-engineer-fully-remote-us-usa-winona-mn?utm_source=api)** | Syensqo | `General` | - | United States | 20/12/2026 |
-| **[Senior Customer Success Engineer - NY Metro](https://himalayas.app/companies/cyera-com/jobs/senior-customer-success-engineer-ny-metro?utm_source=api)** | Cyera | `General` | - | United States | 20/12/2026 |
-| **[Senior Backend Engineer (Python) - US Public Sector [US Citizenship Required]](https://himalayas.app/companies/claroty/jobs/senior-backend-engineer-python-us-public-sector-us-citizenship-required?utm_source=api)** | Claroty | `Backend` | `Python` | United States | 20/12/2026 |
-| **[Senior Backend Developer](https://himalayas.app/companies/sproutsai-inc/jobs/senior-backend-developer?utm_source=api)** | SproutsAI, Inc. | `Backend` | - | India | 20/12/2026 |
-| **[Security Engineer – Detection & Response (m/f/d)](https://himalayas.app/companies/auto1-group/jobs/security-engineer-detection-response-m-f-d?utm_source=api)** | AUTO1 Group | `DevOps / Cloud` | `Security` | Germany | 20/12/2026 |
-| **[Network & Systems Administrator](https://himalayas.app/companies/aura-it-solutions/jobs/network-systems-administrator?utm_source=api)** | Aura IT Solutions | `DevOps / Cloud` | - | United Kingdom | 20/12/2026 |
+| **[Tech Lead Manager, Mid Market & Celebrity - LATAM](https://jobicy.com/jobs/163347-tech-lead-manager-mid-market-celebrity-latam)** | Luxury Presence | `General` | - | LATAM | 20/12/2026 |
+| **[Staff Backend Engineer (Python), AI Platform: Evaluations](https://himalayas.app/companies/gitlab-com/jobs/staff-backend-engineer-python-ai-platform-evaluations?utm_source=api)** | GitLab | `AI / Data` | `AI` `Python` | Canada, United States | 20/12/2026 |
+| **[Software Engineering Manager](https://himalayas.app/companies/flextock/jobs/software-engineering-manager?utm_source=api)** | Flextock | `General` | - | Egypt | 20/12/2026 |
+| **[Software Developer](https://himalayas.app/companies/electroneek/jobs/software-developer?utm_source=api)** | ElectroNeek | `General` | - | United States | 20/12/2026 |
+| **[Senior Software Engineer, Integrated Workflows](https://jobicy.com/jobs/153500-senior-software-engineer-integrated-workflows)** | Mural | `General` | - | Argentina, Canada | 20/12/2026 |
+| **[Senior Software Engineer, Growth](https://jobicy.com/jobs/155854-senior-software-engineer-growth-3)** | Fleetio | `General` | - | Canada, Mexico, USA | 20/12/2026 |
+| **[Senior Software Engineer Distributed Systems (Singapore / China) (Singapore, SG)](https://himalayas.app/companies/standard-chartered-bank/jobs/senior-software-engineer-distributed-systems-singapore-china-singapore-sg?utm_source=api)** | Standard Chartered Bank | `General` | - | China, Singapore | 20/12/2026 |
+| **[Senior Software Engineer](https://jobicy.com/jobs/163303-senior-software-engineer-26)** | R/GA | `General` | - | Argentina | 20/12/2026 |
+| **[Senior Software Engineer](https://himalayas.app/companies/flextock/jobs/senior-software-engineer?utm_source=api)** | Flextock | `General` | - | Egypt | 20/12/2026 |
+| **[Senior Power Platform Developer](https://himalayas.app/companies/ignite-digital-services/jobs/senior-power-platform-developer?utm_source=api)** | Ignite Digital Services | `General` | - | United States | 20/12/2026 |
+| **[Senior Java Developer](https://himalayas.app/companies/toptalents/jobs/senior-java-developer?utm_source=api)** | TopTalents | `Backend` | `Java` | Poland | 20/12/2026 |
+| **[Senior CRM Data Analyst](https://himalayas.app/companies/massive-rocket/jobs/senior-crm-data-analyst-8725375328?utm_source=api)** | Massive Rocket | `AI / Data` | - | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 20/12/2026 |
+| **[Senior Backend Software Engineer - Identity Experience](https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience)** | Wellhub | `Backend` | - | Brazil | 20/12/2026 |
+| **[Senior Agentic AI/LLM Engineer, Coverage Intelligence](https://himalayas.app/companies/bold-penguin/jobs/senior-agentic-ai-llm-engineer-coverage-intelligence?utm_source=api)** | Bold Penguin | `AI / Data` | `AI` `LLM` | United States | 20/12/2026 |
+| **[Senior AQA Engineer](https://himalayas.app/companies/newfire-global-partners/jobs/senior-aqa-engineer?utm_source=api)** | Newfire Global Partners | `General` | - | Colombia | 20/12/2026 |
+| **[Senior AI Ops Engineer](https://himalayas.app/companies/bixal/jobs/senior-ai-ops-engineer?utm_source=api)** | Bixal | `AI / Data` | `AI` | United States | 20/12/2026 |
+| **[Senior .NET Software Engineer](https://himalayas.app/companies/okwhen/jobs/senior-net-software-engineer?utm_source=api)** | OkWhen | `General` | `.NET` | United States | 20/12/2026 |
+| **[Mid-Level Power Platform Developer](https://himalayas.app/companies/ignite-digital-services/jobs/mid-level-power-platform-developer?utm_source=api)** | Ignite Digital Services | `General` | - | United States | 20/12/2026 |
+| **[Junior Security Research Engineer](https://himalayas.app/companies/proofpoint/jobs/junior-security-research-engineer?utm_source=api)** | Proofpoint | `DevOps / Cloud` | `Security` | Argentina | 20/12/2026 |
+| **[Java Software Engineer (Junior Level)](https://himalayas.app/companies/j-mack-technologies/jobs/java-software-engineer-junior-level?utm_source=api)** | J-Mack Technologies | `Backend` | `Java` | United States | 20/12/2026 |
+| **[Full stack web developer](https://himalayas.app/companies/albert-learning/jobs/full-stack-web-developer?utm_source=api)** | Albert-Learning | `Fullstack` | - | India | 20/12/2026 |
+| **[Full Stack Developer](https://himalayas.app/companies/client-first-technologies/jobs/full-stack-developer?utm_source=api)** | Client First Technologies | `Fullstack` | - | United States | 20/12/2026 |
+| **[Forward Deployed Engineer / Technical Solutions Engineer](https://himalayas.app/companies/scowtt/jobs/forward-deployed-engineer-technical-solutions-engineer?utm_source=api)** | Scowtt | `General` | - | United States | 20/12/2026 |
+| **[Forward Deployed Engineer - Software Engineer - Mexico](https://jobicy.com/jobs/155938-forward-deployed-engineer-software-engineer-mexico)** | Elevenlabs | `General` | - | Mexico | 20/12/2026 |
+| **[Forward Deployed Engineer - Software Engineer - Argentina](https://jobicy.com/jobs/155937-forward-deployed-engineer-software-engineer-argentina)** | Elevenlabs | `General` | - | Argentina | 20/12/2026 |
 
 <!-- JOBS_END -->
 
