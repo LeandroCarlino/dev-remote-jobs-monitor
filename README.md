@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![Security](https://img.shields.io/badge/Security-45%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-44%20vacantes-indigo) ![React](https://img.shields.io/badge/React-28%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-17%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-16%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-16%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-14%20vacantes-indigo)
+![Security](https://img.shields.io/badge/Security-45%20vacantes-indigo) ![React](https://img.shields.io/badge/React-27%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-21%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-17%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-16%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-16%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-16%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-14%20vacantes-indigo)
 
-<sub>448 ofertas activas · 7 fuentes · 28% con salario publicado · actualizado cada 6 h</sub>
+<sub>436 ofertas activas · 7 fuentes · 26% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-12-22 00:18 UTC** · Ofertas activas: **448***
+*Última actualización automática: **2026-12-22 13:47 UTC** · Ofertas activas: **436***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[Web Developer Intern](https://himalayas.app/companies/daogames-gmbh/jobs/web-developer-intern?utm_source=api)** | daogames GmbH | `General` | - | Germany | 21/12/2026 |
-| **[Staff Software Engineer (Go), Security Platform: Secrets Manager](https://himalayas.app/companies/gitlab-com/jobs/staff-software-engineer-go-security-platform-secrets-manager?utm_source=api)** | GitLab | `DevOps / Cloud` | `Go` `Security` | Poland | 21/12/2026 |
-| **[Staff Site Reliability Engineer (Remote in Brazil)](https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil)** | KnowBe4, Inc. | `DevOps / Cloud` | - | Brazil | 21/12/2026 |
-| **[Staff Product Security Engineer](https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | Zoom | `DevOps / Cloud` | `Security` | Worldwide / Remote | 21/12/2026 |
-| **[Solutions Engineer](https://himalayas.app/companies/alphasense/jobs/solutions-engineer?utm_source=api)** | AlphaSense | `General` | - | United States | 21/12/2026 |
-| **[Software Engineering Manager - Sustaining Engineering](https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering)** | Canonical | `General` | - | LATAM, Canada, USA | 21/12/2026 |
-| **[Software Engineer, AI Data - Tampa, FL, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-tampa-fl-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Stuttgart, Germany](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-stuttgart-germany?utm_source=api)** | Speechify | `AI / Data` | `AI` | Germany | 21/12/2026 |
-| **[Software Engineer, AI Data - Santa Clara, CA, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-santa-clara-ca-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Rotterdam, Netherlands](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-rotterdam-netherlands?utm_source=api)** | Speechify | `AI / Data` | `AI` | Netherlands | 21/12/2026 |
-| **[Software Engineer, AI Data - Provo, UT, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-provo-ut-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Phoenix, AZ, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-phoenix-az-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Philadelphia, PA, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-philadelphia-pa-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Memphis, TN, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-memphis-tn-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - London, United Kingdom](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-london-united-kingdom?utm_source=api)** | Speechify | `AI / Data` | `AI` | United Kingdom | 21/12/2026 |
-| **[Software Engineer, AI Data - Lille, France](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-lille-france?utm_source=api)** | Speechify | `AI / Data` | `AI` | France | 21/12/2026 |
-| **[Software Engineer, AI Data - Las Vegas, NV, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-las-vegas-nv-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Ithaca, NY, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-ithaca-ny-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Iași, Romania](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-ia-i-romania?utm_source=api)** | Speechify | `AI / Data` | `AI` | Romania | 21/12/2026 |
-| **[Software Engineer, AI Data - Hyderabad, India](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-hyderabad-india?utm_source=api)** | Speechify | `AI / Data` | `AI` | India | 21/12/2026 |
-| **[Software Engineer, AI Data - Düsseldorf, Germany](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-dusseldorf-germany?utm_source=api)** | Speechify | `AI / Data` | `AI` | Germany | 21/12/2026 |
-| **[Software Engineer, AI Data - Dallas, TX, USA](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-dallas-tx-usa?utm_source=api)** | Speechify | `AI / Data` | `AI` | United States | 21/12/2026 |
-| **[Software Engineer, AI Data - Cork, Ireland](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cork-ireland?utm_source=api)** | Speechify | `AI / Data` | `AI` | Ireland | 21/12/2026 |
-| **[Software Engineer, AI Data - Cologne, Germany](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cologne-germany?utm_source=api)** | Speechify | `AI / Data` | `AI` | Germany | 21/12/2026 |
-| **[Software Engineer, AI Data - Cluj‑Napoca, Romania](https://himalayas.app/companies/speechify/jobs/software-engineer-ai-data-cluj-napoca-romania?utm_source=api)** | Speechify | `AI / Data` | `AI` | Romania | 21/12/2026 |
+| **[[Job - 33125] Software Architect, Brazil](https://himalayas.app/companies/ci-t/jobs/job-33125-software-architect-brazil?utm_source=api)** | CI&T | `Backend` | - | Brazil | 22/12/2026 |
+| **[Zoho Developer Position](https://himalayas.app/companies/dripworks-inc/jobs/zoho-developer-position?utm_source=api)** | DripWorks, Inc | `General` | - | India | 22/12/2026 |
+| **[Staff Solutions Architect](https://weworkremotely.com/remote-jobs/oura-staff-solutions-architect?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | ŌURA | `Backend` | - | Worldwide / Remote | 22/12/2026 |
+| **[Staff Site Reliability Engineer](https://weworkremotely.com/remote-jobs/ping-identity-staff-site-reliability-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | Ping Identity | `DevOps / Cloud` | - | Worldwide / Remote | 22/12/2026 |
+| **[Solutions Architect Lead, Japan](https://weworkremotely.com/remote-jobs/vercel-solutions-architect-lead-japan?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | Vercel | `Backend` | - | Worldwide / Remote | 22/12/2026 |
+| **[Software Engineer - Secure Container Images](https://jobicy.com/jobs/150994-software-engineer-secure-container-images)** | Canonical | `General` | - | Anywhere | 22/12/2026 |
+| **[Senior Systems Engineer (IT Ops Infra -AD Server)](https://himalayas.app/companies/hudson-valley-systems/jobs/senior-systems-engineer-it-ops-infra-ad-server?utm_source=api)** | Hudson Valley Systems | `DevOps / Cloud` | - | India | 22/12/2026 |
+| **[Senior Supplier Quality Engineering Manager - Material Ship Direct & Balance of](https://himalayas.app/companies/ge-vernova/jobs/senior-supplier-quality-engineering-manager-material-ship-direct-balance-of-8349797394?utm_source=api)** | GE Vernova | `General` | - | South Korea, Taiwan | 22/12/2026 |
+| **[Senior Solutions Architect, Large Scale AI Inference](https://himalayas.app/companies/nvidia/jobs/senior-solutions-architect-large-scale-ai-inference?utm_source=api)** | NVIDIA | `AI / Data` | `AI` | United States | 22/12/2026 |
+| **[Senior Solution Architect](https://himalayas.app/companies/leidos/jobs/senior-solution-architect?utm_source=api)** | Leidos | `Backend` | - | United States | 22/12/2026 |
+| **[Senior Software Engineer](https://jobicy.com/jobs/163686-senior-software-engineer-27)** | 3Y Health | `General` | - | Brazil | 22/12/2026 |
+| **[Senior Site Reliability Engineer](https://jobicy.com/jobs/170404-senior-site-reliability-engineer-12)** | Monks | `DevOps / Cloud` | - | Costa Rica | 22/12/2026 |
+| **[Senior Security Software Engineer, Vulnerability Operations](https://weworkremotely.com/remote-jobs/nvidia-senior-security-software-engineer-vulnerability-operations?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `DevOps / Cloud` | `Security` | Worldwide / Remote | 22/12/2026 |
+| **[Senior Project Engineer-Power Network](https://himalayas.app/companies/worleyparsons/jobs/senior-project-engineer-power-network?utm_source=api)** | WorleyParsons | `General` | - | United States | 22/12/2026 |
+| **[Senior Mechanical Design Engineer - Consumer Hardware](https://himalayas.app/companies/micro1/jobs/senior-mechanical-design-engineer-consumer-hardware?utm_source=api)** | micro1 | `General` | - | Worldwide | 22/12/2026 |
+| **[Senior Infrastructure Engineer](https://himalayas.app/companies/sysdig/jobs/senior-infrastructure-engineer-3730306969?utm_source=api)** | Sysdig | `DevOps / Cloud` | - | Serbia, Spain | 22/12/2026 |
+| **[Senior Full-Stack Platform Engineer - AI-Assisted Engineering](https://himalayas.app/companies/dordar-inc/jobs/senior-full-stack-platform-engineer-ai-assisted-engineering?utm_source=api)** | Dordar Inc. | `Fullstack` | `AI` | Canada | 22/12/2026 |
+| **[Senior Front End Engineer - Vue.JS/Typescript (Remote Brazil)](https://himalayas.app/companies/loadsmart/jobs/senior-front-end-engineer-vue-js-typescript-remote-brazil?utm_source=api)** | Loadsmart | `Frontend` | `TypeScript` `Vue` | Brazil | 22/12/2026 |
+| **[Senior Data Analytics Engineer II](https://himalayas.app/companies/geico/jobs/senior-data-analytics-engineer-ii?utm_source=api)** | GEICO | `General` | - | United States | 22/12/2026 |
+| **[Senior Azure Network Engineer – Palo Alto SME](https://himalayas.app/companies/caci-international-inc/jobs/senior-azure-network-engineer-palo-alto-sme?utm_source=api)** | CACI International Inc | `DevOps / Cloud` | `Azure` | United States | 22/12/2026 |
+| **[Senior Azure API Developer - Technical Lead](https://himalayas.app/companies/caci-international-inc/jobs/senior-azure-api-developer-technical-lead?utm_source=api)** | CACI International Inc | `DevOps / Cloud` | `Azure` | United States | 22/12/2026 |
+| **[Senior AI Engineer - Talent](https://jobicy.com/jobs/170403-senior-ai-engineer-talent)** | TRM Labs | `AI / Data` | `AI` | Brazil, USA | 22/12/2026 |
+| **[Semi Senior Developer Back-end Golang (Bilingüe)](https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote)** | 23people | `Backend` | `Go` | Remote · Remote (local) | 22/12/2026 |
+| **[SOFTWARE ENGINEER II - AI-Native Development & Rapid Prototyping (Remote, US)](https://himalayas.app/companies/centurylink/jobs/software-engineer-ii-ai-native-development-rapid-prototyping-remote-us?utm_source=api)** | CenturyLink | `AI / Data` | `AI` | United States | 22/12/2026 |
+| **[Revenue Cycle Architect](https://himalayas.app/companies/claritev-com/jobs/revenue-cycle-architect?utm_source=api)** | Claritev | `Backend` | - | United States | 22/12/2026 |
 
 <!-- JOBS_END -->
 
