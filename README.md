@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![Security](https://img.shields.io/badge/Security-47%20vacantes-indigo) ![React](https://img.shields.io/badge/React-31%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-23%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-20%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-19%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-17%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-17%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-15%20vacantes-indigo)
+![Security](https://img.shields.io/badge/Security-47%20vacantes-indigo) ![React](https://img.shields.io/badge/React-29%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-22%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-18%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-17%20vacantes-indigo) ![Node](https://img.shields.io/badge/Node-17%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-17%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-16%20vacantes-indigo)
 
-<sub>431 ofertas activas · 7 fuentes · 24% con salario publicado · actualizado cada 6 h</sub>
+<sub>423 ofertas activas · 7 fuentes · 25% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2026-12-24 13:37 UTC** · Ofertas activas: **431***
+*Última actualización automática: **2026-12-24 22:41 UTC** · Ofertas activas: **423***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[Sr. Software Engineer I, Cloud Security Platform](https://himalayas.app/companies/samsara/jobs/sr-software-engineer-i-cloud-security-platform-1518948240?utm_source=api)** | Samsara | `DevOps / Cloud` | `Security` | United Kingdom | 24/12/2026 |
-| **[Sr New Business Developer (Eastern Europe)](https://himalayas.app/companies/aci-worldwide/jobs/sr-new-business-developer-eastern-europe?utm_source=api)** | ACI Worldwide | `General` | - | Poland, Romania | 24/12/2026 |
-| **[Spark Developer](https://himalayas.app/companies/infracloud/jobs/spark-developer?utm_source=api)** | InfraCloud | `General` | - | India | 24/12/2026 |
-| **[Solution Architect - US](https://himalayas.app/companies/stardog/jobs/solution-architect-us?utm_source=api)** | Stardog | `Backend` | - | United States | 24/12/2026 |
-| **[Software Engineer- Frontend](https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api)** | WebEngage | `Frontend` | - | India | 24/12/2026 |
-| **[Software Developer in Test (Contract)](https://himalayas.app/companies/milltech/jobs/software-developer-in-test-contract?utm_source=api)** | MillTech | `General` | - | United Kingdom | 24/12/2026 |
-| **[Software Developer](https://himalayas.app/companies/oneocean/jobs/software-developer?utm_source=api)** | OneOcean | `General` | - | Romania | 24/12/2026 |
-| **[Senior Technical Support Engineer - Brazil](https://himalayas.app/companies/stellar-cyber/jobs/senior-technical-support-engineer-brazil?utm_source=api)** | Stellar Cyber | `General` | - | Brazil | 24/12/2026 |
-| **[Senior Spark QA Engineer](https://himalayas.app/companies/infracloud/jobs/senior-spark-qa-engineer?utm_source=api)** | InfraCloud | `General` | - | India | 24/12/2026 |
+| **[VP of Engineering](https://himalayas.app/companies/softdocs/jobs/vp-of-engineering?utm_source=api)** | Softdocs | `General` | - | United States | 24/12/2026 |
+| **[Thermal Design Engineer](https://himalayas.app/companies/mori-associates/jobs/thermal-design-engineer?utm_source=api)** | MORI Associates | `General` | - | United States | 24/12/2026 |
+| **[Teacher/Lehrer Systemadministration & Cyber Security (m/w/d) - 100 % remote](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-systemadministration-cyber-security-m-w-d-100-remote?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | `Security` | Germany | 24/12/2026 |
+| **[Teacher/Lehrer MS Cloud Engineering (m/w/d) - 100 % remote](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-ms-cloud-engineering-m-w-d-100-remote?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | - | Germany | 24/12/2026 |
+| **[Teacher/Lehrer (m/w/d) AWS Solutions Architect](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-m-w-d-aws-solutions-architect?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | `AWS` | Germany | 24/12/2026 |
+| **[Teacher (m/w/d) Data Engineer](https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer?utm_source=api)** | Digital Career Institute | `AI / Data` | - | Germany | 24/12/2026 |
+| **[System Administrator (C) - CNIC](https://himalayas.app/companies/nemean-solutions/jobs/system-administrator-c-cnic?utm_source=api)** | Nemean Solutions | `DevOps / Cloud` | - | United States | 24/12/2026 |
+| **[Staff Software Engineer, Backend](https://jobicy.com/jobs/171238-staff-software-engineer-backend-5)** | VTEX | `Backend` | - | Brazil | 24/12/2026 |
+| **[Sr. Network Engineer](https://himalayas.app/companies/intermedia-intelligent-communications/jobs/sr-network-engineer?utm_source=api)** | Intermedia Intelligent Communications | `DevOps / Cloud` | - | United Kingdom | 24/12/2026 |
+| **[Software Engineer Technical Lead](https://www.getonbrd.com/jobs/software-engineer-technical-lead-checkr-santiago)** | Checkr | `General` | - | Chile · Hybrid | 24/12/2026 |
+| **[Senior Systems Engineer -- Agentic AI](https://weworkremotely.com/remote-jobs/nvidia-senior-systems-engineer-agentic-ai?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `AI / Data` | `AI` | Worldwide / Remote | 24/12/2026 |
+| **[Senior Software Enginner (Full-stack Node + React)](https://jobicy.com/jobs/171176-senior-software-enginner-full-stack-node-react-2)** | Airtm | `Fullstack` | `React` `Node` | LATAM | 24/12/2026 |
+| **[Senior Software Engineer, Backend](https://jobicy.com/jobs/171233-senior-software-engineer-backend-7)** | VTEX | `Backend` | - | Brazil | 24/12/2026 |
+| **[Senior Software Engineer (Platform Engineer), Cloud Storage](https://jobicy.com/jobs/171237-senior-software-engineer-platform-engineer-cloud-storage-2)** | VTEX | `DevOps / Cloud` | - | Brazil | 24/12/2026 |
+| **[Senior Software Engineer (Platform Engineer), Cloud Governance](https://jobicy.com/jobs/171236-senior-software-engineer-platform-engineer-cloud-governance-2)** | VTEX | `DevOps / Cloud` | - | Brazil | 24/12/2026 |
+| **[Senior Software Engineer (Billing)](https://himalayas.app/companies/bitwarden/jobs/senior-software-engineer-billing?utm_source=api)** | Bitwarden | `General` | - | United States | 24/12/2026 |
+| **[Senior Software Engineer](https://jobicy.com/jobs/171240-senior-software-engineer-43)** | Tremendous | `General` | - | LATAM, Canada, USA | 24/12/2026 |
+| **[Senior Software Developer](https://himalayas.app/companies/corpay/jobs/senior-software-developer?utm_source=api)** | Corpay | `General` | - | United States | 24/12/2026 |
+| **[Senior Production Engineer, Object Store - DGX Cloud](https://weworkremotely.com/remote-jobs/nvidia-senior-production-engineer-object-store-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `DevOps / Cloud` | - | Worldwide / Remote | 24/12/2026 |
+| **[Senior Product Engineer (full-stack)](https://himalayas.app/companies/ev-energy/jobs/senior-product-engineer-full-stack?utm_source=api)** | ev.energy | `Fullstack` | - | United Kingdom | 24/12/2026 |
 | **[Senior Network Engineer - 3rd Shift](https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | Vultr | `DevOps / Cloud` | - | Worldwide / Remote | 24/12/2026 |
-| **[Senior Harness and Interconnect Engineer](https://himalayas.app/companies/spara-technologies/jobs/senior-harness-and-interconnect-engineer?utm_source=api)** | Spara Technologies | `General` | - | United States | 24/12/2026 |
-| **[Senior Electrical Systems Engineer](https://himalayas.app/companies/calibrant-energy/jobs/senior-electrical-systems-engineer?utm_source=api)** | Calibrant Energy | `DevOps / Cloud` | - | United States | 24/12/2026 |
-| **[Senior DevOps Engineer](https://himalayas.app/companies/webengage/jobs/senior-devops-engineer?utm_source=api)** | WebEngage | `DevOps / Cloud` | `DevOps` | India | 24/12/2026 |
-| **[Senior Cloud & AI First Engineer](https://himalayas.app/companies/init-norway/jobs/senior-cloud-ai-first-engineer?utm_source=api)** | Init Norway | `AI / Data` | `AI` | North Macedonia | 24/12/2026 |
-| **[Senior Agentic AI Reliability Engineer](https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-ai-reliability-engineer?utm_source=api)** | Description Ciklum | `AI / Data` | `AI` | Poland | 24/12/2026 |
-| **[Senior .NET Engineer - Partner Integrations](https://himalayas.app/companies/future-plc/jobs/senior-net-engineer-partner-integrations?utm_source=api)** | Future PLC | `General` | `.NET` | United Kingdom | 24/12/2026 |
-| **[Senior - Backend Java - Chile](https://himalayas.app/companies/imagemaker/jobs/senior-backend-java-chile?utm_source=api)** | Imagemaker | `Backend` | `Java` | Chile | 24/12/2026 |
-| **[Security Engineer](https://himalayas.app/companies/webengage/jobs/security-engineer?utm_source=api)** | WebEngage | `DevOps / Cloud` | `Security` | India | 24/12/2026 |
-| **[SRE - Security Engineer](https://himalayas.app/companies/infracloud/jobs/sre-security-engineer?utm_source=api)** | InfraCloud | `DevOps / Cloud` | `SRE` `Security` | India | 24/12/2026 |
-| **[Product DevOps Engineer (Azure, Terraform, AKS)](https://himalayas.app/companies/exadel/jobs/product-devops-engineer-azure-terraform-aks?utm_source=api)** | Exadel | `DevOps / Cloud` | `Azure` `Terraform` `DevOps` | Brazil | 24/12/2026 |
-| **[Network Engineer II](https://himalayas.app/companies/cherokeefederal/jobs/network-engineer-ii?utm_source=api)** | Cherokee Federal | `DevOps / Cloud` | - | United States | 24/12/2026 |
-| **[Manager - Data Engineering](https://himalayas.app/companies/astrana-health/jobs/manager-data-engineering?utm_source=api)** | Astrana Health | `AI / Data` | - | United States | 24/12/2026 |
-| **[Machine Learning Scientist (ASR)](https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api)** | Wadhwani AI | `AI / Data` | `Machine Learning` | India | 24/12/2026 |
-| **[Machine Learning Engineer, CV](https://himalayas.app/companies/peloton/jobs/machine-learning-engineer-cv?utm_source=api)** | Peloton | `AI / Data` | `Machine Learning` | United States | 24/12/2026 |
-| **[Lead Software Engineer, Platform (m/f/d)](https://himalayas.app/companies/rhymeq-technologies-gmbh/jobs/lead-software-engineer-platform-m-f-d?utm_source=api)** | RhymeQ Technologies GmbH | `General` | - | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 24/12/2026 |
+| **[Senior Distributed Software Engineer, Golang - DGX Cloud](https://weworkremotely.com/remote-jobs/nvidia-senior-distributed-software-engineer-golang-dgx-cloud?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `DevOps / Cloud` | `Go` | Worldwide / Remote | 24/12/2026 |
+| **[Senior Azure Infrastructure Engineer / Consultant (m/f/d)](https://himalayas.app/companies/evoila-gmbh/jobs/senior-azure-infrastructure-engineer-consultant-m-f-d?utm_source=api)** | evoila GmbH | `DevOps / Cloud` | `Azure` | Germany | 24/12/2026 |
+| **[Semi Senior Developer Back-end Golang (Bilingüe)](https://www.getonbrd.com/jobs/semi-senior-developer-backend-golang-bilingue-23people-remote)** | 23people | `Backend` | `Go` | Remote · Remote (local) | 24/12/2026 |
+| **[Security Analyst 2nd Lvl (m/w/d)](https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api)** | water IT Security GmbH | `DevOps / Cloud` | `Security` | Germany | 24/12/2026 |
 
 <!-- JOBS_END -->
 
