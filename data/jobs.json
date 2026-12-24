@@ -1,90 +1,27 @@
 [
   {
-    "id": "7cc692f4b60d",
-    "title": "Systems Administrator",
-    "company": "Industrial Electric Manufacturing",
-    "url": "https://himalayas.app/companies/industrial-electric-manufacturing/jobs/systems-administrator?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-24",
-    "category": "DevOps / Cloud",
-    "tags": [],
-    "salary": "$85,000 - $120,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "52d6c11f43c5",
-    "title": "Senior Platform Engineer, Databricks, MLOps and GenAI Ops",
-    "company": "American Red Cross",
-    "url": "https://himalayas.app/companies/american-red-cross/jobs/senior-platform-engineer-databricks-mlops-and-genai-ops?utm_source=api",
-    "location": "United States",
-    "region": "usa",
+    "id": "2b1b4e467ab3",
+    "title": "Sr. Software Engineer I, Cloud Security Platform",
+    "company": "Samsara",
+    "url": "https://himalayas.app/companies/samsara/jobs/sr-software-engineer-i-cloud-security-platform-1518948240?utm_source=api",
+    "location": "United Kingdom",
+    "region": "europe",
     "seniority": "senior",
-    "date": "2026-12-24",
-    "category": "AI / Data",
-    "tags": [
-      "MLOps"
-    ],
-    "salary": "$125,000 - $150,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "d66bfae49537",
-    "title": "Senior Platform Engineer (AWS & Kubernetes)",
-    "company": "Premier Global Links",
-    "url": "https://himalayas.app/companies/premier-global-links/jobs/senior-platform-engineer-aws-kubernetes?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-24",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "AWS",
-      "Kubernetes"
-    ],
-    "salary": "$214,000 - $285,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "99c0cc57aac8",
-    "title": "Security Research Engineer",
-    "company": "Proofpoint",
-    "url": "https://himalayas.app/companies/proofpoint/jobs/security-research-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
     "date": "2026-12-24",
     "category": "DevOps / Cloud",
     "tags": [
       "Security"
     ],
-    "salary": "$101,600 - $214,005 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "2061437773aa",
-    "title": "Rust Architect / Backend Developer",
-    "company": "micro1",
-    "url": "https://himalayas.app/companies/micro1/jobs/rust-architect-backend-developer?utm_source=api",
-    "location": "Worldwide",
-    "region": "worldwide",
-    "seniority": "lead",
-    "date": "2026-12-24",
-    "category": "Backend",
-    "tags": [
-      "Rust"
-    ],
     "salary": null,
     "source": "Himalayas"
   },
   {
-    "id": "8d09eef54892",
-    "title": "Physical Implementation Engineer (Senior/Staff/Senior Staff)",
-    "company": "Analogue Insight",
-    "url": "https://himalayas.app/companies/analogue-insight/jobs/physical-implementation-engineer-senior-staff-senior-staff?utm_source=api",
-    "location": "Armenia, Brazil, India, United Kingdom",
-    "region": "latam",
+    "id": "479770d94943",
+    "title": "Sr New Business Developer (Eastern Europe)",
+    "company": "ACI Worldwide",
+    "url": "https://himalayas.app/companies/aci-worldwide/jobs/sr-new-business-developer-eastern-europe?utm_source=api",
+    "location": "Poland, Romania",
+    "region": "europe",
     "seniority": "senior",
     "date": "2026-12-24",
     "category": "General",
@@ -93,41 +30,53 @@
     "source": "Himalayas"
   },
   {
-    "id": "f2dc13465ce5",
-    "title": "Machine Learning Engineer II",
-    "company": "HOME DEPOT U.S.A., INC.",
-    "url": "https://himalayas.app/companies/home-depot-u-s-a-inc/jobs/machine-learning-engineer-ii?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-24",
-    "category": "AI / Data",
-    "tags": [
-      "Machine Learning"
-    ],
-    "salary": "$90,000 - $170,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "668882075542",
-    "title": "Infrastructure IT Database Engineer",
-    "company": "Eurofins",
-    "url": "https://himalayas.app/companies/eurofins/jobs/infrastructure-it-database-engineer?utm_source=api",
+    "id": "4610abdcc5ed",
+    "title": "Spark Developer",
+    "company": "InfraCloud",
+    "url": "https://himalayas.app/companies/infracloud/jobs/spark-developer?utm_source=api",
     "location": "India",
     "region": "apac",
     "seniority": "senior",
     "date": "2026-12-24",
-    "category": "DevOps / Cloud",
+    "category": "General",
     "tags": [],
     "salary": null,
     "source": "Himalayas"
   },
   {
-    "id": "80cff4aea457",
-    "title": "Design Verification Engineer",
-    "company": "DataAnnotation",
-    "url": "https://himalayas.app/companies/dataannotation/jobs/design-verification-engineer?utm_source=api",
-    "location": "Australia, Canada, Ireland, New Zealand, United Kingdom, United States",
+    "id": "d3f70a79fb03",
+    "title": "Solution Architect - US",
+    "company": "Stardog",
+    "url": "https://himalayas.app/companies/stardog/jobs/solution-architect-us?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "Backend",
+    "tags": [],
+    "salary": "$150,000 - $170,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "7ac0bce62839",
+    "title": "Software Engineer- Frontend",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/software-engineer-frontend?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "Frontend",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "44b14180737d",
+    "title": "Software Developer in Test (Contract)",
+    "company": "MillTech",
+    "url": "https://himalayas.app/companies/milltech/jobs/software-developer-in-test-contract?utm_source=api",
+    "location": "United Kingdom",
     "region": "europe",
     "seniority": "semi",
     "date": "2026-12-24",
@@ -137,18 +86,488 @@
     "source": "Himalayas"
   },
   {
-    "id": "32e3efbb7ab5",
-    "title": "senior software engineer",
-    "company": "Find Your Talent (FYT)",
-    "url": "https://himalayas.app/companies/find-your-talent-fyt/jobs/senior-software-engineer?utm_source=api",
+    "id": "3ff66b0d8ff1",
+    "title": "Software Developer",
+    "company": "OneOcean",
+    "url": "https://himalayas.app/companies/oneocean/jobs/software-developer?utm_source=api",
+    "location": "Romania",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "789077006417",
+    "title": "Senior Technical Support Engineer - Brazil",
+    "company": "Stellar Cyber",
+    "url": "https://himalayas.app/companies/stellar-cyber/jobs/senior-technical-support-engineer-brazil?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "51c1e9624dbd",
+    "title": "Senior Spark QA Engineer",
+    "company": "InfraCloud",
+    "url": "https://himalayas.app/companies/infracloud/jobs/senior-spark-qa-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "5b6d3b1ad5a9",
+    "title": "Senior Network Engineer - 3rd Shift",
+    "company": "Vultr",
+    "url": "https://weworkremotely.com/remote-jobs/vultr-senior-network-engineer-3rd-shift?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "041c924295e1",
+    "title": "Senior Harness and Interconnect Engineer",
+    "company": "Spara Technologies",
+    "url": "https://himalayas.app/companies/spara-technologies/jobs/senior-harness-and-interconnect-engineer?utm_source=api",
     "location": "United States",
     "region": "usa",
     "seniority": "senior",
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "category": "General",
     "tags": [],
-    "salary": "$185,000+ USD",
+    "salary": null,
     "source": "Himalayas"
+  },
+  {
+    "id": "f04b32c18a79",
+    "title": "Senior Electrical Systems Engineer",
+    "company": "Calibrant Energy",
+    "url": "https://himalayas.app/companies/calibrant-energy/jobs/senior-electrical-systems-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "81cb470795a9",
+    "title": "Senior DevOps Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/senior-devops-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "4f18a623e872",
+    "title": "Senior Cloud & AI First Engineer",
+    "company": "Init Norway",
+    "url": "https://himalayas.app/companies/init-norway/jobs/senior-cloud-ai-first-engineer?utm_source=api",
+    "location": "North Macedonia",
+    "region": "other",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [
+      "AI"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "755a01f1eced",
+    "title": "Senior Agentic AI Reliability Engineer",
+    "company": "Description Ciklum",
+    "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-ai-reliability-engineer?utm_source=api",
+    "location": "Poland",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [
+      "AI"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "6314fd9669e6",
+    "title": "Senior .NET Engineer - Partner Integrations",
+    "company": "Future PLC",
+    "url": "https://himalayas.app/companies/future-plc/jobs/senior-net-engineer-partner-integrations?utm_source=api",
+    "location": "United Kingdom",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [
+      ".NET"
+    ],
+    "salary": "$50,000 - $60,000 GBP",
+    "source": "Himalayas"
+  },
+  {
+    "id": "a53fe4eb494a",
+    "title": "Senior - Backend Java - Chile",
+    "company": "Imagemaker",
+    "url": "https://himalayas.app/companies/imagemaker/jobs/senior-backend-java-chile?utm_source=api",
+    "location": "Chile",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "Backend",
+    "tags": [
+      "Java"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "e287da434d5c",
+    "title": "Security Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/security-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Security"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "f256894675d4",
+    "title": "SRE - Security Engineer",
+    "company": "InfraCloud",
+    "url": "https://himalayas.app/companies/infracloud/jobs/sre-security-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "SRE",
+      "Security"
+    ],
+    "salary": "$2,000,000 - $3,500,000 INR",
+    "source": "Himalayas"
+  },
+  {
+    "id": "7d72fe6178fc",
+    "title": "Product DevOps Engineer (Azure, Terraform, AKS)",
+    "company": "Exadel",
+    "url": "https://himalayas.app/companies/exadel/jobs/product-devops-engineer-azure-terraform-aks?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "Azure",
+      "Terraform",
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "dbc44cc2ed17",
+    "title": "Network Engineer II",
+    "company": "Cherokee Federal",
+    "url": "https://himalayas.app/companies/cherokeefederal/jobs/network-engineer-ii?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": "$85,000 - $90,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "6c9b6dcf5d0f",
+    "title": "Manager - Data Engineering",
+    "company": "Astrana Health",
+    "url": "https://himalayas.app/companies/astrana-health/jobs/manager-data-engineering?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": "$140,000 - $160,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "3b853d8b6711",
+    "title": "Machine Learning Scientist (ASR)",
+    "company": "Wadhwani AI",
+    "url": "https://himalayas.app/companies/wadhwani-ai/jobs/machine-learning-scientist-asr?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [
+      "Machine Learning"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "bca6f9ecb387",
+    "title": "Machine Learning Engineer, CV",
+    "company": "Peloton",
+    "url": "https://himalayas.app/companies/peloton/jobs/machine-learning-engineer-cv?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [
+      "Machine Learning"
+    ],
+    "salary": "$176,748 - $229,772 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "7c12b723aabe",
+    "title": "Lead Software Engineer, Platform (m/f/d)",
+    "company": "RhymeQ Technologies GmbH",
+    "url": "https://himalayas.app/companies/rhymeq-technologies-gmbh/jobs/lead-software-engineer-platform-m-f-d?utm_source=api",
+    "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria…",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "88b6cad25039",
+    "title": "Full Stack Engineer",
+    "company": "MillTech",
+    "url": "https://himalayas.app/companies/milltech/jobs/full-stack-engineer?utm_source=api",
+    "location": "Hungary, Italy, Romania, Slovakia, Spain, United Kingdom",
+    "region": "spain",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "Fullstack",
+    "tags": [],
+    "salary": "$60,000 - $75,000 GBP",
+    "source": "Himalayas"
+  },
+  {
+    "id": "a22d08edac8b",
+    "title": "Desenvolvedor(a) Fullstack Sênior (.NET + React)",
+    "company": "INDT INNOVATION & TECH SERVICES",
+    "url": "https://himalayas.app/companies/indt-innovation-tech-services/jobs/desenvolvedor-a-fullstack-senior-net-react?utm_source=api",
+    "location": "Brazil",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "Fullstack",
+    "tags": [
+      "React",
+      ".NET"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "0d06d9a7cad6",
+    "title": "Desarrollador/a de Software",
+    "company": "LeytonMedia",
+    "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-9d18",
+    "location": "Chile · No remote",
+    "region": "latam",
+    "seniority": null,
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": "$2,100 - $2,500",
+    "source": "Get on Board"
+  },
+  {
+    "id": "0fcae6415d58",
+    "title": "Desarrollador FullStack Java/React - CL",
+    "company": "Imagemaker",
+    "url": "https://himalayas.app/companies/imagemaker/jobs/desarrollador-fullstack-java-react-cl?utm_source=api",
+    "location": "Chile",
+    "region": "latam",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "Fullstack",
+    "tags": [
+      "React",
+      "Java"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "33cd1643c4e1",
+    "title": "Desarrollador FullStack Java / React - Senior - CL",
+    "company": "Imagemaker",
+    "url": "https://himalayas.app/companies/imagemaker/jobs/desarrollador-fullstack-java-react-senior-cl?utm_source=api",
+    "location": "Chile",
+    "region": "latam",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "Fullstack",
+    "tags": [
+      "React",
+      "Java"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "38c175fb4af1",
+    "title": "Data Engineer",
+    "company": "WebEngage",
+    "url": "https://himalayas.app/companies/webengage/jobs/data-engineer?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "594feeb71225",
+    "title": "Data Architect",
+    "company": "Great Plains Communications",
+    "url": "https://himalayas.app/companies/great-plains-communications/jobs/data-architect?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "Backend",
+    "tags": [],
+    "salary": "$90,000 - $120,000 USD",
+    "source": "Himalayas"
+  },
+  {
+    "id": "878572c8bade",
+    "title": "Cyber Defense Engineer",
+    "company": "BeyondTrust",
+    "url": "https://weworkremotely.com/remote-jobs/beyondtrust-cyber-defense-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": null,
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
+    "id": "c29ea0c5b19a",
+    "title": "C005654 Senior Engineer (Cloud IAM) (NS) - WED 13 Jan",
+    "company": "EMW, Inc.",
+    "url": "https://himalayas.app/companies/emw-inc/jobs/c005654-senior-engineer-cloud-iam-ns-wed-13-jan?utm_source=api",
+    "location": "Belgium",
+    "region": "europe",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "DevOps / Cloud",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "17664be5bd46",
+    "title": "Associate Machine Learning Scientist",
+    "company": "Wadhwani AI",
+    "url": "https://himalayas.app/companies/wadhwani-ai/jobs/associate-machine-learning-scientist?utm_source=api",
+    "location": "India",
+    "region": "apac",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "AI / Data",
+    "tags": [
+      "Machine Learning"
+    ],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "786ab27a82aa",
+    "title": "AV Broadcast Design Engineer",
+    "company": "8K Solutions",
+    "url": "https://himalayas.app/companies/8k-solutions/jobs/av-broadcast-design-engineer?utm_source=api",
+    "location": "United States",
+    "region": "usa",
+    "seniority": "semi",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "90b6b6a53946",
+    "title": "APS.43.25 - Senior Data Developer",
+    "company": "APS Bank plc",
+    "url": "https://himalayas.app/companies/aps-bank-plc/jobs/aps-43-25-senior-data-developer?utm_source=api",
+    "location": "Malta",
+    "region": "other",
+    "seniority": "senior",
+    "date": "2026-12-24",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "Himalayas"
+  },
+  {
+    "id": "e0b84734829f",
+    "title": "System Software Integration and CI Engineer",
+    "company": "NVIDIA",
+    "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+    "location": "US Only",
+    "region": "usa",
+    "seniority": null,
+    "date": "2026-12-23",
+    "category": "DevOps / Cloud",
+    "tags": [
+      "DevOps"
+    ],
+    "salary": null,
+    "source": "RemoteOK"
   },
   {
     "id": "fee87672ed84",
@@ -163,64 +582,6 @@
     "tags": [],
     "salary": null,
     "source": "RemoteOK"
-  },
-  {
-    "id": "e5b175be67c5",
-    "title": "Staff Backend Engineer (Go), Async",
-    "company": "GitLab",
-    "url": "https://himalayas.app/companies/gitlab-com/jobs/staff-backend-engineer-go-async?utm_source=api",
-    "location": "United Kingdom",
-    "region": "europe",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "Backend",
-    "tags": [
-      "Go"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "fdbe40ae3a84",
-    "title": "Solutions Architect",
-    "company": "User Experience Researchers Pte Ltd",
-    "url": "https://himalayas.app/companies/user-experience-researchers-pte-ltd/jobs/solutions-architect?utm_source=api",
-    "location": "Singapore",
-    "region": "apac",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "976d74f57da1",
-    "title": "Software Engineer II",
-    "company": "Akamai Technologies",
-    "url": "https://himalayas.app/companies/akamai-technologies/jobs/software-engineer-ii-871419989?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$95,000 - $171,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "41157ae21a40",
-    "title": "Software Engineer",
-    "company": "Upsun (formerly Platform.sh)",
-    "url": "https://himalayas.app/companies/upsun-formerly-platform-sh/jobs/software-engineer-8229665916?utm_source=api",
-    "location": "Canada, France, Germany, Spain, United Kingdom",
-    "region": "spain",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "ed4f1371514c",
@@ -251,50 +612,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "9390237701ac",
-    "title": "Senior Software Engineer, Privacy",
-    "company": "Mozilla",
-    "url": "https://himalayas.app/companies/mozilla/jobs/senior-software-engineer-privacy-8754488471?utm_source=api",
-    "location": "United Kingdom",
-    "region": "europe",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$66,000 - $87,000 GBP",
-    "source": "Himalayas"
-  },
-  {
-    "id": "fb7c2b91e17f",
-    "title": "Senior Software Engineer, AI Automation",
-    "company": "Coalition",
-    "url": "https://himalayas.app/companies/coalition/jobs/senior-software-engineer-ai-automation?utm_source=api",
-    "location": "Canada",
-    "region": "canada",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": "$134,600 - $199,600 CAD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "26390f1b9369",
-    "title": "Senior Software Developer",
-    "company": "AHEAD",
-    "url": "https://himalayas.app/companies/ahead/jobs/senior-software-developer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$160,000 - $200,000 USD",
-    "source": "Himalayas"
-  },
-  {
     "id": "c1b7c841c073",
     "title": "Senior Forward Deployed Engineer",
     "company": "Vultr",
@@ -307,36 +624,6 @@
     "tags": [],
     "salary": null,
     "source": "RemoteOK"
-  },
-  {
-    "id": "89958b805ea3",
-    "title": "Senior Endpoint Security Engineer – Carbon Black & Symantec",
-    "company": "Plurilock Security Inc.",
-    "url": "https://himalayas.app/companies/plurilock-security-inc/jobs/senior-endpoint-security-engineer-carbon-black-symantec?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Security"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "789041722c29",
-    "title": "Senior Developer – FileMaker Platform",
-    "company": "MainSpring",
-    "url": "https://himalayas.app/companies/mainspring/jobs/senior-developer-filemaker-platform?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$75,000 - $120,000 USD",
-    "source": "Himalayas"
   },
   {
     "id": "ece9866d31c5",
@@ -402,80 +689,6 @@
     "source": "Jobicy"
   },
   {
-    "id": "6840e64f897b",
-    "title": "SENIOR AI SOFTWARE ENGINEER – KOTLIN/JAVA (F/M/D)",
-    "company": "CHARACTERS CONNECTION LTD",
-    "url": "https://himalayas.app/companies/characters-connection-ltd/jobs/senior-ai-software-engineer-kotlin-java-f-m-d?utm_source=api",
-    "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria…",
-    "region": "europe",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "AI",
-      "Java",
-      "Kotlin"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "c5a61f310b75",
-    "title": "QA Engineer, Automation",
-    "company": "Nikola Digital Lab",
-    "url": "https://himalayas.app/companies/nikola-digital-lab/jobs/qa-engineer-automation?utm_source=api",
-    "location": "Costa Rica",
-    "region": "latam",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "5c894999240f",
-    "title": "QA Engineer Offshore",
-    "company": "Photon Interactive UK Limited",
-    "url": "https://himalayas.app/companies/photon-interactive-uk-limited/jobs/qa-engineer-offshore-5741373047?utm_source=api",
-    "location": "India",
-    "region": "apac",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "4f9ccac43107",
-    "title": "QA Engineer",
-    "company": "Ontinue",
-    "url": "https://himalayas.app/companies/ontinue/jobs/qa-engineer?utm_source=api",
-    "location": "Canada",
-    "region": "canada",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "9bbefb5180e1",
-    "title": "Product Engineer",
-    "company": "Alguna",
-    "url": "https://himalayas.app/companies/alguna/jobs/product-engineer?utm_source=api",
-    "location": "Greece, Ireland, Italy, Portugal, South Africa, Spain, United Kingdom",
-    "region": "spain",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "cf15df70ff91",
     "title": "Principal Software Engineer Cloud Networking",
     "company": "Vultr",
@@ -488,69 +701,6 @@
     "tags": [],
     "salary": null,
     "source": "RemoteOK"
-  },
-  {
-    "id": "3f0b7e66be9f",
-    "title": "Principal Machine Learning Engineer",
-    "company": "iFIT",
-    "url": "https://himalayas.app/companies/ifit/jobs/principal-machine-learning-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "Machine Learning"
-    ],
-    "salary": "$185,000 - $205,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "b86fecddae1f",
-    "title": "Machine Learning Manager (LLM)",
-    "company": "Blue Rose Research",
-    "url": "https://himalayas.app/companies/blue-rose-research/jobs/machine-learning-manager-llm?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "lead",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "LLM",
-      "Machine Learning"
-    ],
-    "salary": "$165,000 - $210,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "619a48d449a2",
-    "title": "Lead Mechanical Engineer 1 - Nuclear",
-    "company": "Sargent & Lundy",
-    "url": "https://himalayas.app/companies/sargent-lundy/jobs/lead-mechanical-engineer-1-nuclear-4124372277?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$118,023 - $180,313 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "157c5b37628a",
-    "title": "Lead AI Engineer",
-    "company": "Very Big Things",
-    "url": "https://himalayas.app/companies/very-big-things/jobs/lead-ai-engineer-377134545?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "eaddef904024",
@@ -569,66 +719,6 @@
     "source": "RemoteOK"
   },
   {
-    "id": "364215f22b54",
-    "title": "Full-Stack Developer (Angular / NestJS / PHP / MySQL)",
-    "company": "Nylon Technology",
-    "url": "https://himalayas.app/companies/nylon-technology/jobs/full-stack-developer-angular-nestjs-php-mysql?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "Fullstack",
-    "tags": [
-      "Angular",
-      "PHP",
-      "MySQL"
-    ],
-    "salary": "$100,000 - $130,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "da5f15a6f891",
-    "title": "Field Service Engineer",
-    "company": "Danaher",
-    "url": "https://himalayas.app/companies/danaher/jobs/field-service-engineer?utm_source=api",
-    "location": "South Korea",
-    "region": "apac",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "1e4ba96bcd27",
-    "title": "Electrical & Instrumentation Senior Project Engineer",
-    "company": "Cargill",
-    "url": "https://himalayas.app/companies/cargill/jobs/electrical-instrumentation-senior-project-engineer?utm_source=api",
-    "location": "United States",
-    "region": "usa",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": "$97,000 - $143,000 USD",
-    "source": "Himalayas"
-  },
-  {
-    "id": "9ce1da278985",
-    "title": "Device Engineer",
-    "company": "DataAnnotation",
-    "url": "https://himalayas.app/companies/dataannotation/jobs/device-engineer?utm_source=api",
-    "location": "Australia, Canada, Ireland, New Zealand, United Kingdom, United States",
-    "region": "europe",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
     "id": "45e656240f8a",
     "title": "Desarrollador/a Front-end React (Performance)",
     "company": "DSAC Chile",
@@ -643,82 +733,6 @@
     ],
     "salary": "$2,000 - $2,500",
     "source": "Get on Board"
-  },
-  {
-    "id": "9304c5b0ed44",
-    "title": "Data Engineer (First Data Hire)",
-    "company": "Alguna",
-    "url": "https://himalayas.app/companies/alguna/jobs/data-engineer-first-data-hire?utm_source=api",
-    "location": "Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria…",
-    "region": "europe",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "02659c678067",
-    "title": "Android Personal Account Rater",
-    "company": "Turing",
-    "url": "https://himalayas.app/companies/turing/jobs/android-personal-account-rater?utm_source=api",
-    "location": "Afghanistan, Algeria, Angola, Armenia, Azerbaijan, Bahrain, Bangladesh, Benin…",
-    "region": "other",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "Mobile",
-    "tags": [
-      "Android"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "4be04b0e4f58",
-    "title": "Android Developer - macOS Specialist",
-    "company": "Mercor",
-    "url": "https://himalayas.app/companies/mercor/jobs/android-developer-macos-specialist-4551858102?utm_source=api",
-    "location": "Albania, Algeria, Angola, Antigua and Barbuda, Argentina, Australia, Austria…",
-    "region": "argentina",
-    "seniority": "semi",
-    "date": "2026-12-23",
-    "category": "Mobile",
-    "tags": [
-      "Android"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "7623162aec11",
-    "title": "AI Engineer - Brazil",
-    "company": "Bizmoni Corp.",
-    "url": "https://himalayas.app/companies/bizmoni-corp/jobs/ai-engineer-brazil-2179620265?utm_source=api",
-    "location": "Brazil",
-    "region": "latam",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "AI / Data",
-    "tags": [
-      "AI"
-    ],
-    "salary": null,
-    "source": "Himalayas"
-  },
-  {
-    "id": "36fe7d936b93",
-    "title": "AEM Developer - Enterprise Solutions",
-    "company": "Vertis Digital",
-    "url": "https://himalayas.app/companies/vertis-digital/jobs/aem-developer-enterprise-solutions-6932991159?utm_source=api",
-    "location": "India",
-    "region": "apac",
-    "seniority": "senior",
-    "date": "2026-12-23",
-    "category": "General",
-    "tags": [],
-    "salary": null,
-    "source": "Himalayas"
   },
   {
     "id": "2188085a557c",
@@ -3030,20 +3044,6 @@
     "source": "Get on Board"
   },
   {
-    "id": "07d2240b95e0",
-    "title": "Desarrollador/a de Software",
-    "company": "LeytonMedia",
-    "url": "https://www.getonbrd.com/jobs/desarrollador-a-de-software-leytonmedia-santiago-becd",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-12-10",
-    "category": "General",
-    "tags": [],
-    "salary": "$2,100 - $2,500",
-    "source": "Get on Board"
-  },
-  {
     "id": "03f445a510ef",
     "title": "Desarrollador Full-Stack Senior",
     "company": "TCIT",
@@ -4516,6 +4516,20 @@
     "source": "WeWorkRemotely"
   },
   {
+    "id": "3a8bab690238",
+    "title": "Staff Software Engineer",
+    "company": "Wrike",
+    "url": "https://weworkremotely.com/remote-jobs/wrike-staff-software-engineer-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "lead",
+    "date": "2026-11-25",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
     "id": "0af987c9348e",
     "title": "Solution Architect, New Logo (Presales)",
     "company": "JFrog",
@@ -4558,6 +4572,22 @@
     "source": "WeWorkRemotely"
   },
   {
+    "id": "1f7d9a661c12",
+    "title": "Senior Staff Machine Learning Engineer, Trust",
+    "company": "Airbnb",
+    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-staff-machine-learning-engineer-trust?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": "lead",
+    "date": "2026-11-25",
+    "category": "AI / Data",
+    "tags": [
+      "Machine Learning"
+    ],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
     "id": "1e04133ae275",
     "title": "Senior Staff Machine Learning Engineer, Post Training",
     "company": "Airbnb",
@@ -4590,6 +4620,20 @@
     "source": "Working Nomads"
   },
   {
+    "id": "699fc84fc1e4",
+    "title": "QA/Test Engineer",
+    "company": "Oddball",
+    "url": "https://weworkremotely.com/remote-jobs/oddball-qa-test-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "location": "Worldwide / Remote",
+    "region": "worldwide",
+    "seniority": null,
+    "date": "2026-11-25",
+    "category": "General",
+    "tags": [],
+    "salary": null,
+    "source": "WeWorkRemotely"
+  },
+  {
     "id": "ccd102f0a548",
     "title": "Engineering Manager",
     "company": "Clover Health",
@@ -4620,22 +4664,6 @@
     "source": "Remotive"
   },
   {
-    "id": "0249d65994c9",
-    "title": "Staff Platform Security Engineer",
-    "company": "Gemini",
-    "url": "https://weworkremotely.com/remote-jobs/gemini-staff-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": "lead",
-    "date": "2026-11-24",
-    "category": "DevOps / Cloud",
-    "tags": [
-      "Security"
-    ],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
     "id": "d4ad352dc95c",
     "title": "Software Engineer Intern",
     "company": "Ritual",
@@ -4662,20 +4690,6 @@
     "tags": [
       "Security"
     ],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
-    "id": "aa4e7b56102b",
-    "title": "Senior Mobile Software Engineer, Quality Engineering",
-    "company": "Airbnb",
-    "url": "https://weworkremotely.com/remote-jobs/airbnb-senior-mobile-software-engineer-quality-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": "senior",
-    "date": "2026-11-24",
-    "category": "Mobile",
-    "tags": [],
     "salary": null,
     "source": "WeWorkRemotely"
   },
@@ -4740,20 +4754,6 @@
     "source": "WeWorkRemotely"
   },
   {
-    "id": "93fff75a0cc1",
-    "title": "Backend Engineer, Developer & End-user Experience Platform",
-    "company": "Stripe",
-    "url": "https://weworkremotely.com/remote-jobs/stripe-backend-engineer-developer-end-user-experience-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": null,
-    "date": "2026-11-24",
-    "category": "Backend",
-    "tags": [],
-    "salary": null,
-    "source": "WeWorkRemotely"
-  },
-  {
     "id": "b5ff50ba87a7",
     "title": "Back-end Developer (Java/Spring Boot/apigee)",
     "company": "42Labs",
@@ -4800,23 +4800,6 @@
     ],
     "salary": "$2,200 - $2,800",
     "source": "Get on Board"
-  },
-  {
-    "id": "5c2fa0e1bd8e",
-    "title": "Senior Fullstack Developer (React.js / Node.js)",
-    "company": "Proxify AB",
-    "url": "https://weworkremotely.com/remote-jobs/proxify-ab-senior-fullstack-developer-react-js-node-js-6?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": "senior",
-    "date": "2026-11-19",
-    "category": "Fullstack",
-    "tags": [
-      "React",
-      "Node"
-    ],
-    "salary": null,
-    "source": "WeWorkRemotely"
   },
   {
     "id": "40268f24a430",
@@ -4920,20 +4903,6 @@
       "Node"
     ],
     "salary": "$2,000+",
-    "source": "Get on Board"
-  },
-  {
-    "id": "a95981d7a6b5",
-    "title": "Automation Engineer (Híbrido 3x2, Las Condes)",
-    "company": "ProntoPaga",
-    "url": "https://www.getonbrd.com/jobs/automation-engineer-hibrido-3x2-las-condes-prontopaga-santiago",
-    "location": "Chile · Hybrid",
-    "region": "latam",
-    "seniority": null,
-    "date": "2026-11-13",
-    "category": "General",
-    "tags": [],
-    "salary": null,
     "source": "Get on Board"
   },
   {
@@ -5223,20 +5192,6 @@
     "tags": [],
     "salary": null,
     "source": "Get on Board"
-  },
-  {
-    "id": "0ed4e2f389bc",
-    "title": "Front-End Developer",
-    "company": "Cambridge Information Group Inc",
-    "url": "https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs",
-    "location": "Worldwide / Remote",
-    "region": "worldwide",
-    "seniority": null,
-    "date": "2026-10-28",
-    "category": "Frontend",
-    "tags": [],
-    "salary": null,
-    "source": "WeWorkRemotely"
   },
   {
     "id": "16d8a877042a",
