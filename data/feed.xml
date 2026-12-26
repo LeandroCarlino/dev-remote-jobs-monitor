@@ -5,207 +5,151 @@
     <link>https://leandrocarlino.github.io/dev-remote-jobs-monitor/</link>
     <description>Ofertas remotas de desarrollo, actualizadas cada 6 horas. Incluye vacantes de Latam y Argentina.</description>
     <language>es-AR</language>
-    <lastBuildDate>Sat, 26 Dec 2026 05:28:53 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:46:15 +0000</lastBuildDate>
     <atom:link href="https://leandrocarlino.github.io/dev-remote-jobs-monitor/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
-      <title>US Founding Engineer — Clera</title>
-      <link>https://himalayas.app/companies/clera/jobs/us-founding-engineer?utm_source=api</link>
-      <guid isPermaLink="false">d2fe2ac0429f</guid>
+      <title>Staff Engineer — Key Data</title>
+      <link>https://himalayas.app/companies/key-data/jobs/staff-engineer?utm_source=api</link>
+      <guid isPermaLink="false">8e83d5f9d21f</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>General</category>
-      <description>Clera · United States · General · $200,000 - $400,000 USD · Himalayas</description>
+      <description>Key Data · United States · General · Himalayas</description>
     </item>
     <item>
-      <title>Software Engineer, AI Gateway — Kong</title>
-      <link>https://himalayas.app/companies/kong/jobs/software-engineer-ai-gateway-7088582131?utm_source=api</link>
-      <guid isPermaLink="false">d0b884dfba3c</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI / Data</category>
-      <description>Kong · Italy · AI / Data · AI · $63,750 - $78,750 EUR · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior Solutions Engineer — Clera</title>
-      <link>https://himalayas.app/companies/clera/jobs/senior-solutions-engineer-5280178017?utm_source=api</link>
-      <guid isPermaLink="false">625c76e71180</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Clera · United States · General · $140,000 - $180,000 USD · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior QA Automation Engineer — Pavebank</title>
-      <link>https://himalayas.app/companies/pavebank/jobs/senior-qa-automation-engineer?utm_source=api</link>
-      <guid isPermaLink="false">c4ff64827f00</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Pavebank · Georgia · General · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior Full Stack Developer — Rounds</title>
-      <link>https://himalayas.app/companies/rounds/jobs/senior-full-stack-developer?utm_source=api</link>
-      <guid isPermaLink="false">6afbdc798025</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Rounds · Armenia · Fullstack · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior Full Stack Developer — Lexful</title>
-      <link>https://himalayas.app/companies/lexful/jobs/senior-full-stack-developer?utm_source=api</link>
-      <guid isPermaLink="false">bb2bda147e8e</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Lexful · Canada · Fullstack · $130,000 - $150,000 CAD · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior DevOps Engineer — WebEngage</title>
-      <link>https://himalayas.app/companies/webengage/jobs/senior-devops-engineer?utm_source=api</link>
-      <guid isPermaLink="false">81cb470795a9</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>DevOps / Cloud</category>
-      <description>WebEngage · India · DevOps / Cloud · DevOps · Himalayas</description>
-    </item>
-    <item>
-      <title>Protection and Controls Engineer — Halker Consulting</title>
-      <link>https://himalayas.app/companies/halker-consulting/jobs/protection-and-controls-engineer-6590188543?utm_source=api</link>
-      <guid isPermaLink="false">496c39008423</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Halker Consulting · United States · General · Himalayas</description>
-    </item>
-    <item>
-      <title>Part Time QA Tester — Brazino777</title>
-      <link>https://himalayas.app/companies/brazino777/jobs/part-time-qa-tester-8983581793?utm_source=api</link>
-      <guid isPermaLink="false">32ba8b4be120</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Brazino777 · Dominican Republic · General · Himalayas</description>
-    </item>
-    <item>
-      <title>Mid Full Stack Developer (.Net + Java + TypeScript) — EX Squared LATAM</title>
-      <link>https://himalayas.app/companies/ex-squared-latam/jobs/mid-full-stack-developer-net-java-typescript?utm_source=api</link>
-      <guid isPermaLink="false">fafcbebc9097</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>EX Squared LATAM · Costa Rica · Fullstack · TypeScript, Java, .NET · Himalayas</description>
-    </item>
-    <item>
-      <title>Member of Technical Staff, Design Engineer — Clera</title>
-      <link>https://himalayas.app/companies/clera/jobs/member-of-technical-staff-design-engineer-2403169214?utm_source=api</link>
-      <guid isPermaLink="false">03319fce485e</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Clera · United States · General · $225,000 - $350,000 USD · Himalayas</description>
-    </item>
-    <item>
-      <title>Lead Software Engineer — HRM INFO LLC</title>
-      <link>https://himalayas.app/companies/hrm-info-llc/jobs/lead-software-engineer?utm_source=api</link>
-      <guid isPermaLink="false">f04ede2f3c57</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>HRM INFO LLC · India · General · Himalayas</description>
-    </item>
-    <item>
-      <title>Lead DevOps Engineer — ActionKit</title>
-      <link>https://himalayas.app/companies/actionkit/jobs/lead-devops-engineer?utm_source=api</link>
-      <guid isPermaLink="false">9aba16066cf1</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>DevOps / Cloud</category>
-      <description>ActionKit · United States · DevOps / Cloud · DevOps · Himalayas</description>
-    </item>
-    <item>
-      <title>Junior Full Stack Developer (.Net + Java + TypeScript) — EX Squared LATAM</title>
-      <link>https://himalayas.app/companies/ex-squared-latam/jobs/junior-full-stack-developer-net-java-typescript?utm_source=api</link>
-      <guid isPermaLink="false">869aa5152f9e</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>EX Squared LATAM · Costa Rica · Fullstack · TypeScript, Java, .NET · Himalayas</description>
-    </item>
-    <item>
-      <title>GTM Engineer — MASV</title>
-      <link>https://himalayas.app/companies/masv-io/jobs/gtm-engineer?utm_source=api</link>
-      <guid isPermaLink="false">9a04e05f0912</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>MASV · Canada · General · $115,000 - $130,000 CAD · Himalayas</description>
-    </item>
-    <item>
-      <title>Full Stack Developer — Foci Solutions Inc.</title>
-      <link>https://himalayas.app/companies/foci-solutions-inc/jobs/full-stack-developer?utm_source=api</link>
-      <guid isPermaLink="false">4965f736ac3f</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Foci Solutions Inc. · Canada · Fullstack · $105,000 - $125,000 CAD · Himalayas</description>
-    </item>
-    <item>
-      <title>Founding Harness Engineer — Clera</title>
-      <link>https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819?utm_source=api</link>
-      <guid isPermaLink="false">6f65e2c9028b</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Clera · Worldwide · General · $60,000+ USD · Himalayas</description>
-    </item>
-    <item>
-      <title>Founding Engineer — Clera</title>
-      <link>https://himalayas.app/companies/clera/jobs/founding-engineer-162143182?utm_source=api</link>
-      <guid isPermaLink="false">73cab86f34d5</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>Clera · United States · General · $156,000 - $182,000 USD · Himalayas</description>
-    </item>
-    <item>
-      <title>Data analyst — SEARADAR</title>
-      <link>https://himalayas.app/companies/searadar/jobs/data-analyst?utm_source=api</link>
-      <guid isPermaLink="false">31b4e6301d02</guid>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI / Data</category>
-      <description>SEARADAR · Worldwide · AI / Data · Himalayas</description>
-    </item>
-    <item>
-      <title>Backend PHP Developer — Smooth Commerce</title>
-      <link>https://himalayas.app/companies/smooth-commerce/jobs/backend-php-developer?utm_source=api</link>
-      <guid isPermaLink="false">90d3f111d1f0</guid>
+      <title>Sr Software Engineer (Ruby on Rails or Java 5+yrs exp) — Coupa Software, Inc.</title>
+      <link>https://himalayas.app/companies/coupa-software-inc/jobs/sr-software-engineer-ruby-on-rails-or-java-5-yrs-exp?utm_source=api</link>
+      <guid isPermaLink="false">6ab3089b7b82</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>Backend</category>
-      <description>Smooth Commerce · Canada · Backend · PHP · $80,000 - $90,000 CAD · Himalayas</description>
+      <description>Coupa Software, Inc. · United States · Backend · Java, Ruby, Rails · $121,000 - $169,667 USD · Himalayas</description>
     </item>
     <item>
-      <title>Agentic Training Engineer — Tilt</title>
-      <link>https://himalayas.app/companies/tilt-com/jobs/agentic-training-engineer?utm_source=api</link>
-      <guid isPermaLink="false">6e5398e112f9</guid>
+      <title>Sr Lead Software Engineer - (10+yrs - Ruby on Rails, Java, GO or Python expertis — Coupa Software, Inc.</title>
+      <link>https://himalayas.app/companies/coupa-software-inc/jobs/sr-lead-software-engineer-10-yrs-ruby-on-rails-java-go-or-python-expertis?utm_source=api</link>
+      <guid isPermaLink="false">ed0e47bdc7ad</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Coupa Software, Inc. · Mexico · Backend · Python, Java, Ruby, Rails · Himalayas</description>
+    </item>
+    <item>
+      <title>Software Engineer (Node.js/Angular.js) Career Opportunities at Dev.Pro - 01 — Dev.Pro</title>
+      <link>https://himalayas.app/companies/dev-pro/jobs/software-engineer-node-js-angular-js-career-opportunities-at-dev-pro-01?utm_source=api</link>
+      <guid isPermaLink="false">1aa07048ceac</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Frontend</category>
+      <description>Dev.Pro · Albania, Andorra, Anguilla, Antigua and Barbuda, Argentina, Aruba, Austria… · Frontend · Angular, Node · Himalayas</description>
+    </item>
+    <item>
+      <title>Senior Software Engineer (Rust / Tauri + React) — LURECRUITER</title>
+      <link>https://himalayas.app/companies/lurecruiter/jobs/senior-software-engineer-rust-tauri-react?utm_source=api</link>
+      <guid isPermaLink="false">859984ee6f99</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Frontend</category>
+      <description>LURECRUITER · Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize… · Frontend · React, Rust · Himalayas</description>
+    </item>
+    <item>
+      <title>Senior Ruby on Rails Engineer — Capital Technology Group</title>
+      <link>https://himalayas.app/companies/capital-technology-group/jobs/senior-ruby-on-rails-engineer?utm_source=api</link>
+      <guid isPermaLink="false">8b69dafc1608</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Capital Technology Group · United States · Backend · Ruby, Rails · $120,000 - $150,000 USD · Himalayas</description>
+    </item>
+    <item>
+      <title>Senior Backend Software Engineer | Identity Foundations — Wellhub</title>
+      <link>https://jobicy.com/jobs/171767-senior-backend-software-engineer-identity-foundations-2</link>
+      <guid isPermaLink="false">c69d7c7906bf</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Wellhub · Brazil · Backend · Jobicy</description>
+    </item>
+    <item>
+      <title>Principal/Senior DevOps Engineer (Monorepo &amp; CI/CD) — NearSource Technologies</title>
+      <link>https://himalayas.app/companies/nearsource-technologies/jobs/principal-senior-devops-engineer-monorepo-ci-cd?utm_source=api</link>
+      <guid isPermaLink="false">249987e0a745</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>NearSource Technologies · Canada · DevOps / Cloud · DevOps · Himalayas</description>
+    </item>
+    <item>
+      <title>Mid-level Backend Software Engineer | Professional Services — Wellhub</title>
+      <link>https://jobicy.com/jobs/171766-mid-level-backend-software-engineer-professional-services</link>
+      <guid isPermaLink="false">ef832bdc6d8b</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Wellhub · Brazil · Backend · Jobicy</description>
+    </item>
+    <item>
+      <title>Lead Platform Engineer — eSimplicity</title>
+      <link>https://himalayas.app/companies/esimplicity/jobs/lead-platform-engineer?utm_source=api</link>
+      <guid isPermaLink="false">6d3a7ab2b60b</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>eSimplicity · United States · DevOps / Cloud · Himalayas</description>
+    </item>
+    <item>
+      <title>Lead GTM Engineer — SalesCaptain</title>
+      <link>https://himalayas.app/companies/salescaptain/jobs/lead-gtm-engineer?utm_source=api</link>
+      <guid isPermaLink="false">c636944a9a0c</guid>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>General</category>
-      <description>Tilt · United States · General · Himalayas</description>
+      <description>SalesCaptain · United Kingdom · General · Himalayas</description>
     </item>
     <item>
-      <title>Workday PATTS Architect (Partner Certified) — ERPA</title>
-      <link>https://himalayas.app/companies/erpa/jobs/workday-patts-architect-partner-certified?utm_source=api</link>
-      <guid isPermaLink="false">31bf859068eb</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Backend</category>
-      <description>ERPA · United States · Backend · Himalayas</description>
-    </item>
-    <item>
-      <title>Site Reliability Engineer II — Akamai Technologies</title>
-      <link>https://himalayas.app/companies/akamai-technologies/jobs/site-reliability-engineer-ii-3977598481?utm_source=api</link>
-      <guid isPermaLink="false">f955b18cfd41</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>DevOps / Cloud</category>
-      <description>Akamai Technologies · Poland · DevOps / Cloud · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior Statistical Programmer FSP — Cytel</title>
-      <link>https://himalayas.app/companies/cytel/jobs/senior-statistical-programmer-fsp?utm_source=api</link>
-      <guid isPermaLink="false">c4458b4a60d5</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <title>IT Director of Quality Assurance — Ethos Risk Services</title>
+      <link>https://himalayas.app/companies/ethos-risk-services/jobs/it-director-of-quality-assurance?utm_source=api</link>
+      <guid isPermaLink="false">a9d74e88dd59</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>General</category>
-      <description>Cytel · India · General · Himalayas</description>
+      <description>Ethos Risk Services · United States · General · $100,000 - $125,000 USD · Himalayas</description>
     </item>
     <item>
-      <title>Senior Software Engineer, Control Plane — Kong</title>
-      <link>https://himalayas.app/companies/kong/jobs/senior-software-engineer-control-plane-3842416004?utm_source=api</link>
-      <guid isPermaLink="false">f4b613a8b22f</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <title>Full Stack Developer Sr — CFOTech</title>
+      <link>https://himalayas.app/companies/cfotech/jobs/full-stack-developer-sr?utm_source=api</link>
+      <guid isPermaLink="false">251b1cdbad80</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Fullstack</category>
+      <description>CFOTech · Argentina · Fullstack · Himalayas</description>
+    </item>
+    <item>
+      <title>Front-End Developer (Remote/Mid-Senior Level/Angular) — Keyvoto</title>
+      <link>https://himalayas.app/companies/keyvoto/jobs/front-end-developer-remote-mid-senior-level-angular?utm_source=api</link>
+      <guid isPermaLink="false">0a5241961d4f</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Frontend</category>
+      <description>Keyvoto · Greece · Frontend · Angular · Himalayas</description>
+    </item>
+    <item>
+      <title>Customer Engineering Manager — Cloudflare, Inc.</title>
+      <link>https://jobicy.com/jobs/171755-customer-engineering-manager-2</link>
+      <guid isPermaLink="false">7e1194d09bf0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
       <category>General</category>
-      <description>Kong · Italy · General · $77,180 - $95,340 EUR · Himalayas</description>
+      <description>Cloudflare, Inc. · Mexico · General · Jobicy</description>
+    </item>
+    <item>
+      <title>AI QA Lead — Allata</title>
+      <link>https://himalayas.app/companies/allata/jobs/ai-qa-lead?utm_source=api</link>
+      <guid isPermaLink="false">182533017ea5</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI / Data</category>
+      <description>Allata · Argentina · AI / Data · AI · Himalayas</description>
+    </item>
+    <item>
+      <title>AI Developer — Allata</title>
+      <link>https://himalayas.app/companies/allata/jobs/ai-developer?utm_source=api</link>
+      <guid isPermaLink="false">1ef242a694b8</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI / Data</category>
+      <description>Allata · Argentina · AI / Data · AI · Himalayas</description>
+    </item>
+    <item>
+      <title>AI Applied Engineer — Harness</title>
+      <link>https://himalayas.app/companies/harness/jobs/ai-applied-engineer?utm_source=api</link>
+      <guid isPermaLink="false">e227a98ecca0</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI / Data</category>
+      <description>Harness · United States · AI / Data · AI · $170,000 - $200,000 USD · Himalayas</description>
     </item>
     <item>
       <title>Senior Site Reliability Engineer - Public Cloud — Canonical</title>
@@ -248,60 +192,12 @@
       <description>Loadsmart · Brazil · Frontend · TypeScript, Vue · Jobicy</description>
     </item>
     <item>
-      <title>Senior ASIC Package Design Engineer — K2 Space</title>
-      <link>https://himalayas.app/companies/k2-space/jobs/senior-asic-package-design-engineer-9789123943?utm_source=api</link>
-      <guid isPermaLink="false">e96f15e6d395</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>General</category>
-      <description>K2 Space · United States · General · $180,000 - $260,000 USD · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior AI-Native Full-Stack Developer - Python + React — Interactivated Solutions</title>
-      <link>https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-python-react?utm_source=api</link>
-      <guid isPermaLink="false">9eecfe94552d</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Interactivated Solutions · Austria, Belgium, Brazil, Bulgaria, Croatia, Cyprus, Czechia, Denmark… · Fullstack · AI, Python, React · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior AI-Native Full-Stack Developer - Java (Spring Boot) + Vue.js — Interactivated Solutions</title>
-      <link>https://himalayas.app/companies/interactivated-solutions/jobs/senior-ai-native-full-stack-developer-java-spring-boot-vue-js?utm_source=api</link>
-      <guid isPermaLink="false">65f965912ce4</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Interactivated Solutions · Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Brazil… · Fullstack · AI, Vue, Java, Spring · Himalayas</description>
-    </item>
-    <item>
-      <title>Senior AI Application Engineer — Hand Talk</title>
-      <link>https://himalayas.app/companies/hand-talk/jobs/senior-ai-application-engineer?utm_source=api</link>
-      <guid isPermaLink="false">41994a279120</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI / Data</category>
-      <description>Hand Talk · Brazil · AI / Data · AI · Himalayas</description>
-    </item>
-    <item>
-      <title>Principal Data Engineer — NextGen Healthcare</title>
-      <link>https://himalayas.app/companies/nextgen-healthcare/jobs/principal-data-engineer?utm_source=api</link>
-      <guid isPermaLink="false">ce57e5f857b0</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI / Data</category>
-      <description>NextGen Healthcare · India · AI / Data · Himalayas</description>
-    </item>
-    <item>
       <title>Platform Professional Services Architect (Remote, MEX) — CrowdStrike</title>
       <link>https://remoteOK.com/remote-jobs/remote-platform-professional-services-architect-remote-mex-crowdstrike-1139527</link>
       <guid isPermaLink="false">f1f4aaf76a8b</guid>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>DevOps / Cloud</category>
       <description>CrowdStrike · North America · DevOps / Cloud · DevOps · RemoteOK</description>
-    </item>
-    <item>
-      <title>Part-Time Full Stack Software Engineer — Nadia Solver</title>
-      <link>https://himalayas.app/companies/nadia-solver/jobs/part-time-full-stack-software-engineer?utm_source=api</link>
-      <guid isPermaLink="false">45ef2db1921c</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Fullstack</category>
-      <description>Nadia Solver · Argentina, Brazil, Canada, Chile, Colombia, Costa Rica, Dominican Republic… · Fullstack · Himalayas</description>
     </item>
     <item>
       <title>Machine Learning Platform Engineer — Reddit</title>
@@ -318,14 +214,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>AI / Data</category>
       <description>Canonical · APAC, EMEA, LATAM, Canada, USA · AI / Data · MLOps · Jobicy</description>
-    </item>
-    <item>
-      <title>Lead Backend Developer (SaaS Backup) — Acronis</title>
-      <link>https://himalayas.app/companies/acronis/jobs/lead-backend-developer-saas-backup?utm_source=api</link>
-      <guid isPermaLink="false">32bc324fc694</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Backend</category>
-      <description>Acronis · Bulgaria, Croatia, Greece, Poland, Romania, Serbia · Backend · Himalayas</description>
     </item>
     <item>
       <title>Engineering Manager- Ceph &amp; Distributed Storage — Canonical</title>
@@ -350,22 +238,6 @@
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
       <category>Backend</category>
       <description>Canonical · EMEA, LATAM, Canada, USA · Backend · Python, Go · Jobicy</description>
-    </item>
-    <item>
-      <title>Desenvolvedor(a) Mobile Pleno | Android e iOS — Grupo RBS</title>
-      <link>https://himalayas.app/companies/grupo-rbs/jobs/desenvolvedor-a-mobile-pleno-android-e-ios?utm_source=api</link>
-      <guid isPermaLink="false">314d9bbe47bb</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Mobile</category>
-      <description>Grupo RBS · Brazil · Mobile · Android, iOS · Himalayas</description>
-    </item>
-    <item>
-      <title>Admin and data analyst Assistant (ZM0625) — Virtual Talent Latam</title>
-      <link>https://himalayas.app/companies/virtual-talent-latam/jobs/admin-and-data-analyst-assistant-zm0625?utm_source=api</link>
-      <guid isPermaLink="false">bd2b166930f5</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <category>AI / Data</category>
-      <description>Virtual Talent Latam · Anguilla, Antigua and Barbuda, Argentina, Aruba, Bahamas, Barbados, Belize… · AI / Data · Himalayas</description>
     </item>
     <item>
       <title>Staff Software Engineer, Backend — VTEX</title>
@@ -806,6 +678,134 @@
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>DevOps / Cloud</category>
       <description>NVIDIA · Worldwide / Remote · DevOps / Cloud · Security · WeWorkRemotely</description>
+    </item>
+    <item>
+      <title>Senior Data Scientist, Go-To-Market Strategy &amp; Transformation — Red Hat</title>
+      <link>https://remoteOK.com/remote-jobs/remote-senior-data-scientist-go-to-market-strategy-transformation-red-hat-1139424</link>
+      <guid isPermaLink="false">ffbedf4f867e</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI / Data</category>
+      <description>Red Hat · US Only · AI / Data · Go · RemoteOK</description>
+    </item>
+    <item>
+      <title>Senior AI Engineer - Talent — TRM Labs</title>
+      <link>https://jobicy.com/jobs/170403-senior-ai-engineer-talent</link>
+      <guid isPermaLink="false">9624caa47b42</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>AI / Data</category>
+      <description>TRM Labs · Brazil, USA · AI / Data · AI · Jobicy</description>
+    </item>
+    <item>
+      <title>Security Analyst - Vulnerability Management — Think Ahead</title>
+      <link>https://weworkremotely.com/remote-jobs/think-ahead-security-analyst-vulnerability-management?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
+      <guid isPermaLink="false">f7016de8d97e</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>Think Ahead · Worldwide / Remote · DevOps / Cloud · Security · WeWorkRemotely</description>
+    </item>
+    <item>
+      <title>Product Solutions Architect - Events Management — Veeva Systems</title>
+      <link>https://remoteOK.com/remote-jobs/remote-product-solutions-architect-events-management-veeva-systems-1139390</link>
+      <guid isPermaLink="false">35b5d9879ba6</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Veeva Systems · US Only · Backend · RemoteOK</description>
+    </item>
+    <item>
+      <title>Monitoring Engineer — Unisys</title>
+      <link>https://remoteOK.com/remote-jobs/remote-monitoring-engineer-unisys-1139430</link>
+      <guid isPermaLink="false">94f667e886aa</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>Unisys · US Only · DevOps / Cloud · DevOps · RemoteOK</description>
+    </item>
+    <item>
+      <title>Distributed Systems Testing Software Engineer, Python / Go — Canonical</title>
+      <link>https://jobicy.com/jobs/151013-distributed-systems-testing-software-engineer-python-go</link>
+      <guid isPermaLink="false">395147b54863</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Backend</category>
+      <description>Canonical · Anywhere · Backend · Python, Go · Jobicy</description>
+    </item>
+    <item>
+      <title>Devices &amp; IOT Field Engineering Manager (Americas) — Canonical</title>
+      <link>https://jobicy.com/jobs/151016-devices-iot-field-engineering-manager-americas-2</link>
+      <guid isPermaLink="false">44c620b5ec8d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>General</category>
+      <description>Canonical · LATAM, Canada, USA · General · Jobicy</description>
+    </item>
+    <item>
+      <title>Desenvolvedor(a) Front-end React (Performance) — DSAC Chile</title>
+      <link>https://www.getonbrd.com/jobs/desenvolvedor-a-frontend-react-performance-cencosud-dsac-chile-sao-paulo</link>
+      <guid isPermaLink="false">df43032d4bca</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Frontend</category>
+      <description>DSAC Chile · Brasil · Hybrid · Frontend · React · Get on Board</description>
+    </item>
+    <item>
+      <title>Desarrollador/a Full-Stack (Next.JS · Node.js · IA Agéntica) — WiTi</title>
+      <link>https://www.getonbrd.com/jobs/desarrollador-a-full-stack-next-js-node-js-ia-agentica-witi-remote-87fb</link>
+      <guid isPermaLink="false">4f3d65f1faa4</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Fullstack</category>
+      <description>WiTi · Remote · Remote (local) · Fullstack · Next.js, Node · Get on Board</description>
+    </item>
+    <item>
+      <title>Desarrollador Front-end / UX/UI — Lisit</title>
+      <link>https://www.getonbrd.com/jobs/desarrollador-frontend-ux-ui-lisit-remote</link>
+      <guid isPermaLink="false">0ad9f216b600</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Frontend</category>
+      <description>Lisit · Chile · Hybrid · Frontend · Get on Board</description>
+    </item>
+    <item>
+      <title>Desarrollador Back-end / Cloud — Lisit</title>
+      <link>https://www.getonbrd.com/jobs/desarrollador-backend-cloud-lisit-remote</link>
+      <guid isPermaLink="false">3cd25f942f40</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>Lisit · Remote · Fully remote · DevOps / Cloud · Get on Board</description>
+    </item>
+    <item>
+      <title>Associate Linux Support Engineer — Canonical</title>
+      <link>https://jobicy.com/jobs/151014-associate-linux-support-engineer</link>
+      <guid isPermaLink="false">9d43f6f69032</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>General</category>
+      <description>Canonical · Anywhere · General · Jobicy</description>
+    </item>
+    <item>
+      <title>Analytics Engineer - Campaign Intelligence — VTEX</title>
+      <link>https://jobicy.com/jobs/163705-analytics-engineer-campaign-intelligence</link>
+      <guid isPermaLink="false">3fed213f464b</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>General</category>
+      <description>VTEX · Brazil · General · Jobicy</description>
+    </item>
+    <item>
+      <title>Staff Site Reliability Engineer (Remote in Brazil) — KnowBe4, Inc.</title>
+      <link>https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil</link>
+      <guid isPermaLink="false">aabc1812539d</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>KnowBe4, Inc. · Brazil · DevOps / Cloud · Jobicy</description>
+    </item>
+    <item>
+      <title>Staff Product Security Engineer — Zoom</title>
+      <link>https://weworkremotely.com/remote-jobs/zoom-staff-product-security-engineer?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-devops-sysadmin-jobs</link>
+      <guid isPermaLink="false">9f62ac23d036</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>DevOps / Cloud</category>
+      <description>Zoom · Worldwide / Remote · DevOps / Cloud · Security · WeWorkRemotely</description>
+    </item>
+    <item>
+      <title>Software Engineering Manager - Sustaining Engineering — Canonical</title>
+      <link>https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering</link>
+      <guid isPermaLink="false">1c792994d754</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>General</category>
+      <description>Canonical · LATAM, Canada, USA · General · Jobicy</description>
     </item>
   </channel>
 </rss>
