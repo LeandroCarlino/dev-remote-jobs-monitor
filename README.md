@@ -57,43 +57,43 @@ Las búsquedas remotas globales están llenas de ofertas que no son de desarroll
 <!-- STATS_START -->
 ### Tecnologías con más demanda hoy
 
-![Security](https://img.shields.io/badge/Security-41%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-24%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-22%20vacantes-indigo) ![React](https://img.shields.io/badge/React-22%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-20%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-12%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-10%20vacantes-indigo)
+![Security](https://img.shields.io/badge/Security-44%20vacantes-indigo) ![DevOps](https://img.shields.io/badge/DevOps-24%20vacantes-indigo) ![React](https://img.shields.io/badge/React-22%20vacantes-indigo) ![AI](https://img.shields.io/badge/AI-19%20vacantes-indigo) ![Python](https://img.shields.io/badge/Python-18%20vacantes-indigo) ![Java](https://img.shields.io/badge/Java-16%20vacantes-indigo) ![AWS](https://img.shields.io/badge/AWS-12%20vacantes-indigo) ![TypeScript](https://img.shields.io/badge/TypeScript-9%20vacantes-indigo)
 
-<sub>366 ofertas activas · 7 fuentes · 24% con salario publicado · actualizado cada 6 h</sub>
+<sub>367 ofertas activas · 7 fuentes · 25% con salario publicado · actualizado cada 6 h</sub>
 <!-- STATS_END -->
 
 ## Últimas vacantes
 
 <!-- JOBS_START -->
-*Última actualización automática: **2027-01-01 06:18 UTC** · Ofertas activas: **366***
+*Última actualización automática: **2027-01-01 19:41 UTC** · Ofertas activas: **367***
 
 | Puesto | Empresa | Categoría | Tags | Ubicación | Fecha |
 |:-------|:--------|:----------|:-----|:----------|:------|
-| **[Technical Lead](https://himalayas.app/companies/bjak/jobs/technical-lead-5000837390?utm_source=api)** | Bjak | `General` | - | Sweden | 01/01/2027 |
-| **[Staff Software Engineer](https://himalayas.app/companies/bjak/jobs/staff-software-engineer-569441639?utm_source=api)** | Bjak | `General` | - | Australia | 01/01/2027 |
-| **[Senior Engineer, Probabilistic Risk Assessments - Remote Based (Cranberry Townsh](https://himalayas.app/companies/westinghouse-electric-company/jobs/senior-engineer-probabilistic-risk-assessments-remote-based-cranberry-townsh?utm_source=api)** | Westinghouse Electric Company | `General` | - | United States | 01/01/2027 |
+| **[Windows Directory Services – Support Engineer](https://himalayas.app/companies/vivantify-technology-solutions-india-pvt-ltd/jobs/windows-directory-services-support-engineer?utm_source=api)** | Vivantify Technology Solutions India Pvt. Ltd. | `General` | - | India | 01/01/2027 |
+| **[Teacher/Lehrer Systemadministration & Cyber Security (m/w/d) - 100 % remote](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-systemadministration-cyber-security-m-w-d-100-remote?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | `Security` | Germany | 01/01/2027 |
+| **[Teacher/Lehrer MS Cloud Engineering (m/w/d) - 100 % remote](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-ms-cloud-engineering-m-w-d-100-remote?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | - | Germany | 01/01/2027 |
+| **[Teacher/Lehrer (m/w/d) AWS Solutions Architect](https://himalayas.app/companies/digital-career-institute/jobs/teacher-lehrer-m-w-d-aws-solutions-architect?utm_source=api)** | Digital Career Institute | `DevOps / Cloud` | `AWS` | Germany | 01/01/2027 |
+| **[Teacher (m/w/d) Data Engineer](https://himalayas.app/companies/digital-career-institute/jobs/teacher-m-w-d-data-engineer?utm_source=api)** | Digital Career Institute | `AI / Data` | - | Germany | 01/01/2027 |
+| **[Systems Engineer II](https://himalayas.app/companies/caresource/jobs/systems-engineer-ii?utm_source=api)** | CareSource | `DevOps / Cloud` | - | United States | 01/01/2027 |
+| **[Subtractive Process Solutions Engineer](https://himalayas.app/companies/jr-metal-works/jobs/subtractive-process-solutions-engineer?utm_source=api)** | JR Metal Works | `General` | - | United States | 01/01/2027 |
+| **[Sr. Full-Stack Software Engineer - San Francisco Bay Area](https://himalayas.app/companies/career-launch/jobs/sr-full-stack-software-engineer-san-francisco-bay-area?utm_source=api)** | Career Launch | `Fullstack` | - | United States | 01/01/2027 |
+| **[Software Asset Management Analyst](https://jobicy.com/jobs/174155-software-asset-management-analyst-2)** | Dropbox | `General` | - | Mexico | 01/01/2027 |
+| **[Senior Software Engineer](https://jobicy.com/jobs/174217-senior-software-engineer-4)** | BigID | `General` | - | Argentina | 01/01/2027 |
+| **[Senior Security/Threat Engineer](https://himalayas.app/companies/decisionpoint-corporation/jobs/senior-security-threat-engineer?utm_source=api)** | DecisionPoint Corporation | `DevOps / Cloud` | `Security` | United States | 01/01/2027 |
+| **[Senior ML Ops Engineer](https://himalayas.app/companies/relx/jobs/senior-ml-ops-engineer?utm_source=api)** | RELX | `AI / Data` | `ML` | United States | 01/01/2027 |
+| **[Senior Frontend Developer (Webflow & Framer) (m/w/d)](https://himalayas.app/companies/santana-consulting-gmbh/jobs/senior-frontend-developer-webflow-framer-m-w-d?utm_source=api)** | Santana Consulting GmbH | `Frontend` | - | Worldwide | 01/01/2027 |
+| **[Senior Consultant - Epic Security Analyst - Remote](https://himalayas.app/companies/nordic-global/jobs/senior-consultant-epic-security-analyst-remote?utm_source=api)** | Nordic Global | `DevOps / Cloud` | `Security` | United States | 01/01/2027 |
 | **[Senior Backend Software Engineer - CX Tech](https://jobicy.com/jobs/174086-senior-backend-software-engineer-cx-tech)** | Wellhub | `Backend` | - | Brazil | 01/01/2027 |
-| **[Risk Compliance QA & Audit Lead](https://himalayas.app/companies/payabli/jobs/risk-compliance-qa-audit-lead?utm_source=api)** | Payabli | `General` | - | United States | 01/01/2027 |
-| **[Product Engineer - AI Stockbroking](https://himalayas.app/companies/bjak/jobs/product-engineer-ai-stockbroking-6710472580?utm_source=api)** | Bjak | `AI / Data` | `AI` | Australia | 01/01/2027 |
-| **[Product Engineer - AI Neobank](https://himalayas.app/companies/bjak/jobs/product-engineer-ai-neobank-6446715220?utm_source=api)** | Bjak | `AI / Data` | `AI` | Thailand | 01/01/2027 |
-| **[Product Engineer - AI Investing](https://himalayas.app/companies/bjak/jobs/product-engineer-ai-investing-3585452063?utm_source=api)** | Bjak | `AI / Data` | `AI` | Portugal | 01/01/2027 |
-| **[Product Engineer - AI Finance](https://himalayas.app/companies/bjak/jobs/product-engineer-ai-finance-8260227295?utm_source=api)** | Bjak | `AI / Data` | `AI` | Indonesia | 01/01/2027 |
-| **[Principal Software Engineer](https://himalayas.app/companies/bjak/jobs/principal-software-engineer-228659235?utm_source=api)** | Bjak | `General` | - | Sweden | 01/01/2027 |
-| **[Principal EMT Studies Engineer - On Call](https://himalayas.app/companies/icf/jobs/principal-emt-studies-engineer-on-call?utm_source=api)** | ICF | `General` | - | United States | 01/01/2027 |
-| **[Presales Solutions Engineer - Endpoint Security](https://himalayas.app/companies/shi-international-corp/jobs/presales-solutions-engineer-endpoint-security?utm_source=api)** | SHI International Corp. | `DevOps / Cloud` | `Security` | United States | 01/01/2027 |
-| **[PIC Layout Engineer (f/m/d)](https://himalayas.app/companies/blacksemi/jobs/pic-layout-engineer-f-m-d-5659227492?utm_source=api)** | Black Semiconductor | `General` | - | Germany | 01/01/2027 |
-| **[Lead Software Engineer](https://himalayas.app/companies/bjak/jobs/lead-software-engineer-2059282081?utm_source=api)** | Bjak | `General` | - | United Kingdom | 01/01/2027 |
-| **[Engineering Lead](https://himalayas.app/companies/bjak/jobs/engineering-lead-6672386568?utm_source=api)** | Bjak | `General` | - | United Kingdom | 01/01/2027 |
-| **[Data Scientist](https://himalayas.app/companies/clera/jobs/data-scientist-9360640446?utm_source=api)** | Clera | `AI / Data` | - | United States | 01/01/2027 |
-| **[Data Analyst](https://himalayas.app/companies/pavebank/jobs/data-analyst?utm_source=api)** | Pavebank | `AI / Data` | - | Georgia | 01/01/2027 |
-| **[Backend Product Software Engineer](https://jobicy.com/jobs/174085-backend-product-software-engineer)** | Dropbox | `Backend` | - | Mexico | 01/01/2027 |
-| **[Backend / Software Engineer sénior (IC) en Python, Django y AWS Serverless](https://himalayas.app/companies/tecdata-engineering/jobs/backend-software-engineer-senior-ic-en-python-django-y-aws-serverless?utm_source=api)** | TECDATA ENGINEERING | `DevOps / Cloud` | `Python` `Django` `AWS` | Spain | 01/01/2027 |
-| **[Associate Scientific Software Engineer](https://himalayas.app/companies/the-jackson-laboratory/jobs/associate-scientific-software-engineer?utm_source=api)** | The Jackson Laboratory | `General` | - | United States | 01/01/2027 |
-| **[Senior Security Engineer](https://jobicy.com/jobs/173685-senior-security-engineer-3)** | Airtm | `DevOps / Cloud` | `Security` | LATAM | 31/12/2026 |
-| **[Senior Kafka/AWS Integration Engineer](https://jobicy.com/jobs/173719-senior-kafka-aws-integration-engineer-2)** | Oowlish Technology | `DevOps / Cloud` | `Kafka` `AWS` | Argentina, Brazil, Mexico | 31/12/2026 |
-| **[Senior Infrastructure Engineer, Kubernetes Platform – EDA](https://weworkremotely.com/remote-jobs/nvidia-senior-infrastructure-engineer-kubernetes-platform-eda?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `DevOps / Cloud` | `Kubernetes` | Worldwide / Remote | 31/12/2026 |
-| **[Senior Full-Stack Engineer (TypeScript)](https://www.workingnomads.com/job/go/2135080/)** | OneYBT | `Fullstack` | `TypeScript` `React` `SQL` | Colombia, Argentina, Brazil, Peru, India, Pakistan, Vietnam, Philippines… | 31/12/2026 |
-| **[Senior DevOps Engineer - Robotics Simulation](https://weworkremotely.com/remote-jobs/nvidia-senior-devops-engineer-robotics-simulation?utm_source=rss&utm_medium=feed&utm_campaign=remote-devops-sysadmin-jobs)** | NVIDIA | `DevOps / Cloud` | `DevOps` | Worldwide / Remote | 31/12/2026 |
+| **[Security Analyst 2nd Lvl (m/w/d)](https://himalayas.app/companies/water-security/jobs/security-analyst-2nd-lvl-m-w-d-7130200521?utm_source=api)** | water IT Security GmbH | `DevOps / Cloud` | `Security` | Albania, Andorra, Austria, Belarus, Belgium, Bosnia and Herzegovina, Bulgaria… | 01/01/2027 |
+| **[SIS Software Engineer](https://himalayas.app/companies/south-college/jobs/sis-software-engineer?utm_source=api)** | South College | `General` | - | United States | 01/01/2027 |
+| **[Principal Consultant, Software Engineering](https://himalayas.app/companies/mojotech/jobs/principal-consultant-software-engineering?utm_source=api)** | MojoTech | `General` | - | United States | 01/01/2027 |
+| **[Integrations Engineer](https://himalayas.app/companies/beon-tech/jobs/integrations-engineer?utm_source=api)** | BEON.tech | `General` | - | Brazil | 01/01/2027 |
+| **[Head of Engineering](https://himalayas.app/companies/newbridge/jobs/head-of-engineering?utm_source=api)** | Newbridge | `General` | - | Singapore | 01/01/2027 |
+| **[GTM Engineer (Revenue Systems & Automation)](https://himalayas.app/companies/workmotion/jobs/gtm-engineer-revenue-systems-automation?utm_source=api)** | WorkMotion | `General` | - | Spain | 01/01/2027 |
+| **[Full-Stack Software Engineer Intern](https://himalayas.app/companies/avary-ai/jobs/full-stack-software-engineer-intern?utm_source=api)** | Avary.ai | `Fullstack` | - | United States | 01/01/2027 |
+| **[Exam Developer](https://himalayas.app/companies/cco-certification/jobs/exam-developer?utm_source=api)** | CCO Certification | `General` | - | United States | 01/01/2027 |
+| **[Electrical Engineer](https://himalayas.app/companies/asr-international/jobs/electrical-engineer?utm_source=api)** | ASR International | `General` | - | United States | 01/01/2027 |
+| **[Disaster Recovery and Cyber Resilience Engineer](https://himalayas.app/companies/dragonfli-group/jobs/disaster-recovery-and-cyber-resilience-engineer?utm_source=api)** | Dragonfli Group | `General` | - | United States | 01/01/2027 |
 
 <!-- JOBS_END -->
 
